@@ -7,7 +7,7 @@
 // say the same thing.
 
 import { CONTACT_EMAIL, RELEASES_LATEST_URL, REPO_URL, SECURITY_EMAIL } from '../config.mjs';
-import { editLine } from '../lib/chrome.mjs';
+import { versionLine } from '../lib/chrome.mjs';
 import { figure } from '../lib/figure.mjs';
 import { page } from '../lib/layout.mjs';
 import { readBody, readSection, readWithoutTitle, render } from '../lib/markdown.mjs';
@@ -50,7 +50,7 @@ ${source}
 ${update}
 ${uninstall}
 <p>The same steps are in <a href="${REPO_URL}/blob/main/INSTALL.md" rel="noopener">INSTALL.md</a> in the repository. This page is built from that file, so the two cannot disagree.</p>
-${editLine('INSTALL.md')}
+${versionLine()}
 </div></article></main>`;
   return {
     path: '/download',
@@ -70,7 +70,7 @@ export function securityPage() {
 <h1>Report a security problem</h1>
 <p class="lead">Write to <a href="mailto:${SECURITY_EMAIL}">${SECURITY_EMAIL}</a>. It forwards to the maintainer, and nobody can send mail from it.</p>
 ${md(text, 0)}
-${editLine('SECURITY.md')}
+${versionLine()}
 </div></article></main>`;
   return {
     path: '/security',
@@ -107,7 +107,7 @@ ${trademark}
 
 <h2 id="contact">Contact</h2>
 <p>Questions about this notice: <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>. Security problems: <a href="/security">report them privately</a>.</p>
-${editLine('tools/site/pages/documents.mjs')}
+${versionLine()}
 </div></article></main>`;
   return {
     path: '/notice',

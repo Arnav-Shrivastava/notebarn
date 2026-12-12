@@ -144,7 +144,6 @@ export function checkPages(root, pages) {
     if (file.startsWith('guide/') && file !== 'guide/index.html') {
       if (imgs.length === 0) where('a guide page has no picture');
       if (!/Last updated for Notebarn \d/.test(html)) where('has no "last updated for version" line');
-      if (!/Edit this page on GitHub/.test(html)) where('has no "edit on GitHub" link');
     }
     if (file === 'index.html' && imgs.length === 0) where('the home page has no picture');
     if (file === 'download.html') {

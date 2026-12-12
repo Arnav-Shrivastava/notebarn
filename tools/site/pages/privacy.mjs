@@ -5,7 +5,7 @@
 // come from privacy-claims.mjs, where each one names the code that makes it true.
 
 import { CONTACT_EMAIL, REPO_URL, SECURITY_EMAIL } from '../config.mjs';
-import { editLine } from '../lib/chrome.mjs';
+import { versionLine } from '../lib/chrome.mjs';
 import { esc } from '../lib/html.mjs';
 import { readHosts } from '../lib/hosts.mjs';
 import { page } from '../lib/layout.mjs';
@@ -87,7 +87,7 @@ ${claim('P-17')}
 
 <h2 id="changes">Changes to this page</h2>
 <p>The page is part of the source code, so every change is in the public history of the repository. A change to what the app sends is a change to the code, and the tests listed above fail until this page is updated too.</p>
-${editLine('tools/site/privacy-claims.mjs')}
+${versionLine()}
 </div></article></main>`;
   return {
     path: '/privacy',

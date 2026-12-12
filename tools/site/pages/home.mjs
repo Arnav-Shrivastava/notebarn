@@ -4,7 +4,7 @@
 // The home page, and the "not found" page.
 
 import { APP_VERSION, RELEASES_LATEST_URL, REPO_URL, SUPPORT_URL } from '../config.mjs';
-import { editLine } from '../lib/chrome.mjs';
+import { versionLine } from '../lib/chrome.mjs';
 import { figure } from '../lib/figure.mjs';
 import { esc } from '../lib/html.mjs';
 import { page } from '../lib/layout.mjs';
@@ -92,7 +92,7 @@ export function homePage(pictures) {
     <a class="btn" href="${RELEASES_LATEST_URL}" rel="noopener">Latest release on GitHub</a>
   </div>
   ${support}
-  ${editLine('tools/site/pages/home.mjs')}
+  ${versionLine()}
 </div></section>
 </main>`;
   return {

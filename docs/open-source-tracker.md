@@ -292,6 +292,8 @@ Branch: `chore/public-repo-cutover`. Status: **In progress**. The target is `Arn
 
 **Correction to O8b-REQ-02 (found in O9, 2026-12-12).** The history scan was recorded as clean, but gitleaks reports the key ID of the earlier public update key in one commit. It is a public key, not a secret; `.gitleaks.toml` allows that one value, and the history and tree are clean with it.
 
+**Change after 1.0.0 (2026-12-12, founder's request).** The website's "Edit this page on GitHub" and "Report a problem with this page" links are removed, because nobody maintains the project. The "last updated for" line stays.
+
 ## Stage O9: Release-candidate soak, go public, v1.0.0
 
 Branch: `phase-9/release-candidate`. Status: **In progress**. Does not make the repository public and does not tag v1.0.0 in the agent step.

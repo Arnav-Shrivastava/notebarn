@@ -57,7 +57,7 @@ Do not paste another person's data, a secret or a private security report into a
 ## Review
 
 - **There is no active maintainer** ([GOVERNANCE.md](GOVERNANCE.md)). A pull request may wait a long time, or never be reviewed. If you need the change soon, a fork is the faster route. Work on a pull request is not wasted: the next maintainer, or another fork, can build on it.
-- Small pull requests are reviewed sooner. Review may ask for changes, or decline a change that does not fit; you will be told why.
+- If someone takes the project over: small pull requests are easier to review, and a review may ask for changes or decline one that does not fit, saying why.
 - When there is a maintainer, they merge. Please do not force-push once review has started; add commits instead.
 
 ## Reporting problems
