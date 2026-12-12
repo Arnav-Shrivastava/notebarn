@@ -170,6 +170,12 @@ async function windows(proxyUrl) {
     await browser.close().catch(() => {});
     await stop(app);
   };
+  // The box changes once the choice is saved, not at the click itself.
+  const setBox = async (box, wanted) => {
+    if ((await box.isChecked()) !== wanted) await box.click();
+    for (let i = 0; i < 40 && (await box.isChecked()) !== wanted; i += 1) await sleep(250);
+    if ((await box.isChecked()) !== wanted) throw new Error(`The setting did not save as ${wanted}`);
+  };
   const about = async (page) => {
     await page.getByRole('button', { name: 'Settings', exact: true }).first().click();
     await page.getByRole('tab', { name: 'About' }).click();
@@ -199,7 +205,7 @@ async function windows(proxyUrl) {
   let dialog = await about(page);
   check((await dialog.innerText()).includes(versionIn(setup)), `About shows ${versionIn(setup)}`);
   const updates = dialog.getByTestId('updates');
-  await updates.getByRole('checkbox').check();
+  await setBox(updates.getByRole('checkbox'), true);
   await updates.getByRole('button', { name: 'Check now' }).click();
   await sleep(15000);
   say(`Check now said: ${(await updates.locator('[aria-live]').innerText()).trim()}`);
@@ -208,7 +214,7 @@ async function windows(proxyUrl) {
     hosts.length > 0 && hosts.every((host) => UPDATE_HOSTS.test(host)),
     `an update check reached only GitHub: [${hosts.join(', ')}]`,
   );
-  await updates.getByRole('checkbox').uncheck();
+  await setBox(updates.getByRole('checkbox'), false);
   await page.screenshot({ path: join(out, 'windows-about.png') });
   await close(session);
 
