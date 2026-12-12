@@ -5,7 +5,7 @@
 /**
  * Reads the settings of the GitHub repository that docs/maintainers.md asks for, says which are
  * missing, and with `--apply` sets the ones that are safe to set by script. It needs the GitHub CLI
- * signed in as an administrator of the repository. It never prints a secret, and it never changes
+ * logged in as an administrator of the repository. It never prints a secret, and it never changes
  * who may merge: those choices are listed as "decide" and are left to the maintainer.
  *
  *   node tools/repo-settings.mjs            read only: a table of what is set and what is not

@@ -17,7 +17,9 @@ use tauri::App;
 use notebarn_lib::error::UserSafeError;
 
 use notebarn_lib::update::settings::{Channel, UpdateSettings};
-use notebarn_lib::update::{check, download, mode_of, plugin, vet, Mode, UpdateError};
+use notebarn_lib::update::{
+    check, current_mode, download, mode_of, plugin, vet, Mode, UpdateError, IN_APP_INSTALL,
+};
 use url::Url;
 
 const INSTALLER: &[u8] = b"MZ fake installer for the update tests";
@@ -311,4 +313,11 @@ fn an_installer_that_cannot_be_started_is_not_reported_as_failing_its_checks() {
     assert!(error
         .suggestion
         .is_some_and(|text| text.contains("release page")));
+}
+
+#[test]
+fn version_one_only_says_that_a_new_version_exists() {
+    // docs/adr/0012-handoff.md: no copy installs an update itself, whatever installed it.
+    assert!(!IN_APP_INSTALL);
+    assert_eq!(current_mode(), Mode::NotifyOnly);
 }

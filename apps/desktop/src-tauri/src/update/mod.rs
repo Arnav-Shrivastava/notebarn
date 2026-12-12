@@ -127,7 +127,17 @@ pub fn mode_of(windows: bool, exe: &Path) -> Mode {
     }
 }
 
+/// Whether a copy may install a new version itself. **Off for v1.0** (docs/adr/0012-handoff.md): the
+/// project is not actively developed, so no one is promised to hold the update key, and a copy
+/// that installs what a key signs should not depend on that. Every copy says that a new version
+/// exists, when the person turned the check on, and links to the releases page. The key is kept
+/// (docs/releasing.md); turning this on and releasing a new version re-enables installing.
+pub const IN_APP_INSTALL: bool = false;
+
 pub fn current_mode() -> Mode {
+    if !IN_APP_INSTALL {
+        return Mode::NotifyOnly;
+    }
     std::env::current_exe().map_or(Mode::NotifyOnly, |exe| mode_of(cfg!(windows), &exe))
 }
 

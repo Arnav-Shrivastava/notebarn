@@ -251,7 +251,7 @@ export const articleMessages = {
     'Notebarn is free and the project cannot afford code-signing certificates, so Windows or macOS may warn you the first time you open it. The install page lists the exact steps and the checksum to compare.',
   'guide.article.install.updates.heading': 'Updates',
   'guide.article.install.updates.p1':
-    'Update checks are off until you turn them on. Your library is backed up before any update changes it.',
+    'Notebarn does not update itself. Update checks are off until you turn them on, and even then Notebarn only tells you that a newer version exists. Download it from the release page and install it like the first time. Your library is backed up before a newer version changes it. The project is not actively developed, so look at the release page now and then.',
 
   // ---- Questions and answers -------------------------------------------------------------------
   'guide.article.faq.title': 'Questions and answers',
