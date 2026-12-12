@@ -34,7 +34,7 @@ at the foot of the table.
 
 | Reviewer | Date | System and app version | Pages ticked | Pages with a fix needed |
 |---|---|---|---|---|
-| _not yet reviewed by a person_ | | | | |
+| The project maintainer (not the author of the text) | 2026-12-12 | Windows 11, Notebarn 0.7.0 | All 17 pages and the 3 worked examples (reported by the maintainer) | None reported |
 
 Stage O8 built these pages and checked, with the real app, that the screens in the pictures exist.
-It did not tick this sheet: a person who is not the author of the text has to.
+The maintainer, who did not write the text, then followed every page in the app (the record above). A macOS pass is still to do.
