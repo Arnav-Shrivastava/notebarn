@@ -192,15 +192,15 @@ async function windows(proxyUrl) {
   await close(session);
 
   asked.length = 0;
-  const upgrade = file(next, '-setup.exe');
-  check(run(upgrade, ['/S']).status === 0, `installed ${versionIn(upgrade)} over it`);
+  const later = file(next, '-setup.exe');
+  check(run(later, ['/S']).status === 0, `installed ${versionIn(later)} over it`);
   session = await open(exe);
   page = session.page;
   check((await page.getByTestId('welcome-dialog').count()) === 0, 'the welcome did not come back');
   const kept = page.locator('aside [role="treeitem"]').filter({ hasText: PAGE_TITLE });
   check((await kept.count()) === 1, 'the page written before the update is there');
   dialog = await about(page);
-  check((await dialog.innerText()).includes(versionIn(upgrade)), `About shows ${versionIn(upgrade)}`);
+  check((await dialog.innerText()).includes(versionIn(later)), `About shows ${versionIn(later)}`);
   await sleep(5000);
   check(asked.length === 0, `no request after checks were turned off: [${asked.join(', ')}]`);
   await close(session);
