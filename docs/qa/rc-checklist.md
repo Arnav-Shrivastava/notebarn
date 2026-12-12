@@ -55,6 +55,10 @@ The end-to-end script a release candidate goes through before it is published (s
 
 The founder chose to release **1.0.0 directly, without a test release first, for Windows and macOS**, after being told what that leaves unchecked: B1, B2 and B3 below. The founder reports having tested the app several times. The Mac download is marked as untested in INSTALL.md and the release notes. The version was set to 1.0.0 after the runs above; the code differs from rc.1 only in the version number.
 
+## The 1.0.0 release, 2026-12-12
+
+The founder asked for the release and approved the `release` environment. The release workflow built and published `v1.0.0` from `main`. Checked afterwards by the agent on Windows 11: the installer, portable zip and disk image downloaded from the release (with the GitHub command line, not a browser) match `SHA256SUMS`; `gh attestation verify` passes for all three; `latest.json` names 1.0.0 for Windows and both Mac architectures; the portable copy starts, About shows 1.0.0, update checks start off, and "Check now" answers "You have the newest version (1.0.0)". **B3 is closed. B1 and B2 are still open.**
+
 ## Open items
 
 ### Blockers (open, and accepted by the founder for this release)
@@ -63,7 +67,7 @@ The founder chose to release **1.0.0 directly, without a test release first, for
 |---|---|---|---|
 | B1 | Nobody has installed the release candidate on a clean Windows account using only INSTALL.md, through the SmartScreen warning | A person runs rows 1 and 2 on a clean account, with a file downloaded in a browser | Founder |
 | B2 | macOS: nobody has installed a downloaded build; the steps in INSTALL.md are untested | A person with a Mac runs row 3 and corrects the steps | Founder |
-| B3 | The release workflow has never run, so nothing was downloaded from a release page | Merge this branch, tag `v1.0.0-rc.1` on `main`, approve the `release` environment, then do B1 with those files | Founder |
+| B3 | ~~The release workflow has never run~~ | **Closed 2026-12-12:** it published `v1.0.0` | |
 
 ### Should fix before 1.0.0
 
