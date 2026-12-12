@@ -169,6 +169,11 @@ pub const MIGRATIONS: &[Migration] = &[
         name: "0026_follows",
         sql: include_str!("../../migrations/0026_follows.sql"),
     },
+    Migration {
+        version: 27,
+        name: "0027_page_icons",
+        sql: include_str!("../../migrations/0027_page_icons.sql"),
+    },
 ];
 
 pub fn max_known_version() -> i64 {
@@ -323,5 +328,36 @@ mod tests {
             Err(crate::update::UpdateError::Migrating)
         ));
         drop(running);
+    }
+
+    /// Imports before 1.0 stored an icon's name, which the sidebar printed as text.
+    #[test]
+    fn pages_imported_with_an_icon_name_get_the_emoji() {
+        let mut conn = Connection::open_in_memory().expect("database");
+        apply_through(&mut conn, 26).expect("the schema before the repair");
+        conn.execute_batch(
+            "INSERT INTO workspace (id, name, slug, created_at, updated_at, hlc) VALUES ('w', 'W', 'w', 0, 0, '0');
+             INSERT INTO page (id, workspace_id, title, icon, created_at, updated_at, hlc) VALUES
+               ('report', 'w', 'Import report', 'clipboard-check', 0, 0, '0'),
+               ('note', 'w', 'A note', 'sticky-note', 0, 0, '0'),
+               ('own', 'w', 'Mine', '🌿', 0, 0, '0'),
+               ('none', 'w', 'Plain', NULL, 0, 0, '0');",
+        )
+        .expect("pages");
+
+        for migration in MIGRATIONS.iter().filter(|m| m.version > 26) {
+            apply(&mut conn, migration).expect("repair");
+        }
+
+        let icon = |id: &str| -> Option<String> {
+            conn.query_row("SELECT icon FROM page WHERE id = ?1", [id], |row| {
+                row.get(0)
+            })
+            .expect("page")
+        };
+        assert_eq!(icon("report").as_deref(), Some("📋"));
+        assert_eq!(icon("note").as_deref(), Some("📝"));
+        assert_eq!(icon("own").as_deref(), Some("🌿"));
+        assert_eq!(icon("none"), None);
     }
 }

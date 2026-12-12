@@ -799,6 +799,14 @@ The schedule itself (the switch "Check my follows while Notebarn is open", wheth
 
 **The way back.** Dropping both tables loses the follows and the feed only; the library is untouched. To go back to a version of the app that ends at migration 25, restore the backup the runner made before it applied 26 (Settings, Backups), or run `DROP TABLE feed_item; DROP TABLE follow; DELETE FROM schema_migrations WHERE version = 26;`. The migration test runs exactly that statement.
 
+## Page icons of imported pages (v27)
+
+Migration `0027_page_icons.sql` (stage O9). Data only: pages whose icon is the name `clipboard-check` or `sticky-note`, which the importers stored before 1.0, get 📋 or 📝. No column or table changes. The runner backs up the database first.
+
+### The way back
+
+Restore the backup made before the migration. There is no reason to: the old values only showed as text in the sidebar.
+
 ## Search by meaning: a separate index file (no migration)
 
 Prompt 6.3 adds no desktop migration. The vectors live in their own SQLite file, `<library folder>/index/embeddings.sqlite`, so the main database never loads `sqlite-vec` and a failure of the extension turns off search by meaning and nothing else. The file is inside the library folder, so an export includes it and an import brings it back (or, if the file is missing or damaged, the app makes a new one and the worker fills it).

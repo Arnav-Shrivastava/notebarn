@@ -20,8 +20,8 @@ fn test_migrations_up_from_empty() {
 
     assert!(paths.db_path.exists());
     assert_eq!(report.initial_version, 0);
-    assert_eq!(report.current_version, 26);
-    assert_eq!(report.applied_count, 26);
+    assert_eq!(report.current_version, 27);
+    assert_eq!(report.applied_count, 27);
     assert!(
         report.backup_created.is_none(),
         "Fresh install must not create a backup before migration 1"
@@ -166,8 +166,8 @@ fn test_v1_to_v2_migration_with_backup_and_data_preservation() {
     let (db, report) = Db::init(paths.clone()).expect("Run migrations to v2");
 
     assert_eq!(report.initial_version, 1);
-    assert_eq!(report.current_version, 26);
-    assert_eq!(report.applied_count, 25);
+    assert_eq!(report.current_version, 27);
+    assert_eq!(report.applied_count, 26);
     assert!(
         report.backup_created.is_some(),
         "Must create a backup before applying migrations on an existing v1 database"
@@ -264,13 +264,13 @@ fn test_migrations_idempotency() {
         DbPaths::from_base_dir(tmp.path().to_path_buf()).expect("Failed to initialize DbPaths");
 
     let (_, report1) = Db::init(paths.clone()).expect("First init should succeed");
-    assert_eq!(report1.applied_count, 26);
+    assert_eq!(report1.applied_count, 27);
 
     // Second init on same DB
     let (db, report2) = Db::init(paths.clone()).expect("Second init should succeed");
     assert_eq!(report2.applied_count, 0);
-    assert_eq!(report2.initial_version, 26);
-    assert_eq!(report2.current_version, 26);
+    assert_eq!(report2.initial_version, 27);
+    assert_eq!(report2.current_version, 27);
 
     // Check database remains operational
     let check = db
@@ -448,11 +448,11 @@ fn test_v9_to_v10_migration_with_backup_and_data_preservation() {
     let (db, report) = Db::init(paths.clone()).expect("Init DB applying v10");
 
     assert_eq!(report.initial_version, 9);
-    assert_eq!(report.current_version, 26);
+    assert_eq!(report.current_version, 27);
     // Migrations 10 (page persistence), 11 (link context), 12 (database engine), 13 (built-in
     // References database), 14 (workflow databases), 15 (canvas model), 16 (canvas Trash), 17
     // (AI settings), 18 (chat history), 19 (cell provenance) and 20 (study) all apply.
-    assert_eq!(report.applied_count, 17);
+    assert_eq!(report.applied_count, 18);
     assert!(
         report.backup_created.is_some(),
         "Backup must be created before migration 10"
@@ -562,11 +562,11 @@ fn test_v11_to_v12_migration_with_backup_and_data_preservation() {
     let (db, report) = Db::init(paths.clone()).expect("Init DB applying v12");
 
     assert_eq!(report.initial_version, 11);
-    assert_eq!(report.current_version, 26);
+    assert_eq!(report.current_version, 27);
     // Migrations 12 (database engine), 13 (built-in References database), 14 (workflow), 15
     // (canvas model), 16 (canvas Trash), 17 (AI settings), 18 (chat history), 19 (cell
     // provenance) and 20 (study) apply.
-    assert_eq!(report.applied_count, 15);
+    assert_eq!(report.applied_count, 16);
     assert!(
         report.backup_created.is_some(),
         "Backup must be created before migration 12"
@@ -680,8 +680,8 @@ fn test_v14_to_v15_canvas_migration_with_backup_and_data_preservation() {
 
     let (db, report) = Db::init(paths.clone()).expect("Init DB applying v15");
     assert_eq!(report.initial_version, 14);
-    assert_eq!(report.current_version, 26);
-    assert_eq!(report.applied_count, 12);
+    assert_eq!(report.current_version, 27);
+    assert_eq!(report.applied_count, 13);
     assert!(
         report.backup_created.is_some(),
         "Backup must be created before migration 15"
@@ -779,7 +779,7 @@ fn test_v14_to_v15_canvas_migration_with_backup_and_data_preservation() {
         Ok(())
     })
     .expect("Verify upgraded canvas schema");
-    assert_eq!(max_known_version(), 26);
+    assert_eq!(max_known_version(), 27);
 }
 
 #[test]
@@ -828,8 +828,8 @@ fn test_v17_to_v18_adds_chat_history_with_backup_and_keeps_everything() {
 
     let (db, report) = Db::init(paths.clone()).expect("Init DB applying v18");
     assert_eq!(report.initial_version, 17);
-    assert_eq!(report.current_version, 26);
-    assert_eq!(report.applied_count, 9);
+    assert_eq!(report.current_version, 27);
+    assert_eq!(report.applied_count, 10);
     assert!(
         report.backup_created.is_some(),
         "A backup is taken before migration 18"
@@ -928,8 +928,8 @@ fn test_v18_to_v19_adds_cell_provenance_with_backup_and_keeps_everything() {
 
     let (db, report) = Db::init(paths.clone()).expect("Init DB applying v19");
     assert_eq!(report.initial_version, 18);
-    assert_eq!(report.current_version, 26);
-    assert_eq!(report.applied_count, 8);
+    assert_eq!(report.current_version, 27);
+    assert_eq!(report.applied_count, 9);
     assert!(
         report.backup_created.is_some(),
         "A backup is taken before migration 19"
@@ -1016,8 +1016,8 @@ fn test_v19_to_v20_adds_study_tables_with_backup_and_keeps_everything() {
 
     let (db, report) = Db::init(paths.clone()).expect("Init DB applying v20");
     assert_eq!(report.initial_version, 19);
-    assert_eq!(report.current_version, 26);
-    assert_eq!(report.applied_count, 7);
+    assert_eq!(report.current_version, 27);
+    assert_eq!(report.applied_count, 8);
     assert!(
         report.backup_created.is_some(),
         "A backup is taken before migration 20"
@@ -1120,8 +1120,8 @@ fn test_v20_to_v21_adds_collect_runs_with_backup_and_keeps_everything() {
 
     let (db, report) = Db::init(paths.clone()).expect("Init DB applying v21");
     assert_eq!(report.initial_version, 20);
-    assert_eq!(report.current_version, 26);
-    assert_eq!(report.applied_count, 6);
+    assert_eq!(report.current_version, 27);
+    assert_eq!(report.applied_count, 7);
     assert!(
         report.backup_created.is_some(),
         "A backup is taken before migration 21"
@@ -1224,8 +1224,8 @@ fn test_v21_to_v22_adds_integrity_tables_with_backup_and_keeps_everything() {
 
     let (db, report) = Db::init(paths.clone()).expect("Init DB applying v22");
     assert_eq!(report.initial_version, 21);
-    assert_eq!(report.current_version, 26);
-    assert_eq!(report.applied_count, 5);
+    assert_eq!(report.current_version, 27);
+    assert_eq!(report.applied_count, 6);
     assert!(
         report.backup_created.is_some(),
         "A backup is taken before migration 22"
@@ -1374,8 +1374,8 @@ fn test_v22_to_v23_adds_notifications_and_retraction_alerts_with_backup_and_keep
 
     let (db, report) = Db::init(paths.clone()).expect("Init DB applying v23");
     assert_eq!(report.initial_version, 22);
-    assert_eq!(report.current_version, 26);
-    assert_eq!(report.applied_count, 4);
+    assert_eq!(report.current_version, 27);
+    assert_eq!(report.applied_count, 5);
     assert!(
         report.backup_created.is_some(),
         "A backup is taken before migration 23"
@@ -1512,8 +1512,8 @@ fn test_v23_to_v24_adds_source_notes_with_backup_and_keeps_everything() {
 
     let (db, report) = Db::init(paths.clone()).expect("Init DB applying v24");
     assert_eq!(report.initial_version, 23);
-    assert_eq!(report.current_version, 26);
-    assert_eq!(report.applied_count, 3);
+    assert_eq!(report.current_version, 27);
+    assert_eq!(report.applied_count, 4);
     assert!(
         report.backup_created.is_some(),
         "A backup is taken before migration 24"
@@ -1619,8 +1619,8 @@ fn test_v24_to_v25_adds_the_link_check_cache_with_backup_and_keeps_everything() 
 
     let (db, report) = Db::init(paths.clone()).expect("Init DB applying v25");
     assert_eq!(report.initial_version, 24);
-    assert_eq!(report.current_version, 26);
-    assert_eq!(report.applied_count, 2);
+    assert_eq!(report.current_version, 27);
+    assert_eq!(report.applied_count, 3);
     assert!(
         report.backup_created.is_some(),
         "A backup is taken before migration 25"
@@ -1700,8 +1700,8 @@ fn test_v25_to_v26_adds_follows_and_the_feed_with_backup_and_keeps_everything() 
 
     let (db, report) = Db::init(paths.clone()).expect("Init DB applying v26");
     assert_eq!(report.initial_version, 25);
-    assert_eq!(report.current_version, 26);
-    assert_eq!(report.applied_count, 1);
+    assert_eq!(report.current_version, 27);
+    assert_eq!(report.applied_count, 2);
     assert!(
         report.backup_created.is_some(),
         "A backup is taken before migration 26"
