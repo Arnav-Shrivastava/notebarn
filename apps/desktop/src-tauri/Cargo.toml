@@ -1,6 +1,6 @@
 [package]
 name = "notebarn"
-version = "0.7.0"
+version = "1.0.0-rc.1"
 description = "Notebarn desktop app"
 authors = ["The Notebarn contributors"]
 license = "GPL-3.0-or-later"
