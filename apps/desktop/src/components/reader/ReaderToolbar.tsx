@@ -164,7 +164,7 @@ export const ReaderToolbar: React.FC<ReaderToolbarProps> = ({
           <form onSubmit={handlePageInputSubmit} className="flex items-center gap-1 text-xs">
             <input
               type="text"
-              className="w-10 rounded border border-border bg-background px-1.5 py-0.5 text-center text-text text-xs focus:border-accent focus:outline-none"
+              className="w-10 rounded border border-border bg-page px-1.5 py-0.5 text-center text-text-primary text-xs focus:border-accent focus:outline-none"
               value={pageInput}
               onChange={(e) => setPageInput(e.target.value)}
               onBlur={() => setPageInput(String(currentPage))}
@@ -288,7 +288,7 @@ export const ReaderToolbar: React.FC<ReaderToolbarProps> = ({
           <select
             value={Math.round(scale * 100)}
             onChange={(e) => onZoomChange(Number(e.target.value) / 100)}
-            className="rounded border border-border bg-background px-1.5 py-0.5 text-xs text-text focus:outline-none"
+            className="rounded border border-border bg-page px-1.5 py-0.5 text-xs text-text-primary focus:outline-none"
             aria-label={t('readerToolbar.zoom_level')}
           >
             <option value="50">50%</option>

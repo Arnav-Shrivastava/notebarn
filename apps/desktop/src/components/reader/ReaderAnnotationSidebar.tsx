@@ -369,7 +369,7 @@ export const ReaderAnnotationSidebar: React.FC<ReaderAnnotationSidebarProps> = (
           <select
             value={filterType}
             onChange={(e) => setFilterType(e.target.value as AnnotationType | 'all')}
-            className="rounded border border-border bg-background px-1 py-0.5 text-[11px] text-text-secondary focus:outline-none"
+            className="rounded border border-border bg-page px-1 py-0.5 text-[11px] text-text-secondary focus:outline-none"
             aria-label={t('readerAnnotationSidebar.filter_by_type')}
           >
             <option value="all">{t('readerAnnotationSidebar.all_types')}</option>
@@ -630,7 +630,7 @@ export const ReaderAnnotationSidebar: React.FC<ReaderAnnotationSidebarProps> = (
                             onChange={(e) => setEditComment(e.target.value)}
                             placeholder={t('readerAnnotationSidebar.add_your_note_thought')}
                             rows={2}
-                            className="w-full rounded border border-border bg-background p-1.5 text-xs text-text focus:border-accent focus:outline-none"
+                            className="w-full rounded border border-border bg-page p-1.5 text-xs text-text-primary focus:border-accent focus:outline-none"
                           />
                           <div className="flex items-center justify-end gap-1.5">
                             <button
