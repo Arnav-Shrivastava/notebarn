@@ -1,0 +1,12 @@
+{
+  "name": "@notebarn/spike-tectonic",
+  "version": "0.7.0",
+  "private": true,
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "setup": "node setup-bin.mjs",
+    "benchmark": "node setup-bin.mjs && node run-benchmark.mjs",
+    "screenshots": "node generate-screenshots.mjs"
+  }
+}

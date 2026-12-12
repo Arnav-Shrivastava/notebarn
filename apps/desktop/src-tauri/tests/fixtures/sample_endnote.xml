@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xml>
+  <records>
+    <record>
+      <ref-type name="Journal Article">17</ref-type>
+      <contributors>
+        <authors>
+          <author>Einstein, Albert</author>
+        </authors>
+      </contributors>
+      <titles>
+        <title>Zur Elektrodynamik bewegter Korper</title>
+        <secondary-title>Annalen der Physik</secondary-title>
+      </titles>
+      <dates>
+        <year>1905</year>
+      </dates>
+      <volume>17</volume>
+      <pages>891-921</pages>
+      <electronic-resource-num>10.1002/andp.19053221004</electronic-resource-num>
+    </record>
+  </records>
+</xml>

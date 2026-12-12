@@ -1,0 +1,2213 @@
+{
+  "widths": [
+    640,
+    1200
+  ],
+  "images": {
+    "onboarding-tour": {
+      "alt": "The first step of the tour, a small card beside the library with the Add item button outlined.",
+      "caption": "The tour sits beside the real screen and points at the control it is about.",
+      "article": "start",
+      "section": "tour",
+      "also": [],
+      "annotations": [],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "94073b0d",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "onboarding-tour.640.avif",
+                "bytes": 12089
+              },
+              "1200": {
+                "file": "onboarding-tour.1200.avif",
+                "bytes": 38207
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "onboarding-tour.640.webp",
+                "bytes": 17572
+              },
+              "1200": {
+                "file": "onboarding-tour.1200.webp",
+                "bytes": 49804
+              }
+            },
+            "png": {
+              "file": "onboarding-tour.png",
+              "bytes": 81105
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "e9435f8b",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "onboarding-tour-dark.640.avif",
+                "bytes": 12756
+              },
+              "1200": {
+                "file": "onboarding-tour-dark.1200.avif",
+                "bytes": 40207
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "onboarding-tour-dark.640.webp",
+                "bytes": 18550
+              },
+              "1200": {
+                "file": "onboarding-tour-dark.1200.webp",
+                "bytes": 51116
+              }
+            },
+            "png": {
+              "file": "onboarding-tour-dark.png",
+              "bytes": 78703
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "library-overview": {
+      "alt": "The library: a table of seven papers with their authors, years and publications, and a toolbar with Check references, Import and Export.",
+      "caption": "The library is a table. Search, Filter, Sort and Group sit above it, and Import and Export in the toolbar.",
+      "article": "library",
+      "section": "find",
+      "also": [],
+      "annotations": [],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "53efd0e0",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "library-overview.640.avif",
+                "bytes": 11248
+              },
+              "1200": {
+                "file": "library-overview.1200.avif",
+                "bytes": 36374
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "library-overview.640.webp",
+                "bytes": 15700
+              },
+              "1200": {
+                "file": "library-overview.1200.webp",
+                "bytes": 45186
+              }
+            },
+            "png": {
+              "file": "library-overview.png",
+              "bytes": 74560
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "1a6b09cf",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "library-overview-dark.640.avif",
+                "bytes": 12125
+              },
+              "1200": {
+                "file": "library-overview-dark.1200.avif",
+                "bytes": 38825
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "library-overview-dark.640.webp",
+                "bytes": 16708
+              },
+              "1200": {
+                "file": "library-overview-dark.1200.webp",
+                "bytes": 47806
+              }
+            },
+            "png": {
+              "file": "library-overview-dark.png",
+              "bytes": 75387
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "library-import": {
+      "alt": "The library with the Add item window open, ready for a DOI, a web address or typed details.",
+      "caption": "Choose Add item, then paste a DOI or type the details. You can also drop a PDF onto the library.",
+      "article": "library",
+      "section": "add",
+      "also": [],
+      "annotations": [],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "43747241",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "library-import.640.avif",
+                "bytes": 8739
+              },
+              "1200": {
+                "file": "library-import.1200.avif",
+                "bytes": 25839
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "library-import.640.webp",
+                "bytes": 11456
+              },
+              "1200": {
+                "file": "library-import.1200.webp",
+                "bytes": 31984
+              }
+            },
+            "png": {
+              "file": "library-import.png",
+              "bytes": 54168
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "9ea07182",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "library-import-dark.640.avif",
+                "bytes": 8903
+              },
+              "1200": {
+                "file": "library-import-dark.1200.avif",
+                "bytes": 26331
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "library-import-dark.640.webp",
+                "bytes": 11650
+              },
+              "1200": {
+                "file": "library-import-dark.1200.webp",
+                "bytes": 32056
+              }
+            },
+            "png": {
+              "file": "library-import-dark.png",
+              "bytes": 53282
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "reader-highlight": {
+      "alt": "A paper open in the reader with a highlighted passage and the highlight tool outlined in the toolbar.",
+      "caption": "Select the highlight tool, then drag over text. Add a note to keep your thought with the passage.",
+      "article": "reading",
+      "section": "highlight",
+      "also": [],
+      "annotations": [
+        {
+          "number": 1,
+          "label": "Highlight tool"
+        }
+      ],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "7d91e16a",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "reader-highlight.640.avif",
+                "bytes": 7357
+              },
+              "1200": {
+                "file": "reader-highlight.1200.avif",
+                "bytes": 20911
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "reader-highlight.640.webp",
+                "bytes": 10250
+              },
+              "1200": {
+                "file": "reader-highlight.1200.webp",
+                "bytes": 27758
+              }
+            },
+            "png": {
+              "file": "reader-highlight.png",
+              "bytes": 42904
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "9db05c28",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "reader-highlight-dark.640.avif",
+                "bytes": 7535
+              },
+              "1200": {
+                "file": "reader-highlight-dark.1200.avif",
+                "bytes": 21931
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "reader-highlight-dark.640.webp",
+                "bytes": 10360
+              },
+              "1200": {
+                "file": "reader-highlight-dark.1200.webp",
+                "bytes": 27594
+              }
+            },
+            "png": {
+              "file": "reader-highlight-dark.png",
+              "bytes": 38972
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "writing-database": {
+      "alt": "The Projects database shown as a table with one row, the views All projects and By status, and Filter, Sort and Group controls.",
+      "caption": "A database is a table of rows with views. Add a view with the plus beside the view names.",
+      "article": "writing",
+      "section": "databases",
+      "also": [],
+      "annotations": [],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "617addea",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "writing-database.640.avif",
+                "bytes": 6805
+              },
+              "1200": {
+                "file": "writing-database.1200.avif",
+                "bytes": 18768
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "writing-database.640.webp",
+                "bytes": 8502
+              },
+              "1200": {
+                "file": "writing-database.1200.webp",
+                "bytes": 23492
+              }
+            },
+            "png": {
+              "file": "writing-database.png",
+              "bytes": 38377
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "7e05fb88",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "writing-database-dark.640.avif",
+                "bytes": 7160
+              },
+              "1200": {
+                "file": "writing-database-dark.1200.avif",
+                "bytes": 19699
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "writing-database-dark.640.webp",
+                "bytes": 8824
+              },
+              "1200": {
+                "file": "writing-database-dark.1200.webp",
+                "bytes": 24174
+              }
+            },
+            "png": {
+              "file": "writing-database-dark.png",
+              "bytes": 37907
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "canvas-connect": {
+      "alt": "A canvas with two cards joined by an arrow and a paper placed below them.",
+      "caption": "Add cards, put a paper on the board, and connect two cards with the connector tool.",
+      "article": "canvas",
+      "section": "connect",
+      "also": [],
+      "annotations": [
+        {
+          "number": 1,
+          "label": "Card tool"
+        },
+        {
+          "number": 2,
+          "label": "Connector tool"
+        }
+      ],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "4177884a",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "canvas-connect.640.avif",
+                "bytes": 6248
+              },
+              "1200": {
+                "file": "canvas-connect.1200.avif",
+                "bytes": 16844
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "canvas-connect.640.webp",
+                "bytes": 8036
+              },
+              "1200": {
+                "file": "canvas-connect.1200.webp",
+                "bytes": 21872
+              }
+            },
+            "png": {
+              "file": "canvas-connect.png",
+              "bytes": 34681
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "48453003",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "canvas-connect-dark.640.avif",
+                "bytes": 6572
+              },
+              "1200": {
+                "file": "canvas-connect-dark.1200.avif",
+                "bytes": 17558
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "canvas-connect-dark.640.webp",
+                "bytes": 8146
+              },
+              "1200": {
+                "file": "canvas-connect-dark.1200.webp",
+                "bytes": 21588
+              }
+            },
+            "png": {
+              "file": "canvas-connect-dark.png",
+              "bytes": 32593
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "citations-insert": {
+      "alt": "A page with a sentence that cites a paper, and a bibliography block listing it below.",
+      "caption": "Type / and choose Citation to cite a paper. A Bibliography block lists everything you cited.",
+      "article": "cite",
+      "section": "list",
+      "also": [
+        {
+          "article": "example_review",
+          "section": "four"
+        }
+      ],
+      "annotations": [],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "9304655f",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "citations-insert.640.avif",
+                "bytes": 6656
+              },
+              "1200": {
+                "file": "citations-insert.1200.avif",
+                "bytes": 18917
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "citations-insert.640.webp",
+                "bytes": 8274
+              },
+              "1200": {
+                "file": "citations-insert.1200.webp",
+                "bytes": 23650
+              }
+            },
+            "png": {
+              "file": "citations-insert.png",
+              "bytes": 38032
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "358ac1a5",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "citations-insert-dark.640.avif",
+                "bytes": 7200
+              },
+              "1200": {
+                "file": "citations-insert-dark.1200.avif",
+                "bytes": 20437
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "citations-insert-dark.640.webp",
+                "bytes": 8680
+              },
+              "1200": {
+                "file": "citations-insert-dark.1200.webp",
+                "bytes": 24550
+              }
+            },
+            "png": {
+              "file": "citations-insert-dark.png",
+              "bytes": 36898
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "verify-results": {
+      "alt": "The Verification results window listing papers, each labelled Could not check, with the reason in plain words and Open and Dismiss buttons.",
+      "caption": "Each result is a flag to look at, with the reason in plain words. Here the online lookups are off, so Notebarn says it could not check, and says nothing more.",
+      "article": "check",
+      "section": "read",
+      "also": [
+        {
+          "article": "example_review",
+          "section": "seven"
+        }
+      ],
+      "annotations": [],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "83ef27af",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "verify-results.640.avif",
+                "bytes": 11446
+              },
+              "1200": {
+                "file": "verify-results.1200.avif",
+                "bytes": 37548
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "verify-results.640.webp",
+                "bytes": 15838
+              },
+              "1200": {
+                "file": "verify-results.1200.webp",
+                "bytes": 51750
+              }
+            },
+            "png": {
+              "file": "verify-results.png",
+              "bytes": 83129
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "6c4baaa2",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "verify-results-dark.640.avif",
+                "bytes": 11743
+              },
+              "1200": {
+                "file": "verify-results-dark.1200.avif",
+                "bytes": 36936
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "verify-results-dark.640.webp",
+                "bytes": 16642
+              },
+              "1200": {
+                "file": "verify-results-dark.1200.webp",
+                "bytes": 52878
+              }
+            },
+            "png": {
+              "file": "verify-results-dark.png",
+              "bytes": 82234
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "settings-online": {
+      "alt": "Settings open on Online lookups, starting with Retraction notices, a button to download the retraction list, and switches that are off by default.",
+      "caption": "Settings, Online lookups lists every service Notebarn can ask and what it is sent. Each one has its own switch.",
+      "article": "check",
+      "section": "lookups",
+      "also": [],
+      "annotations": [],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "251fdd0c",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "settings-online.640.avif",
+                "bytes": 11778
+              },
+              "1200": {
+                "file": "settings-online.1200.avif",
+                "bytes": 38325
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "settings-online.640.webp",
+                "bytes": 16612
+              },
+              "1200": {
+                "file": "settings-online.1200.webp",
+                "bytes": 51118
+              }
+            },
+            "png": {
+              "file": "settings-online.png",
+              "bytes": 72029
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "b0ed8d73",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "settings-online-dark.640.avif",
+                "bytes": 12240
+              },
+              "1200": {
+                "file": "settings-online-dark.1200.avif",
+                "bytes": 39392
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "settings-online-dark.640.webp",
+                "bytes": 16892
+              },
+              "1200": {
+                "file": "settings-online-dark.1200.webp",
+                "bytes": 51344
+              }
+            },
+            "png": {
+              "file": "settings-online-dark.png",
+              "bytes": 71113
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "explore-tab": {
+      "alt": "A paper open in the side panel on its Explore tab, which says what it will send before it asks anything, with a Show the lists button.",
+      "caption": "The Explore tab says what it will send, one DOI, and only lists related work when you choose Show the lists.",
+      "article": "discover",
+      "section": "explore",
+      "also": [],
+      "annotations": [],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "d43cad34",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "explore-tab.640.avif",
+                "bytes": 13937
+              },
+              "1200": {
+                "file": "explore-tab.1200.avif",
+                "bytes": 42365
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "explore-tab.640.webp",
+                "bytes": 20746
+              },
+              "1200": {
+                "file": "explore-tab.1200.webp",
+                "bytes": 60492
+              }
+            },
+            "png": {
+              "file": "explore-tab.png",
+              "bytes": 98614
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "ba90c7ab",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "explore-tab-dark.640.avif",
+                "bytes": 15090
+              },
+              "1200": {
+                "file": "explore-tab-dark.1200.avif",
+                "bytes": 46270
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "explore-tab-dark.640.webp",
+                "bytes": 22252
+              },
+              "1200": {
+                "file": "explore-tab-dark.1200.webp",
+                "bytes": 64028
+              }
+            },
+            "png": {
+              "file": "explore-tab-dark.png",
+              "bytes": 105973
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "feed-view": {
+      "alt": "The Feed page with Follow and Show menus, Check now and Mark all seen buttons, and a note that nothing is followed yet.",
+      "caption": "The Feed lists new papers found by what you follow. Nothing is checked until you choose Check now.",
+      "article": "discover",
+      "section": "feed",
+      "also": [],
+      "annotations": [],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "8686edd0",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "feed-view.640.avif",
+                "bytes": 6302
+              },
+              "1200": {
+                "file": "feed-view.1200.avif",
+                "bytes": 18607
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "feed-view.640.webp",
+                "bytes": 8712
+              },
+              "1200": {
+                "file": "feed-view.1200.webp",
+                "bytes": 25222
+              }
+            },
+            "png": {
+              "file": "feed-view.png",
+              "bytes": 39145
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "5ed768a2",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "feed-view-dark.640.avif",
+                "bytes": 6574
+              },
+              "1200": {
+                "file": "feed-view-dark.1200.avif",
+                "bytes": 19678
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "feed-view-dark.640.webp",
+                "bytes": 9224
+              },
+              "1200": {
+                "file": "feed-view-dark.1200.webp",
+                "bytes": 25866
+              }
+            },
+            "png": {
+              "file": "feed-view-dark.png",
+              "bytes": 40442
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "backup-restore": {
+      "alt": "Settings open on Backups, with the Back up now button outlined above the list of saved backups.",
+      "caption": "Back up now makes a copy at once. Copy your backups to a USB drive or another disk from time to time.",
+      "article": "backups",
+      "section": "make",
+      "also": [
+        {
+          "article": "example_recover",
+          "section": "one"
+        }
+      ],
+      "annotations": [
+        {
+          "number": 1,
+          "label": "Back up now"
+        }
+      ],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "0f1e424a",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "backup-restore.640.avif",
+                "bytes": 10874
+              },
+              "1200": {
+                "file": "backup-restore.1200.avif",
+                "bytes": 33799
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "backup-restore.640.webp",
+                "bytes": 14722
+              },
+              "1200": {
+                "file": "backup-restore.1200.webp",
+                "bytes": 44678
+              }
+            },
+            "png": {
+              "file": "backup-restore.png",
+              "bytes": 71509
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "036e38a5",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "backup-restore-dark.640.avif",
+                "bytes": 11504
+              },
+              "1200": {
+                "file": "backup-restore-dark.1200.avif",
+                "bytes": 35682
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "backup-restore-dark.640.webp",
+                "bytes": 15514
+              },
+              "1200": {
+                "file": "backup-restore-dark.1200.webp",
+                "bytes": 44402
+              }
+            },
+            "png": {
+              "file": "backup-restore-dark.png",
+              "bytes": 67483
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "backup-confirm": {
+      "alt": "The confirmation that says the library will go back to how it was on a date and that the current state is saved first.",
+      "caption": "Restore the backup from a date. What is there now is saved as a backup first.",
+      "article": "backups",
+      "section": "restore",
+      "also": [
+        {
+          "article": "example_recover",
+          "section": "three"
+        }
+      ],
+      "annotations": [],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "dbae5e90",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "backup-confirm.640.avif",
+                "bytes": 7286
+              },
+              "1200": {
+                "file": "backup-confirm.1200.avif",
+                "bytes": 22249
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "backup-confirm.640.webp",
+                "bytes": 9582
+              },
+              "1200": {
+                "file": "backup-confirm.1200.webp",
+                "bytes": 29620
+              }
+            },
+            "png": {
+              "file": "backup-confirm.png",
+              "bytes": 37662
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "9da951a7",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "backup-confirm-dark.640.avif",
+                "bytes": 7446
+              },
+              "1200": {
+                "file": "backup-confirm-dark.1200.avif",
+                "bytes": 22620
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "backup-confirm-dark.640.webp",
+                "bytes": 9716
+              },
+              "1200": {
+                "file": "backup-confirm-dark.1200.webp",
+                "bytes": 29256
+              }
+            },
+            "png": {
+              "file": "backup-confirm-dark.png",
+              "bytes": 40115
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "ai-settings": {
+      "alt": "Settings open on AI, with no key saved and the key field outlined.",
+      "caption": "AI is off until you add your own key. Nothing is sent without showing you what first.",
+      "article": "ai",
+      "section": "own",
+      "also": [],
+      "annotations": [
+        {
+          "number": 1,
+          "label": "Your own key"
+        }
+      ],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "web",
+          "version": "f6f9cf42",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "ai-settings.640.avif",
+                "bytes": 11759
+              },
+              "1200": {
+                "file": "ai-settings.1200.avif",
+                "bytes": 34711
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "ai-settings.640.webp",
+                "bytes": 15268
+              },
+              "1200": {
+                "file": "ai-settings.1200.webp",
+                "bytes": 43884
+              }
+            },
+            "png": {
+              "file": "ai-settings.png",
+              "bytes": 72131
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "web",
+          "version": "640de070",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "ai-settings-dark.640.avif",
+                "bytes": 12191
+              },
+              "1200": {
+                "file": "ai-settings-dark.1200.avif",
+                "bytes": 36985
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "ai-settings-dark.640.webp",
+                "bytes": 15978
+              },
+              "1200": {
+                "file": "ai-settings-dark.1200.webp",
+                "bytes": 44980
+              }
+            },
+            "png": {
+              "file": "ai-settings-dark.png",
+              "bytes": 70966
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "shortcuts-sheet": {
+      "alt": "The keyboard shortcuts sheet, listing shortcuts under General, Navigation, Pages and View.",
+      "caption": "Press Ctrl+/ (Cmd+/ on a Mac) to see every shortcut.",
+      "article": "shortcuts",
+      "section": "sheet",
+      "also": [],
+      "annotations": [],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "579f9523",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "shortcuts-sheet.640.avif",
+                "bytes": 9027
+              },
+              "1200": {
+                "file": "shortcuts-sheet.1200.avif",
+                "bytes": 27328
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "shortcuts-sheet.640.webp",
+                "bytes": 12114
+              },
+              "1200": {
+                "file": "shortcuts-sheet.1200.webp",
+                "bytes": 35288
+              }
+            },
+            "png": {
+              "file": "shortcuts-sheet.png",
+              "bytes": 55467
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "6e7b66d3",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "shortcuts-sheet-dark.640.avif",
+                "bytes": 9752
+              },
+              "1200": {
+                "file": "shortcuts-sheet-dark.1200.avif",
+                "bytes": 28190
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "shortcuts-sheet-dark.640.webp",
+                "bytes": 12642
+              },
+              "1200": {
+                "file": "shortcuts-sheet-dark.1200.webp",
+                "bytes": 35700
+              }
+            },
+            "png": {
+              "file": "shortcuts-sheet-dark.png",
+              "bytes": 53504
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "trash-view": {
+      "alt": "The Trash window with tabs for Pages, References, Database rows, Databases, Canvases and Canvas items, and a deleted page with Restore and Delete forever buttons.",
+      "caption": "Deleted items wait in the Trash until you restore them or delete them for good.",
+      "article": "troubleshooting",
+      "section": "deleted",
+      "also": [
+        {
+          "article": "example_recover",
+          "section": "two"
+        }
+      ],
+      "annotations": [],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "10924883",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "trash-view.640.avif",
+                "bytes": 8736
+              },
+              "1200": {
+                "file": "trash-view.1200.avif",
+                "bytes": 24449
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "trash-view.640.webp",
+                "bytes": 11578
+              },
+              "1200": {
+                "file": "trash-view.1200.webp",
+                "bytes": 30464
+              }
+            },
+            "png": {
+              "file": "trash-view.png",
+              "bytes": 45772
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "e041a9ba",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "trash-view-dark.640.avif",
+                "bytes": 8870
+              },
+              "1200": {
+                "file": "trash-view-dark.1200.avif",
+                "bytes": 25027
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "trash-view-dark.640.webp",
+                "bytes": 11844
+              },
+              "1200": {
+                "file": "trash-view-dark.1200.webp",
+                "bytes": 30408
+              }
+            },
+            "png": {
+              "file": "trash-view-dark.png",
+              "bytes": 46934
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "settings-about": {
+      "alt": "Settings open on About, showing the app version, the database version, the operating system, and the note that release builds are not code-signed, with the update check switch below it.",
+      "caption": "Settings, About shows the version to give when you report a problem, says that release builds are not code-signed, and holds the switch for update checks.",
+      "article": "troubleshooting",
+      "section": "report",
+      "also": [
+        {
+          "article": "install",
+          "section": "unsigned"
+        }
+      ],
+      "annotations": [],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "7f9d0ff3",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "settings-about.640.avif",
+                "bytes": 10279
+              },
+              "1200": {
+                "file": "settings-about.1200.avif",
+                "bytes": 31098
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "settings-about.640.webp",
+                "bytes": 13150
+              },
+              "1200": {
+                "file": "settings-about.1200.webp",
+                "bytes": 40890
+              }
+            },
+            "png": {
+              "file": "settings-about.png",
+              "bytes": 59443
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "76d56ce7",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "settings-about-dark.640.avif",
+                "bytes": 10702
+              },
+              "1200": {
+                "file": "settings-about-dark.1200.avif",
+                "bytes": 31662
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "settings-about-dark.640.webp",
+                "bytes": 13180
+              },
+              "1200": {
+                "file": "settings-about-dark.1200.webp",
+                "bytes": 41118
+              }
+            },
+            "png": {
+              "file": "settings-about-dark.png",
+              "bytes": 57703
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "settings-storage": {
+      "alt": "Settings open on Library and Storage, starting with the Citation style list, with the storage section further down.",
+      "caption": "Settings, Library and Storage: scroll down to see where your library is kept on this computer.",
+      "article": "faq",
+      "section": "data",
+      "also": [],
+      "annotations": [],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "c25d1de6",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "settings-storage.640.avif",
+                "bytes": 10930
+              },
+              "1200": {
+                "file": "settings-storage.1200.avif",
+                "bytes": 33614
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "settings-storage.640.webp",
+                "bytes": 15156
+              },
+              "1200": {
+                "file": "settings-storage.1200.webp",
+                "bytes": 43048
+              }
+            },
+            "png": {
+              "file": "settings-storage.png",
+              "bytes": 71534
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "0bd82e6d",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "settings-storage-dark.640.avif",
+                "bytes": 11461
+              },
+              "1200": {
+                "file": "settings-storage-dark.1200.avif",
+                "bytes": 34858
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "settings-storage-dark.640.webp",
+                "bytes": 15466
+              },
+              "1200": {
+                "file": "settings-storage-dark.1200.webp",
+                "bytes": 44174
+              }
+            },
+            "png": {
+              "file": "settings-storage-dark.png",
+              "bytes": 62490
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "zotero-library": {
+      "alt": "The library with the Import button outlined in the toolbar.",
+      "caption": "Step 1: the Import button in the Library toolbar.",
+      "article": "example_zotero",
+      "section": "one",
+      "also": [],
+      "annotations": [
+        {
+          "number": 1,
+          "label": "Import"
+        }
+      ],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "92392009",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "zotero-library.640.avif",
+                "bytes": 11397
+              },
+              "1200": {
+                "file": "zotero-library.1200.avif",
+                "bytes": 36347
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "zotero-library.640.webp",
+                "bytes": 16454
+              },
+              "1200": {
+                "file": "zotero-library.1200.webp",
+                "bytes": 47862
+              }
+            },
+            "png": {
+              "file": "zotero-library.png",
+              "bytes": 75100
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "5e12e33b",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "zotero-library-dark.640.avif",
+                "bytes": 12214
+              },
+              "1200": {
+                "file": "zotero-library-dark.1200.avif",
+                "bytes": 38747
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "zotero-library-dark.640.webp",
+                "bytes": 16840
+              },
+              "1200": {
+                "file": "zotero-library-dark.1200.webp",
+                "bytes": 48366
+              }
+            },
+            "png": {
+              "file": "zotero-library-dark.png",
+              "bytes": 77817
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "zotero-wizard-format": {
+      "alt": "The import window listing the formats it can read, including Zotero Data Directory, BibTeX and RIS.",
+      "caption": "Step 2: the import window asks which format you are bringing in.",
+      "article": "example_zotero",
+      "section": "two",
+      "also": [],
+      "annotations": [],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "5a93e264",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "zotero-wizard-format.640.avif",
+                "bytes": 9345
+              },
+              "1200": {
+                "file": "zotero-wizard-format.1200.avif",
+                "bytes": 29651
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "zotero-wizard-format.640.webp",
+                "bytes": 12146
+              },
+              "1200": {
+                "file": "zotero-wizard-format.1200.webp",
+                "bytes": 39024
+              }
+            },
+            "png": {
+              "file": "zotero-wizard-format.png",
+              "bytes": 57411
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "bff8aeac",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "zotero-wizard-format-dark.640.avif",
+                "bytes": 9919
+              },
+              "1200": {
+                "file": "zotero-wizard-format-dark.1200.avif",
+                "bytes": 30779
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "zotero-wizard-format-dark.640.webp",
+                "bytes": 12586
+              },
+              "1200": {
+                "file": "zotero-wizard-format-dark.1200.webp",
+                "bytes": 39850
+              }
+            },
+            "png": {
+              "file": "zotero-wizard-format-dark.png",
+              "bytes": 59032
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "zotero-wizard-paste": {
+      "alt": "The import window with BibTeX chosen and the text of the sample file pasted into the box.",
+      "caption": "Step 3: choose BibTeX and paste the text of sample-library.bib.",
+      "article": "example_zotero",
+      "section": "three",
+      "also": [],
+      "annotations": [],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "4be30136",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "zotero-wizard-paste.640.avif",
+                "bytes": 9738
+              },
+              "1200": {
+                "file": "zotero-wizard-paste.1200.avif",
+                "bytes": 30535
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "zotero-wizard-paste.640.webp",
+                "bytes": 13348
+              },
+              "1200": {
+                "file": "zotero-wizard-paste.1200.webp",
+                "bytes": 39692
+              }
+            },
+            "png": {
+              "file": "zotero-wizard-paste.png",
+              "bytes": 67470
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "7edd43e3",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "zotero-wizard-paste-dark.640.avif",
+                "bytes": 10270
+              },
+              "1200": {
+                "file": "zotero-wizard-paste-dark.1200.avif",
+                "bytes": 31635
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "zotero-wizard-paste-dark.640.webp",
+                "bytes": 13604
+              },
+              "1200": {
+                "file": "zotero-wizard-paste-dark.1200.webp",
+                "bytes": 40928
+              }
+            },
+            "png": {
+              "file": "zotero-wizard-paste-dark.png",
+              "bytes": 62273
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "zotero-wizard-summary": {
+      "alt": "The inspection summary, saying how many references were found with a few sample items.",
+      "caption": "Step 4: the summary says what was found before anything is added.",
+      "article": "example_zotero",
+      "section": "four",
+      "also": [],
+      "annotations": [],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "786a7a67",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "zotero-wizard-summary.640.avif",
+                "bytes": 8421
+              },
+              "1200": {
+                "file": "zotero-wizard-summary.1200.avif",
+                "bytes": 25530
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "zotero-wizard-summary.640.webp",
+                "bytes": 10442
+              },
+              "1200": {
+                "file": "zotero-wizard-summary.1200.webp",
+                "bytes": 31326
+              }
+            },
+            "png": {
+              "file": "zotero-wizard-summary.png",
+              "bytes": 51282
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "34a96781",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "zotero-wizard-summary-dark.640.avif",
+                "bytes": 8754
+              },
+              "1200": {
+                "file": "zotero-wizard-summary-dark.1200.avif",
+                "bytes": 26324
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "zotero-wizard-summary-dark.640.webp",
+                "bytes": 11052
+              },
+              "1200": {
+                "file": "zotero-wizard-summary-dark.1200.webp",
+                "bytes": 32378
+              }
+            },
+            "png": {
+              "file": "zotero-wizard-summary-dark.png",
+              "bytes": 48452
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "zotero-wizard-done": {
+      "alt": "The import window after it finished, showing how many references were added and how many duplicates were skipped.",
+      "caption": "Step 5: the result says how many references were added.",
+      "article": "example_zotero",
+      "section": "five",
+      "also": [],
+      "annotations": [],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "4af2313f",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "zotero-wizard-done.640.avif",
+                "bytes": 11942
+              },
+              "1200": {
+                "file": "zotero-wizard-done.1200.avif",
+                "bytes": 35888
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "zotero-wizard-done.640.webp",
+                "bytes": 14980
+              },
+              "1200": {
+                "file": "zotero-wizard-done.1200.webp",
+                "bytes": 46034
+              }
+            },
+            "png": {
+              "file": "zotero-wizard-done.png",
+              "bytes": 81894
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "b20f1a1c",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "zotero-wizard-done-dark.640.avif",
+                "bytes": 12365
+              },
+              "1200": {
+                "file": "zotero-wizard-done-dark.1200.avif",
+                "bytes": 37068
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "zotero-wizard-done-dark.640.webp",
+                "bytes": 15730
+              },
+              "1200": {
+                "file": "zotero-wizard-done-dark.1200.webp",
+                "bytes": 46786
+              }
+            },
+            "png": {
+              "file": "zotero-wizard-done-dark.png",
+              "bytes": 70968
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "zotero-library-after": {
+      "alt": "The library table now listing fifteen items: the eight invented papers from the sample file and the seven already in the sample workspace.",
+      "caption": "Step 6: the imported papers are in All Items.",
+      "article": "example_zotero",
+      "section": "six",
+      "also": [],
+      "annotations": [],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "0bcbbd11",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "zotero-library-after.640.avif",
+                "bytes": 16741
+              },
+              "1200": {
+                "file": "zotero-library-after.1200.avif",
+                "bytes": 53902
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "zotero-library-after.640.webp",
+                "bytes": 24390
+              },
+              "1200": {
+                "file": "zotero-library-after.1200.webp",
+                "bytes": 70870
+              }
+            },
+            "png": {
+              "file": "zotero-library-after.png",
+              "bytes": 116627
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "16e387d6",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "zotero-library-after-dark.640.avif",
+                "bytes": 18069
+              },
+              "1200": {
+                "file": "zotero-library-after-dark.1200.avif",
+                "bytes": 57491
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "zotero-library-after-dark.640.webp",
+                "bytes": 26678
+              },
+              "1200": {
+                "file": "zotero-library-after-dark.1200.webp",
+                "bytes": 75936
+              }
+            },
+            "png": {
+              "file": "zotero-library-after-dark.png",
+              "bytes": 122234
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "review-new-page": {
+      "alt": "A new empty page with a title typed at the top.",
+      "caption": "Step 1: a new page with its title.",
+      "article": "example_review",
+      "section": "one",
+      "also": [],
+      "annotations": [],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "ededb94b",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "review-new-page.640.avif",
+                "bytes": 6278
+              },
+              "1200": {
+                "file": "review-new-page.1200.avif",
+                "bytes": 15632
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "review-new-page.640.webp",
+                "bytes": 7432
+              },
+              "1200": {
+                "file": "review-new-page.1200.webp",
+                "bytes": 20484
+              }
+            },
+            "png": {
+              "file": "review-new-page.png",
+              "bytes": 31516
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "03683c7f",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "review-new-page-dark.640.avif",
+                "bytes": 6554
+              },
+              "1200": {
+                "file": "review-new-page-dark.1200.avif",
+                "bytes": 16601
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "review-new-page-dark.640.webp",
+                "bytes": 7868
+              },
+              "1200": {
+                "file": "review-new-page-dark.1200.webp",
+                "bytes": 21070
+              }
+            },
+            "png": {
+              "file": "review-new-page-dark.png",
+              "bytes": 28838
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "review-slash-menu": {
+      "alt": "A page with the slash menu open and Citation listed among the choices.",
+      "caption": "Step 2: type a slash and choose Citation.",
+      "article": "example_review",
+      "section": "two",
+      "also": [],
+      "annotations": [],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "dec303bc",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "review-slash-menu.640.avif",
+                "bytes": 7020
+              },
+              "1200": {
+                "file": "review-slash-menu.1200.avif",
+                "bytes": 18775
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "review-slash-menu.640.webp",
+                "bytes": 8568
+              },
+              "1200": {
+                "file": "review-slash-menu.1200.webp",
+                "bytes": 23770
+              }
+            },
+            "png": {
+              "file": "review-slash-menu.png",
+              "bytes": 39475
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "4be5512a",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "review-slash-menu-dark.640.avif",
+                "bytes": 7327
+              },
+              "1200": {
+                "file": "review-slash-menu-dark.1200.avif",
+                "bytes": 19649
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "review-slash-menu-dark.640.webp",
+                "bytes": 9004
+              },
+              "1200": {
+                "file": "review-slash-menu-dark.1200.webp",
+                "bytes": 24322
+              }
+            },
+            "png": {
+              "file": "review-slash-menu-dark.png",
+              "bytes": 35308
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "review-citation-picker": {
+      "alt": "The citation picker open under a sentence, with a REFERENCES list of papers from the library and a section to quote a highlight.",
+      "caption": "Step 3: choose the paper to cite from your library.",
+      "article": "example_review",
+      "section": "three",
+      "also": [],
+      "annotations": [],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "e289066a",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "review-citation-picker.640.avif",
+                "bytes": 7960
+              },
+              "1200": {
+                "file": "review-citation-picker.1200.avif",
+                "bytes": 22866
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "review-citation-picker.640.webp",
+                "bytes": 10626
+              },
+              "1200": {
+                "file": "review-citation-picker.1200.webp",
+                "bytes": 30950
+              }
+            },
+            "png": {
+              "file": "review-citation-picker.png",
+              "bytes": 55435
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "8619f479",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "review-citation-picker-dark.640.avif",
+                "bytes": 8619
+              },
+              "1200": {
+                "file": "review-citation-picker-dark.1200.avif",
+                "bytes": 24212
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "review-citation-picker-dark.640.webp",
+                "bytes": 11120
+              },
+              "1200": {
+                "file": "review-citation-picker-dark.1200.webp",
+                "bytes": 31400
+              }
+            },
+            "png": {
+              "file": "review-citation-picker-dark.png",
+              "bytes": 48365
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "review-style-picker": {
+      "alt": "Settings open on Library and Storage, with the Citation style picker showing a search box and the chosen style.",
+      "caption": "Step 5: choose another Citation style in Settings. The citations and the bibliography change together.",
+      "article": "example_review",
+      "section": "five",
+      "also": [],
+      "annotations": [],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "beded645",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "review-style-picker.640.avif",
+                "bytes": 8849
+              },
+              "1200": {
+                "file": "review-style-picker.1200.avif",
+                "bytes": 26562
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "review-style-picker.640.webp",
+                "bytes": 12318
+              },
+              "1200": {
+                "file": "review-style-picker.1200.webp",
+                "bytes": 35118
+              }
+            },
+            "png": {
+              "file": "review-style-picker.png",
+              "bytes": 50959
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "4129bc7f",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "review-style-picker-dark.640.avif",
+                "bytes": 9075
+              },
+              "1200": {
+                "file": "review-style-picker-dark.1200.avif",
+                "bytes": 27652
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "review-style-picker-dark.640.webp",
+                "bytes": 12680
+              },
+              "1200": {
+                "file": "review-style-picker-dark.1200.webp",
+                "bytes": 35918
+              }
+            },
+            "png": {
+              "file": "review-style-picker-dark.png",
+              "bytes": 48483
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    },
+    "review-manuscript": {
+      "alt": "The Manuscript panel scrolled down to the Format list of citation styles and the Export to Word, Export to PDF and Export to Markdown buttons.",
+      "caption": "Step 6: the Manuscript panel exports to Word, PDF or Markdown, to your Downloads folder.",
+      "article": "example_review",
+      "section": "six",
+      "also": [],
+      "annotations": [],
+      "themes": {
+        "light": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "52718870",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "review-manuscript.640.avif",
+                "bytes": 11276
+              },
+              "1200": {
+                "file": "review-manuscript.1200.avif",
+                "bytes": 33042
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "review-manuscript.640.webp",
+                "bytes": 16102
+              },
+              "1200": {
+                "file": "review-manuscript.1200.webp",
+                "bytes": 45232
+              }
+            },
+            "png": {
+              "file": "review-manuscript.png",
+              "bytes": 72387
+            }
+          }
+        },
+        "dark": {
+          "appVersion": "0.7.0",
+          "target": "app",
+          "version": "d5668ddc",
+          "files": {
+            "avif": {
+              "640": {
+                "file": "review-manuscript-dark.640.avif",
+                "bytes": 12006
+              },
+              "1200": {
+                "file": "review-manuscript-dark.1200.avif",
+                "bytes": 35692
+              }
+            },
+            "webp": {
+              "640": {
+                "file": "review-manuscript-dark.640.webp",
+                "bytes": 17236
+              },
+              "1200": {
+                "file": "review-manuscript-dark.1200.webp",
+                "bytes": 47234
+              }
+            },
+            "png": {
+              "file": "review-manuscript-dark.png",
+              "bytes": 71740
+            }
+          }
+        }
+      },
+      "width": 1200,
+      "height": 750
+    }
+  }
+}

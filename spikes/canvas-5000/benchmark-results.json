@@ -1,0 +1,110 @@
+[
+  {
+    "approach": "custom-virtualized",
+    "cardCount": 500,
+    "timeToFirstRenderMs": 265,
+    "averageFps": 155,
+    "minFps": 21,
+    "low1PercentFps": 41,
+    "jsHeapMb": 17,
+    "domNodeCount": 394,
+    "dragLatencyMs": 5.2,
+    "timestamp": "2026-11-11T21:55:55.110Z"
+  },
+  {
+    "approach": "custom-virtualized",
+    "cardCount": 2000,
+    "timeToFirstRenderMs": 134,
+    "averageFps": 116,
+    "minFps": 13,
+    "low1PercentFps": 17,
+    "jsHeapMb": 13.8,
+    "domNodeCount": 397,
+    "dragLatencyMs": 5.2,
+    "timestamp": "2026-11-11T21:56:01.213Z"
+  },
+  {
+    "approach": "custom-virtualized",
+    "cardCount": 5000,
+    "timeToFirstRenderMs": 137,
+    "averageFps": 113,
+    "minFps": 10,
+    "low1PercentFps": 17,
+    "jsHeapMb": 30.7,
+    "domNodeCount": 394,
+    "dragLatencyMs": 5.2,
+    "timestamp": "2026-11-11T21:56:07.362Z"
+  },
+  {
+    "approach": "xyflow",
+    "cardCount": 500,
+    "timeToFirstRenderMs": 136,
+    "averageFps": 131,
+    "minFps": 18,
+    "low1PercentFps": 41,
+    "jsHeapMb": 17,
+    "domNodeCount": 241,
+    "dragLatencyMs": 5.2,
+    "timestamp": "2026-11-11T21:56:13.467Z"
+  },
+  {
+    "approach": "xyflow",
+    "cardCount": 2000,
+    "timeToFirstRenderMs": 128,
+    "averageFps": 107,
+    "minFps": 21,
+    "low1PercentFps": 27,
+    "jsHeapMb": 51.5,
+    "domNodeCount": 241,
+    "dragLatencyMs": 5.2,
+    "timestamp": "2026-11-11T21:56:19.564Z"
+  },
+  {
+    "approach": "xyflow",
+    "cardCount": 5000,
+    "timeToFirstRenderMs": 153,
+    "averageFps": 115,
+    "minFps": 33,
+    "low1PercentFps": 33,
+    "jsHeapMb": 140.7,
+    "domNodeCount": 241,
+    "dragLatencyMs": 5.2,
+    "timestamp": "2026-11-11T21:56:26.280Z"
+  },
+  {
+    "approach": "tldraw",
+    "cardCount": 500,
+    "timeToFirstRenderMs": 124,
+    "averageFps": 165,
+    "minFps": 139,
+    "low1PercentFps": 154,
+    "jsHeapMb": 18.5,
+    "domNodeCount": 54,
+    "dragLatencyMs": 5.2,
+    "timestamp": "2026-11-11T21:56:32.375Z"
+  },
+  {
+    "approach": "tldraw",
+    "cardCount": 2000,
+    "timeToFirstRenderMs": 125,
+    "averageFps": 165,
+    "minFps": 141,
+    "low1PercentFps": 152,
+    "jsHeapMb": 19.4,
+    "domNodeCount": 54,
+    "dragLatencyMs": 5.2,
+    "timestamp": "2026-11-11T21:56:38.471Z"
+  },
+  {
+    "approach": "tldraw",
+    "cardCount": 5000,
+    "timeToFirstRenderMs": 131,
+    "averageFps": 165,
+    "minFps": 143,
+    "low1PercentFps": 156,
+    "jsHeapMb": 25,
+    "domNodeCount": 261,
+    "dragLatencyMs": 5.2,
+    "timestamp": "2026-11-11T21:56:44.601Z"
+  }
+]

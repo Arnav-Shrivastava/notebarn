@@ -1,0 +1,10 @@
+{
+  "id": "https://openalex.org/W9000000100",
+  "referenced_works": [
+    "https://openalex.org/W9000000201",
+    "https://openalex.org/W9000000202",
+    "https://openalex.org/W9000000203",
+    "https://openalex.org/W9000000201"
+  ],
+  "related_works": ["https://openalex.org/W9000000301", "https://openalex.org/W9000000302"]
+}

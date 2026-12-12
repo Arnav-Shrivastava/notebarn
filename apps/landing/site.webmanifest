@@ -1,0 +1,23 @@
+{
+  "name": "Notebarn",
+  "short_name": "Notebarn",
+  "description": "Notebarn brings your reference library, PDF reader, notes, and visual canvas together. It works offline and checks your citations before you submit.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
+

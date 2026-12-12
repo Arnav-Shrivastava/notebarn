@@ -1,0 +1,6 @@
+# The compiler every build of Notebarn uses, here, in CI and for anyone building from source.
+# rustup installs it on first use. Move it on purpose, in its own commit.
+[toolchain]
+channel = "1.99.1"
+profile = "minimal"
+components = ["clippy", "rustfmt"]

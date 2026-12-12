@@ -1,0 +1,48 @@
+{
+  "id": "https://openalex.org/W3022285953",
+  "doi": "https://doi.org/10.1038/s41586-020-2286-9",
+  "type": "article",
+  "title": "A SARS-CoV-2 protein interaction map reveals targets for drug repurposing",
+  "primary_location": {
+    "version": "publishedVersion",
+    "landing_page_url": "https://doi.org/10.1038/s41586-020-2286-9",
+    "source": {
+      "type": "journal",
+      "display_name": "Nature",
+      "issn": ["0028-0836", "1476-4687"],
+      "issn_l": "0028-0836"
+    }
+  },
+  "locations": [
+    {
+      "version": "publishedVersion",
+      "landing_page_url": "https://doi.org/10.1038/s41586-020-2286-9",
+      "source": {
+        "type": "journal",
+        "display_name": "Nature",
+        "issn": ["0028-0836", "1476-4687"],
+        "issn_l": "0028-0836"
+      }
+    },
+    {
+      "version": "submittedVersion",
+      "landing_page_url": "https://doi.org/10.1101/2020.03.22.002386",
+      "source": {
+        "type": "repository",
+        "display_name": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "issn": null,
+        "issn_l": null
+      }
+    },
+    {
+      "version": "publishedVersion",
+      "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/32353859",
+      "source": {
+        "type": "repository",
+        "display_name": "PubMed",
+        "issn": null,
+        "issn_l": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+name: Release
+
+# Builds and publishes a release from a version tag. docs/releasing.md says how to cut one and how
+# to do the same on your own computer when Actions is not available.
+#
+# Releases are not code-signed (docs/adr/0011-unsigned-releases.md), so no paid certificate or
+# account is used. The one secret is the update key, which is free; only the signing step reads it.
+#
+# This runs for a pushed tag and nothing else: never for a pull request, so a fork cannot reach the
+# key. `tools/release.test.mjs` fails if that changes.
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  check:
+    name: Check the tag
+    # A copy of the repository elsewhere builds nothing.
+    if: github.repository == 'Arnav-Shrivastava/notebarn'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: '.nvmrc'
+          package-manager-cache: false
+
+      - name: The tag matches the version
+        run: node tools/release.mjs check-tag "$GITHUB_REF_NAME"
+
+      - name: The tagged commit is on main
+        run: git merge-base --is-ancestor "$GITHUB_SHA" origin/main
+
+  build:
+    name: Build (${{ matrix.platform }})
+    needs: check
+    runs-on: ${{ matrix.os }}
+    # A first Windows build compiles the OCR engine and took over 45 minutes.
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: macos
+            os: macos-latest
+            rust-targets: aarch64-apple-darwin,x86_64-apple-darwin
+          - platform: windows
+            os: windows-latest
+            rust-targets: ''
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: '.nvmrc'
+          cache: 'pnpm'
+
+      - name: Setup Rust toolchain
+        uses: dtolnay/rust-toolchain@b725eda525362e7cf34af9a7243cac1e3f01a7ec # stable
+        with:
+          targets: ${{ matrix.rust-targets }}
+
+      # No cache: a release is built from the tagged source and the pinned downloads only.
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build the installers
+        run: node tools/release.mjs build
+
+      - name: Keep the installers for the publish job
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v4.6.1
+        with:
+          name: installers-${{ matrix.platform }}
+          path: release-out/
+          retention-days: 7
+          if-no-files-found: error
+
+  publish:
+    name: Sign the update, attest and publish
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    # Holds the update key. Give it required reviewers, so a person approves every release.
+    environment: release
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: '.nvmrc'
+          package-manager-cache: false
+
+      # Only for the Tauri CLI that signs. No dependency's install script runs in this job.
+      - name: Install the signing tool
+        run: pnpm install --frozen-lockfile --ignore-scripts
+
+      - name: Collect the installers
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          path: release-out
+          pattern: installers-*
+          merge-multiple: true
+
+      - name: Sign the update
+        env:
+          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+        run: node tools/release.mjs sign
+
+      - name: Write the update manifest and the checksums
+        run: |
+          node tools/release.mjs manifest --tag "$GITHUB_REF_NAME"
+          node tools/release.mjs sums
+
+      # Free for public repositories. GitHub refuses it for a private one.
+      - name: Attest where these files were built
+        if: github.event.repository.visibility == 'public'
+        uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+        with:
+          subject-path: |
+            release-out/*-setup.exe
+            release-out/*-portable.zip
+            release-out/*.dmg
+            release-out/SHA256SUMS
+
+      - name: Say that nothing was attested
+        if: github.event.repository.visibility != 'public'
+        run: echo "::warning::This repository is not public, so the release has no build attestation."
+
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node tools/release.mjs publish --tag "$GITHUB_REF_NAME"

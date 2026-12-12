@@ -1,0 +1,100 @@
+{
+  "note": "Responses used by tests/integrity_fixture_tests.rs. Metadata fields only. The 7.1 bodies are not recordings of live calls made for Phase 7: the 'found' bodies come from the Phase 2 resolver tests (../) and the 'empty' bodies are written by hand in the shape each service documents for a search with no hits. A live, paced run on a throwaway library is owed and is recorded in docs/phase-7-tracker.md (7.1-ACC-01, 7.1-ACC-07). The three preprint examples added by prompt 7.3 are recordings; each says its date.",
+  "added": "2026-12-04",
+  "files": [
+    {
+      "service": "crossref",
+      "request": "GET /works/{doi} and GET /works?query.bibliographic=",
+      "kind": "found",
+      "file": "../crossref_10_1038_nature12373.json",
+      "origin": "phase 2 resolver tests; carries an abstract field that the integrity check ignores"
+    },
+    {
+      "service": "openalex",
+      "request": "GET /works/https://doi.org/{doi}",
+      "kind": "found",
+      "file": "../openalex_nature12373.json",
+      "origin": "phase 2 resolver tests"
+    },
+    {
+      "service": "pubmed",
+      "request": "GET esummary.fcgi?id={pmid}",
+      "kind": "found",
+      "file": "../pubmed_33242416.json",
+      "origin": "phase 2 resolver tests; esummary has no abstract"
+    },
+    {
+      "service": "arxiv",
+      "request": "GET /api/query?id_list={id}",
+      "kind": "found",
+      "file": "../arxiv_1706_03762.xml",
+      "origin": "phase 2 resolver tests; the summary text is not read by the integrity check"
+    },
+    {
+      "service": "crossref",
+      "request": "GET /works?query.bibliographic=",
+      "kind": "not found",
+      "file": "crossref_search_empty.json",
+      "origin": "hand-written to the documented shape"
+    },
+    {
+      "service": "openalex",
+      "request": "GET /works?search=",
+      "kind": "not found",
+      "file": "openalex_search_empty.json",
+      "origin": "hand-written to the documented shape"
+    },
+    {
+      "service": "pubmed",
+      "request": "GET esearch.fcgi?term=",
+      "kind": "not found",
+      "file": "pubmed_esearch_empty.json",
+      "origin": "hand-written to the documented shape"
+    },
+    {
+      "service": "arxiv",
+      "request": "GET /api/query?search_query=",
+      "kind": "not found",
+      "file": "arxiv_search_empty.xml",
+      "origin": "hand-written to the documented shape"
+    },
+    {
+      "service": "crossref",
+      "request": "GET /works?filter=type:posted-content,relation.type:is-preprint-of",
+      "kind": "preprint with a published version",
+      "file": "crossref_preprint_relation.json",
+      "origin": "recorded 2026-12-08 from the live service for prompt 7.3; trimmed to DOI, title, type, relation and issued"
+    },
+    {
+      "service": "openalex",
+      "request": "GET /works/https://doi.org/10.1101/2020.03.22.002386",
+      "kind": "preprint merged with its published work",
+      "file": "openalex_preprint_merged.json",
+      "origin": "recorded 2026-12-08; trimmed to id, doi, type, title and the first locations"
+    },
+    {
+      "service": "arxiv",
+      "request": "GET /api/query?id_list=1207.7214",
+      "kind": "entry with journal_ref and doi",
+      "file": "arxiv_journal_ref.xml",
+      "origin": "recorded 2026-12-08; summary removed and the author list cut short"
+    },
+    {
+      "service": "doi",
+      "request": "GET /api/handles/10.1038/nphys1170",
+      "kind": "registered DOI",
+      "file": "doi_handle_registered.json",
+      "origin": "recorded 2026-12-09 (HTTP 200); only the address value of the record is kept"
+    },
+    {
+      "service": "doi",
+      "request": "GET /api/handles/10.5555/this-does-not-exist-0000",
+      "kind": "DOI that is not registered",
+      "file": "doi_handle_not_found.json",
+      "origin": "recorded 2026-12-09 (HTTP 404)"
+    }
+  ],
+  "statuses_without_a_file": [
+    "an error (HTTP 500) and a service at its limit (HTTP 429) are set up in the test with the status code and a short text; they need no body"
+  ]
+}

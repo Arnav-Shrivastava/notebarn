@@ -1,0 +1,87 @@
+name: AI evaluation
+
+# Runs the mock evaluation (docs/ai-evals.md) when a pull request changes what the AI is asked or
+# what it costs: the prompts, the model list, or the evaluation itself. The
+# mock model needs no key and spends nothing; it proves the pipeline (retrieval, consent preview,
+# answer checks, adversarial cases) and fails the pull request if a measure falls below
+# apps/desktop/src-tauri/tests/ai_eval/thresholds.json.
+#
+# There is deliberately no real-model job and no API key in this repository's secrets (decision
+# F-25). A real-model run is the founder's, on their own computer with their own key and a dollar
+# budget: see docs/ai-evals.md. It can be started by hand here only for the mock model.
+on:
+  pull_request:
+    paths:
+      - 'apps/desktop/src-tauri/src/ai/prompts/**'
+      - 'apps/desktop/src-tauri/src/ai/models.rs'
+      - 'apps/desktop/src-tauri/tests/ai_eval.rs'
+      - 'apps/desktop/src-tauri/tests/ai_eval/**'
+      - 'tools/ai-eval/**'
+      - '.github/workflows/ai-eval.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  mock-evaluation:
+    name: Mock evaluation
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: '.nvmrc'
+
+      - name: Free runner disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet
+          sudo rm -rf /usr/local/lib/android
+          sudo rm -rf /opt/ghc
+
+      - name: Install Linux system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev
+
+      - name: Setup Rust toolchain
+        uses: dtolnay/rust-toolchain@b725eda525362e7cf34af9a7243cac1e3f01a7ec # stable
+
+      - name: Rust cache
+        uses: swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          workspaces: apps/desktop/src-tauri
+          # The embedding model the build fetches (133 MB), kept between runs.
+          cache-directories: apps/desktop/src-tauri/resources/models
+
+      # The papers are CC BY and are never committed; each is checked against the SHA-256 in
+      # samples.json, so a changed file fails here instead of moving the gold pages.
+      - name: Download the sample papers
+        run: node tools/ai-eval/fetch-samples.mjs
+
+      - name: Check the labelled questions against the papers
+        run: >
+          cargo test --manifest-path apps/desktop/src-tauri/Cargo.toml --test ai_eval
+          -- --include-ignored --test-threads=1 the_labelled_set_matches_the_papers
+
+      - name: Run the evaluation with the mock model
+        run: >
+          cargo test --manifest-path apps/desktop/src-tauri/Cargo.toml --test ai_eval
+          -- --ignored --nocapture --test-threads=1 the_evaluation
+
+      - name: Keep the records
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v4.6.1
+        with:
+          name: ai-eval-mock
+          path: apps/desktop/src-tauri/target/ai-eval/
+          if-no-files-found: ignore
+          retention-days: 14

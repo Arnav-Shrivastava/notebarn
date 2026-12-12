@@ -1,0 +1,127 @@
+<!-- SPDX-FileCopyrightText: 2026 The Notebarn contributors -->
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
+<div class="win w-full" aria-hidden="true" role="presentation">
+  <!-- Window chrome -->
+  <div class="win-chrome">
+    <div class="win-dots">
+      <span class="win-dot"></span>
+      <span class="win-dot"></span>
+      <span class="win-dot"></span>
+    </div>
+    <div class="win-title">PDF Reader &mdash; Okafor et al. (2024)</div>
+    <div class="w-12"></div>
+  </div>
+
+  <!-- Document reader split layout -->
+  <div class="mock-reader-split">
+    <!-- Left Pane: PDF Document Reader -->
+    <div class="mock-reader-doc flex flex-col justify-between">
+      <div>
+        <!-- Article metadata header -->
+        <div class="border-b border-border pb-3 mb-4">
+          <div class="text-[11px] font-mono uppercase tracking-wider text-tertiary mb-1">Journal of Soil Science &middot; Vol. 48</div>
+          <h3 class="text-sm font-semibold text-primary leading-tight">Soil carbon dynamics under cover cropping</h3>
+          <p class="text-xs text-secondary mt-0.5">C. Okafor, E. Lindqvist, M. Rao</p>
+        </div>
+
+        <!-- Document reading body with 3 highlight colors -->
+        <div class="space-y-3.5 text-xs text-primary leading-relaxed">
+          <p>
+            Field trials demonstrated accelerated microaggregate stabilization following three consecutive winter rye cycles.
+            <mark class="mock-hl-yellow font-medium">Continuous cover cropping increased aggregate stability by 34% over a four-year cycle.</mark>
+            This response was most pronounced at depths between 20 and 40 cm where root density peaked.
+          </p>
+
+          <p>
+            <mark class="mock-hl-green font-medium">Root biomass was quantified using automated mini-rhizotron imaging at 10-day intervals across the vegetative cycle.</mark>
+            Image analysis corroborated elevated organic inputs adjacent to lateral rooting zones, indicating direct deposition into stable microdomains.
+          </p>
+
+          <p>
+            Macroaggregate turnover rates decreased significantly under undisturbed rhizosphere conditions.
+            <mark class="mock-hl-blue font-medium">Subsoil carbon persistence depends primarily on mineral association rather than chemical recalcitrance.</mark>
+            These organo-mineral complexes remained stable through seasonal moisture fluctuations.
+          </p>
+        </div>
+      </div>
+
+      <!-- Reader footer bar -->
+      <div class="mt-6 pt-3 border-t border-border flex items-center justify-between text-xs text-secondary">
+        <div class="flex items-center gap-2">
+          <span class="mock-page-chip">Page 14 of 28</span>
+          <span class="text-tertiary">&bull;</span>
+          <span>100% view</span>
+        </div>
+        <div class="flex items-center gap-1.5 text-tertiary text-[11px]">
+          <span>3 highlights on this page</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Pane: Annotations List with Page Chips -->
+    <div class="mock-annotations-pane">
+      <div class="flex items-center justify-between pb-1 border-b border-border">
+        <div class="flex items-center gap-1.5 text-xs font-semibold text-primary">
+          <svg class="w-3.5 h-3.5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 20h9"></path>
+            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+          </svg>
+          <span>Annotations (3)</span>
+        </div>
+        <span class="text-[11px] text-tertiary">All highlights</span>
+      </div>
+
+      <!-- Annotation 1 (Yellow) -->
+      <div class="mock-annotation-item">
+        <div class="flex items-center justify-between mb-1.5">
+          <div class="flex items-center gap-1.5">
+            <span class="w-2.5 h-2.5 rounded-full bg-[#8a6a05] dark:bg-[#e5c962]"></span>
+            <span class="text-[11px] font-medium text-secondary">Aggregate stability</span>
+          </div>
+          <span class="mock-page-chip">p. 14</span>
+        </div>
+        <p class="text-xs text-primary italic leading-snug mb-2 pl-2 border-l-2 border-[#8a6a05]/40 dark:border-[#e5c962]/40">
+          "Continuous cover cropping increased aggregate stability by 34%..."
+        </p>
+        <p class="text-[11px] text-secondary">
+          Core empirical finding for Chapter 2 literature review.
+        </p>
+      </div>
+
+      <!-- Annotation 2 (Green) -->
+      <div class="mock-annotation-item">
+        <div class="flex items-center justify-between mb-1.5">
+          <div class="flex items-center gap-1.5">
+            <span class="w-2.5 h-2.5 rounded-full bg-[#2f6b47] dark:bg-[#5cc189]"></span>
+            <span class="text-[11px] font-medium text-secondary">Methods</span>
+          </div>
+          <span class="mock-page-chip">p. 15</span>
+        </div>
+        <p class="text-xs text-primary italic leading-snug mb-2 pl-2 border-l-2 border-[#2f6b47]/40 dark:border-[#5cc189]/40">
+          "Root biomass was quantified using automated mini-rhizotron imaging..."
+        </p>
+        <p class="text-[11px] text-secondary">
+          Compare with our automated scanner calibration protocol.
+        </p>
+      </div>
+
+      <!-- Annotation 3 (Blue) -->
+      <div class="mock-annotation-item">
+        <div class="flex items-center justify-between mb-1.5">
+          <div class="flex items-center gap-1.5">
+            <span class="w-2.5 h-2.5 rounded-full bg-[#2b5f94] dark:bg-[#6aa8e8]"></span>
+            <span class="text-[11px] font-medium text-secondary">Mechanisms</span>
+          </div>
+          <span class="mock-page-chip">p. 18</span>
+        </div>
+        <p class="text-xs text-primary italic leading-snug mb-2 pl-2 border-l-2 border-[#2b5f94]/40 dark:border-[#6aa8e8]/40">
+          "Subsoil carbon persistence depends primarily on mineral association..."
+        </p>
+        <p class="text-[11px] text-secondary">
+          Contrasts molecular recalcitrance hypothesis.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>

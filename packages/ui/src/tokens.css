@@ -1,0 +1,370 @@
+/* SPDX-FileCopyrightText: 2026 The Notebarn contributors */
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+/* =============================================================================
+   03 — Design System Tokens (docs/03-design-system.md)
+   ============================================================================= */
+
+/* Self-hosted Variable Fonts */
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/inter-latin-wght-normal.woff2") format("woff2-variations");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url("./fonts/source-serif-4-latin-wght-normal.woff2") format("woff2-variations");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 100 800;
+  font-display: swap;
+  src: url("./fonts/jetbrains-mono-latin-wght-normal.woff2") format("woff2-variations");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  /* Surfaces */
+  color-scheme: light;
+  --bg-page: #ffffff;
+  --bg-sidebar: #f7f6f3;
+  --bg-elevated: #ffffff;
+  --bg-hover: rgba(43, 42, 39, 0.06);
+  --bg-active: rgba(43, 42, 39, 0.1);
+  --bg-selected: rgba(180, 55, 46, 0.08);
+
+  /* Text */
+  --text-primary: #2b2a27;
+  --text-secondary: #55544f;
+  --text-tertiary: #65635d;
+  --text-on-accent: #ffffff;
+
+  /* Lines */
+  --border: rgba(43, 42, 39, 0.09);
+  --border-strong: rgba(43, 42, 39, 0.16);
+  --border-control: #8c8a83;
+
+  /* Brand + Status */
+  --accent: #b4372e;
+  --accent-hover: #9c2f27;
+  --focus-ring: #b4372e;
+  --success: #276b43;
+  --warning: #8f5408;
+  --danger: #b4372e;
+  --info: #2b6cb0;
+
+  /* Shadows (popovers, menus, modals) */
+  --shadow-popover:
+    0 0 0 1px rgba(15, 15, 15, 0.05), 0 3px 6px rgba(15, 15, 15, 0.1),
+    0 9px 24px rgba(15, 15, 15, 0.16);
+  --shadow-modal: 0 0 0 1px rgba(15, 15, 15, 0.06), 0 12px 32px rgba(15, 15, 15, 0.22);
+
+  /* Radius */
+  --r-sm: 3px;
+  --r-md: 6px;
+  --r-lg: 10px;
+  --r-full: 9999px;
+
+  /* Spacing (4px base grid) */
+  --space-0: 0px;
+  --space-1: 2px;
+  --space-2: 4px;
+  --space-3: 6px;
+  --space-4: 8px;
+  --space-6: 12px;
+  --space-8: 16px;
+  --space-12: 24px;
+  --space-16: 32px;
+  --space-24: 48px;
+  --space-32: 64px;
+
+  /* Motion */
+  --duration-fast: 100ms;
+  --duration-normal: 150ms;
+  --duration-slow: 200ms;
+  --ease-default: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Typography Font Families */
+  --font-ui:
+    "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif;
+  --font-serif: "Source Serif 4", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* Block & Highlight Colors (Light mode: 4.5:1 text/bg contrast) */
+  --hl-gray-bg: #efeeeb;
+  --hl-gray-text: #5f5e5a;
+  --hl-gray-pdf: rgba(95, 94, 90, 0.2);
+
+  --hl-brown-bg: #f1e9e3;
+  --hl-brown-text: #7a5a43;
+  --hl-brown-pdf: rgba(122, 90, 67, 0.2);
+
+  --hl-orange-bg: #fbebdb;
+  --hl-orange-text: #a8570f;
+  --hl-orange-pdf: rgba(168, 87, 15, 0.2);
+
+  --hl-yellow-bg: #fbf1c7;
+  --hl-yellow-text: #8a6a05;
+  --hl-yellow-pdf: rgba(138, 106, 5, 0.22);
+
+  --hl-green-bg: #e3f2e8;
+  --hl-green-text: #2f6b47;
+  --hl-green-pdf: rgba(47, 107, 71, 0.2);
+
+  --hl-blue-bg: #e1edf8;
+  --hl-blue-text: #2b5f94;
+  --hl-blue-pdf: rgba(43, 95, 148, 0.2);
+
+  --hl-purple-bg: #ebe5f6;
+  --hl-purple-text: #5f4a8f;
+  --hl-purple-pdf: rgba(95, 74, 143, 0.2);
+
+  --hl-pink-bg: #f8e3ec;
+  --hl-pink-text: #9b3a66;
+  --hl-pink-pdf: rgba(155, 58, 102, 0.2);
+
+  --hl-red-bg: #f9e2df;
+  --hl-red-text: #a33a33;
+  --hl-red-pdf: rgba(163, 58, 51, 0.2);
+}
+
+/* System Dark Mode */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg-page: #191918;
+    --bg-sidebar: #202020;
+    --bg-elevated: #252525;
+    --bg-hover: rgba(255, 255, 255, 0.07);
+    --bg-active: rgba(255, 255, 255, 0.11);
+    --bg-selected: rgba(224, 98, 88, 0.16);
+
+    --text-primary: #e8e6e1;
+    --text-secondary: #bdbbb4;
+    --text-tertiary: #a9a69f;
+    --text-on-accent: #191918;
+
+    --border: rgba(255, 255, 255, 0.09);
+    --border-strong: rgba(255, 255, 255, 0.17);
+    --border-control: #76746e;
+
+    --accent: #ee7f75;
+    --accent-hover: #f39088;
+    --focus-ring: #e06258;
+    --success: #5cc189;
+    --warning: #e0a14b;
+    --danger: #ee7f75;
+    --info: #6aa8e8;
+
+    --shadow-popover:
+      0 0 0 1px rgba(0, 0, 0, 0.4), 0 3px 6px rgba(0, 0, 0, 0.4), 0 9px 24px rgba(0, 0, 0, 0.5);
+    --shadow-modal: 0 0 0 1px rgba(0, 0, 0, 0.5), 0 12px 32px rgba(0, 0, 0, 0.6);
+
+    /* Block & Highlight Colors (Dark mode) */
+    --hl-gray-bg: #2b2a28;
+    --hl-gray-text: #d1cfc7;
+    --hl-gray-pdf: rgba(209, 207, 199, 0.22);
+
+    --hl-brown-bg: #382a20;
+    --hl-brown-text: #e2c2a8;
+    --hl-brown-pdf: rgba(226, 194, 168, 0.22);
+
+    --hl-orange-bg: #3b2614;
+    --hl-orange-text: #f0ab6a;
+    --hl-orange-pdf: rgba(240, 171, 106, 0.22);
+
+    --hl-yellow-bg: #383114;
+    --hl-yellow-text: #e8c858;
+    --hl-yellow-pdf: rgba(232, 200, 88, 0.25);
+
+    --hl-green-bg: #1a3324;
+    --hl-green-text: #78cc97;
+    --hl-green-pdf: rgba(120, 204, 151, 0.22);
+
+    --hl-blue-bg: #192e44;
+    --hl-blue-text: #7bb0e6;
+    --hl-blue-pdf: rgba(123, 176, 230, 0.22);
+
+    --hl-purple-bg: #2d2342;
+    --hl-purple-text: #bfa4ee;
+    --hl-purple-pdf: rgba(191, 164, 238, 0.22);
+
+    --hl-pink-bg: #3d1d2c;
+    --hl-pink-text: #e88cb7;
+    --hl-pink-pdf: rgba(232, 140, 183, 0.22);
+
+    --hl-red-bg: #3c1b18;
+    --hl-red-text: #eb7c73;
+    --hl-red-pdf: rgba(235, 124, 115, 0.22);
+  }
+}
+
+/* Explicit data-theme="dark" override */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-page: #191918;
+  --bg-sidebar: #202020;
+  --bg-elevated: #252525;
+  --bg-hover: rgba(255, 255, 255, 0.07);
+  --bg-active: rgba(255, 255, 255, 0.11);
+  --bg-selected: rgba(224, 98, 88, 0.16);
+
+  --text-primary: #e8e6e1;
+  --text-secondary: #bdbbb4;
+  --text-tertiary: #a9a69f;
+  --text-on-accent: #191918;
+
+  --border: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.17);
+  --border-control: #76746e;
+
+  --accent: #ee7f75;
+  --accent-hover: #f39088;
+  --focus-ring: #e06258;
+  --success: #5cc189;
+  --warning: #e0a14b;
+  --danger: #ee7f75;
+  --info: #6aa8e8;
+
+  --shadow-popover:
+    0 0 0 1px rgba(0, 0, 0, 0.4), 0 3px 6px rgba(0, 0, 0, 0.4), 0 9px 24px rgba(0, 0, 0, 0.5);
+  --shadow-modal: 0 0 0 1px rgba(0, 0, 0, 0.5), 0 12px 32px rgba(0, 0, 0, 0.6);
+
+  /* Block & Highlight Colors */
+  --hl-gray-bg: #2b2a28;
+  --hl-gray-text: #d1cfc7;
+  --hl-gray-pdf: rgba(209, 207, 199, 0.22);
+
+  --hl-brown-bg: #382a20;
+  --hl-brown-text: #e2c2a8;
+  --hl-brown-pdf: rgba(226, 194, 168, 0.22);
+
+  --hl-orange-bg: #3b2614;
+  --hl-orange-text: #f0ab6a;
+  --hl-orange-pdf: rgba(240, 171, 106, 0.22);
+
+  --hl-yellow-bg: #383114;
+  --hl-yellow-text: #e8c858;
+  --hl-yellow-pdf: rgba(232, 200, 88, 0.25);
+
+  --hl-green-bg: #1a3324;
+  --hl-green-text: #78cc97;
+  --hl-green-pdf: rgba(120, 204, 151, 0.22);
+
+  --hl-blue-bg: #192e44;
+  --hl-blue-text: #7bb0e6;
+  --hl-blue-pdf: rgba(123, 176, 230, 0.22);
+
+  --hl-purple-bg: #2d2342;
+  --hl-purple-text: #bfa4ee;
+  --hl-purple-pdf: rgba(191, 164, 238, 0.22);
+
+  --hl-pink-bg: #3d1d2c;
+  --hl-pink-text: #e88cb7;
+  --hl-pink-pdf: rgba(232, 140, 183, 0.22);
+
+  --hl-red-bg: #3c1b18;
+  --hl-red-text: #eb7c73;
+  --hl-red-pdf: rgba(235, 124, 115, 0.22);
+}
+
+/* Explicit data-theme="light" override */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg-page: #ffffff;
+  --bg-sidebar: #f7f6f3;
+  --bg-elevated: #ffffff;
+  --bg-hover: rgba(43, 42, 39, 0.06);
+  --bg-active: rgba(43, 42, 39, 0.1);
+  --bg-selected: rgba(180, 55, 46, 0.08);
+
+  --text-primary: #2b2a27;
+  --text-secondary: #55544f;
+  --text-tertiary: #65635d;
+  --text-on-accent: #ffffff;
+
+  --border: rgba(43, 42, 39, 0.09);
+  --border-strong: rgba(43, 42, 39, 0.16);
+  --border-control: #8c8a83;
+
+  --accent: #b4372e;
+  --accent-hover: #9c2f27;
+  --focus-ring: #b4372e;
+  --success: #276b43;
+  --warning: #8f5408;
+  --danger: #b4372e;
+  --info: #2b6cb0;
+
+  --shadow-popover:
+    0 0 0 1px rgba(15, 15, 15, 0.05), 0 3px 6px rgba(15, 15, 15, 0.1),
+    0 9px 24px rgba(15, 15, 15, 0.16);
+  --shadow-modal: 0 0 0 1px rgba(15, 15, 15, 0.06), 0 12px 32px rgba(15, 15, 15, 0.22);
+
+  --hl-gray-bg: #efeeeb;
+  --hl-gray-text: #5f5e5a;
+  --hl-gray-pdf: rgba(95, 94, 90, 0.2);
+
+  --hl-brown-bg: #f1e9e3;
+  --hl-brown-text: #7a5a43;
+  --hl-brown-pdf: rgba(122, 90, 67, 0.2);
+
+  --hl-orange-bg: #fbebdb;
+  --hl-orange-text: #a8570f;
+  --hl-orange-pdf: rgba(168, 87, 15, 0.2);
+
+  --hl-yellow-bg: #fbf1c7;
+  --hl-yellow-text: #8a6a05;
+  --hl-yellow-pdf: rgba(138, 106, 5, 0.22);
+
+  --hl-green-bg: #e3f2e8;
+  --hl-green-text: #2f6b47;
+  --hl-green-pdf: rgba(47, 107, 71, 0.2);
+
+  --hl-blue-bg: #e1edf8;
+  --hl-blue-text: #2b5f94;
+  --hl-blue-pdf: rgba(43, 95, 148, 0.2);
+
+  --hl-purple-bg: #ebe5f6;
+  --hl-purple-text: #5f4a8f;
+  --hl-purple-pdf: rgba(95, 74, 143, 0.2);
+
+  --hl-pink-bg: #f8e3ec;
+  --hl-pink-text: #9b3a66;
+  --hl-pink-pdf: rgba(155, 58, 102, 0.2);
+
+  --hl-red-bg: #f9e2df;
+  --hl-red-text: #a33a33;
+  --hl-red-pdf: rgba(163, 58, 51, 0.2);
+}
+
+/* Global Reset & Accessible Focus defaults */
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* Respect prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

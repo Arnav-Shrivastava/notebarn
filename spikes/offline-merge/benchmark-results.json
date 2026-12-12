@@ -1,0 +1,135 @@
+{
+  "timestamp": "2026-11-13T21:51:50.406Z",
+  "environment": {
+    "os": "Microsoft Windows 11 Pro 64-bit (Build 26100)",
+    "node": "v22.22.0",
+    "sqlite": "node:sqlite (DatabaseSync / SQLite 3.46+)",
+    "yjs": "13.6.27",
+    "architecture": "x64"
+  },
+  "scenarios": [
+    {
+      "id": "scenario-1-text-edit",
+      "name": "Scenario 1: Concurrent Offline Note Text Edits",
+      "description": "Two offline devices modify the same note text and title simultaneously.",
+      "passed": true,
+      "durationMs": 12.65,
+      "conflictOutcome": "CRDT State Vector Merge: Yjs interleaves character inserts deterministically using causal clocks. Both paragraphs preserved.",
+      "userVisibleBehavior": "Both authors see their edits merged seamlessly on reconnect, exactly like live collaboration. No diff markers or merge popups.",
+      "invariantsCount": 4
+    },
+    {
+      "id": "scenario-2-reference-field",
+      "name": "Scenario 2: Concurrent Reference Field Edits (LWW)",
+      "description": "Both devices modify the same reference field offline, along with independent orthogonal fields.",
+      "passed": true,
+      "durationMs": 3.61,
+      "conflictOutcome": "Field-Level Last-Writer-Wins (HLC): Client B’s title won (later timestamp). Client A’s abstract and Client B’s DOI both merged cleanly.",
+      "userVisibleBehavior": "The reference displays the newer title. Both authors’ non-conflicting field additions are preserved with zero data loss.",
+      "invariantsCount": 4
+    },
+    {
+      "id": "scenario-3-delete-edit",
+      "name": "Scenario 3: Delete vs Concurrent Edit Conflict",
+      "description": "One device deletes an item while another device edits it offline.",
+      "passed": true,
+      "durationMs": 5.89,
+      "conflictOutcome": "HLC Causal Arbitration: If Edit HLC > Delete HLC, record is resurrected with edits. If Delete HLC > Edit HLC, deletion holds as a tombstone.",
+      "userVisibleBehavior": "Device B’s subsequent edits are rescued from deletion and flagged with a toast. Where deletion was subsequent, item is placed in Trash.",
+      "invariantsCount": 5
+    },
+    {
+      "id": "scenario-4-reorder-children",
+      "name": "Scenario 4: Concurrent Child Reordering (Fractional Indexing)",
+      "description": "Two offline devices move different child pages between the same adjacent siblings.",
+      "passed": true,
+      "durationMs": 6.79,
+      "conflictOutcome": "Fractional Position Ordering: Items place between target siblings; ties break deterministically by unique entity ID.",
+      "userVisibleBehavior": "Both moved pages appear between Introduction and Methods. Page ordering is consistent on all devices without jumping.",
+      "invariantsCount": 4
+    },
+    {
+      "id": "scenario-5-duplicate-create",
+      "name": "Scenario 5: Duplicate Create with Same Natural Key",
+      "description": "Two offline devices independently create tags with the same name and duplicate join links.",
+      "passed": true,
+      "durationMs": 5.92,
+      "conflictOutcome": "Natural Key Deduplication & Upsert: Existing natural key (workspace_id, name) absorbed duplicate with higher HLC.",
+      "userVisibleBehavior": "A single deduplicated tag appears in the tag list. No duplicate \"Machine Learning\" tags or sync errors.",
+      "invariantsCount": 5
+    },
+    {
+      "id": "scenario-6-interrupted-sync",
+      "name": "Scenario 6: Interrupted Sync Mid-Transfer & Retry",
+      "description": "Connection drops mid-batch. Client resends full batch upon reconnect; server deduplicates.",
+      "passed": true,
+      "durationMs": 12.94,
+      "conflictOutcome": "Idempotent At-Least-Once Delivery: Server applied uncommitted ops 11-20 and skipped already-applied ops 1-10.",
+      "userVisibleBehavior": "Sync resumes automatically on reconnection without producing duplicate rows or sync error alerts.",
+      "invariantsCount": 7
+    }
+  ],
+  "scaleTiers": [
+    {
+      "tier": "Scale Tier 1 (Small)",
+      "ops": 1000,
+      "seed": 1001,
+      "durationMs": 677,
+      "opsPerSecond": 1476,
+      "convergenceRate": 100,
+      "syncRounds": 29,
+      "faultDropsRecovered": 1,
+      "finalEntities": {
+        "references": 147,
+        "pages": 69,
+        "tags": 8,
+        "collectionItems": 59,
+        "yjsDocs": 69
+      },
+      "heapUsedMb": 22.18
+    },
+    {
+      "tier": "Scale Tier 2 (Medium)",
+      "ops": 5000,
+      "seed": 5001,
+      "durationMs": 7277,
+      "opsPerSecond": 687,
+      "convergenceRate": 100,
+      "syncRounds": 143,
+      "faultDropsRecovered": 6,
+      "finalEntities": {
+        "references": 812,
+        "pages": 325,
+        "tags": 8,
+        "collectionItems": 270,
+        "yjsDocs": 325
+      },
+      "heapUsedMb": 53.43
+    },
+    {
+      "tier": "Scale Tier 3 (Full Stress)",
+      "ops": 10000,
+      "seed": 9001,
+      "durationMs": 25211,
+      "opsPerSecond": 397,
+      "convergenceRate": 100,
+      "syncRounds": 286,
+      "faultDropsRecovered": 11,
+      "finalEntities": {
+        "references": 1645,
+        "pages": 667,
+        "tags": 8,
+        "collectionItems": 541,
+        "yjsDocs": 667
+      },
+      "heapUsedMb": 53.06
+    }
+  ],
+  "summary": {
+    "allScenariosPassed": true,
+    "allPropertyTestsPassed": true,
+    "totalOpsBenchmarked": 16000,
+    "overallConvergenceRate": 100,
+    "decision": "GO"
+  }
+}

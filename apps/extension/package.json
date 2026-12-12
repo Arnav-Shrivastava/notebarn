@@ -1,0 +1,20 @@
+{
+  "name": "@notebarn/extension",
+  "version": "0.7.0",
+  "private": true,
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "build": "vite build && vite build --config vite.content.config.ts && node -e \"const fs = require('fs'); fs.copyFileSync('manifest.json', 'dist/manifest.json'); fs.cpSync('icons', 'dist/icons', { recursive: true });\"",
+    "lint": "biome lint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.7",
+    "@types/node": "^26.6.6",
+    "typescript": "7.0.2",
+    "vite": "^8.3.8",
+    "vitest": "5.1.0"
+  }
+}

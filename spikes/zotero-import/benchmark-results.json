@@ -1,0 +1,355 @@
+{
+  "timestamp": "2026-11-13T16:16:38.897Z",
+  "environment": {
+    "os": "win32 (x64) Windows 11 Build 26100",
+    "nodeVersion": "v22.22.0",
+    "sqliteVersion": "SQLite 3.47.2 / node:sqlite Built-in",
+    "testedOn": "Microsoft Windows 11 Pro 64-bit",
+    "untestedOn": "macOS WebKit (marked untested with verification checklist)"
+  },
+  "acceptanceCriteria": {
+    "decisionRule": "GO if >= 99% items, 100% collections/tags, >= 95% annotations import correctly and every loss is listed.",
+    "userLibraryMeetsCriteria": true,
+    "fixtureMeetsCriteria": true,
+    "overallDecision": "GO"
+  },
+  "datasets": {
+    "userLibrary": {
+      "datasetName": "Real User Library (2,993 items)",
+      "zoteroPath": "<a Zotero data folder>",
+      "totalItemsIn": 3000,
+      "totalItemsOut": 3000,
+      "referencesIn": 2996,
+      "referencesOut": 2996,
+      "creatorsIn": 17449,
+      "creatorsOut": 17449,
+      "fieldsIn": 40615,
+      "fieldsOut": 40615,
+      "unmappedFields": [],
+      "collectionsIn": 2,
+      "collectionsOut": 2,
+      "collectionItemsIn": 80,
+      "collectionItemsOut": 80,
+      "tagsIn": 35446,
+      "tagsOut": 35446,
+      "referenceTagsIn": 35098,
+      "referenceTagsOut": 35098,
+      "notesIn": 3,
+      "notesOut": 3,
+      "attachmentsIn": 1,
+      "attachmentsOut": 1,
+      "storedAttachmentsCount": 0,
+      "linkedAttachmentsCount": 1,
+      "annotationsIn": 0,
+      "annotationsOut": 0,
+      "annotationConversionRate": 100,
+      "deletedItemsIn": 10,
+      "deletedItemsOut": 10,
+      "timeTakenMs": 2381.53,
+      "throughputItemsPerSec": 1259.7,
+      "dbSizeBeforeBytes": 64618496,
+      "dbSizeAfterBytes": 55529472,
+      "categories": [
+        {
+          "category": "Reference Items",
+          "countIn": 2996,
+          "countOut": 2996,
+          "fidelityPercent": 100,
+          "notes": "Mapped to reference table with full metadata + extra_fields JSON"
+        },
+        {
+          "category": "Creators (Authors/Editors)",
+          "countIn": 17449,
+          "countOut": 17449,
+          "fidelityPercent": 100,
+          "notes": "Mapped to creator table with orderIndex, creator_type, and fieldMode normalization"
+        },
+        {
+          "category": "Fields & Metadata Values",
+          "countIn": 40615,
+          "countOut": 40615,
+          "fidelityPercent": 100,
+          "notes": "Core columns (title, DOI, abstract, date, citation_key) + 100% remainder preserved in extra_fields"
+        },
+        {
+          "category": "Collections (Nested Folders)",
+          "countIn": 2,
+          "countOut": 2,
+          "fidelityPercent": 100,
+          "notes": "Hierarchical tree preserved with parent_id references in collection table"
+        },
+        {
+          "category": "Collection Items (Memberships)",
+          "countIn": 80,
+          "countOut": 80,
+          "fidelityPercent": 100,
+          "notes": "Join table collection_item maintaining many-to-many associations"
+        },
+        {
+          "category": "Tags (Distinct)",
+          "countIn": 35446,
+          "countOut": 35446,
+          "fidelityPercent": 100,
+          "notes": "Deduplicated into tag table with (workspace_id, name) uniqueness"
+        },
+        {
+          "category": "Reference Tags (Associations)",
+          "countIn": 35098,
+          "countOut": 35098,
+          "fidelityPercent": 100,
+          "notes": "Join table reference_tag linking items to tags"
+        },
+        {
+          "category": "Notes (Standalone & Child)",
+          "countIn": 3,
+          "countOut": 3,
+          "fidelityPercent": 100,
+          "notes": "Mapped to NoteBarn page table + linked via link table to parent reference"
+        },
+        {
+          "category": "Attachments (Files/Links)",
+          "countIn": 1,
+          "countOut": 1,
+          "fidelityPercent": 100,
+          "notes": "Stored files backed by blob table (0), linked files (1)"
+        },
+        {
+          "category": "PDF Annotations/Highlights",
+          "countIn": 0,
+          "countOut": 0,
+          "fidelityPercent": 100,
+          "notes": "Mapped to annotation table with normalized coordinates and text anchors"
+        },
+        {
+          "category": "Deleted Items (Trash)",
+          "countIn": 10,
+          "countOut": 10,
+          "fidelityPercent": 100,
+          "notes": "Soft-delete tombstone preserved via deleted_at timestamp in reference table"
+        }
+      ],
+      "losses": [],
+      "decisionRuleCheck": {
+        "itemsRatio": 1,
+        "collectionsRatio": 1,
+        "tagsRatio": 1,
+        "annotationsRatio": 1,
+        "meetsGoCriteria": true
+      },
+      "integrity": {
+        "foreignKeyViolations": 0,
+        "ftsIndexedReferences": 2996,
+        "sampleFtsMatches": [],
+        "deletedItemsInTrash": 10
+      }
+    },
+    "multiModalFixture": {
+      "datasetName": "Synthetic Multi-Modal Test Fixture",
+      "zoteroPath": "spikes/zotero-import/fixtures",
+      "totalItemsIn": 33,
+      "totalItemsOut": 33,
+      "referencesIn": 26,
+      "referencesOut": 26,
+      "creatorsIn": 25,
+      "creatorsOut": 25,
+      "fieldsIn": 226,
+      "fieldsOut": 226,
+      "unmappedFields": [],
+      "collectionsIn": 6,
+      "collectionsOut": 6,
+      "collectionItemsIn": 25,
+      "collectionItemsOut": 25,
+      "tagsIn": 10,
+      "tagsOut": 10,
+      "referenceTagsIn": 70,
+      "referenceTagsOut": 70,
+      "notesIn": 2,
+      "notesOut": 2,
+      "attachmentsIn": 2,
+      "attachmentsOut": 2,
+      "storedAttachmentsCount": 1,
+      "linkedAttachmentsCount": 1,
+      "annotationsIn": 3,
+      "annotationsOut": 3,
+      "annotationConversionRate": 100,
+      "deletedItemsIn": 1,
+      "deletedItemsOut": 1,
+      "timeTakenMs": 29.17,
+      "throughputItemsPerSec": 1131.3,
+      "dbSizeBeforeBytes": 102400,
+      "dbSizeAfterBytes": 4096,
+      "categories": [
+        {
+          "category": "Reference Items",
+          "countIn": 26,
+          "countOut": 26,
+          "fidelityPercent": 100,
+          "notes": "Mapped to reference table with full metadata + extra_fields JSON"
+        },
+        {
+          "category": "Creators (Authors/Editors)",
+          "countIn": 25,
+          "countOut": 25,
+          "fidelityPercent": 100,
+          "notes": "Mapped to creator table with orderIndex, creator_type, and fieldMode normalization"
+        },
+        {
+          "category": "Fields & Metadata Values",
+          "countIn": 226,
+          "countOut": 226,
+          "fidelityPercent": 100,
+          "notes": "Core columns (title, DOI, abstract, date, citation_key) + 100% remainder preserved in extra_fields"
+        },
+        {
+          "category": "Collections (Nested Folders)",
+          "countIn": 6,
+          "countOut": 6,
+          "fidelityPercent": 100,
+          "notes": "Hierarchical tree preserved with parent_id references in collection table"
+        },
+        {
+          "category": "Collection Items (Memberships)",
+          "countIn": 25,
+          "countOut": 25,
+          "fidelityPercent": 100,
+          "notes": "Join table collection_item maintaining many-to-many associations"
+        },
+        {
+          "category": "Tags (Distinct)",
+          "countIn": 10,
+          "countOut": 10,
+          "fidelityPercent": 100,
+          "notes": "Deduplicated into tag table with (workspace_id, name) uniqueness"
+        },
+        {
+          "category": "Reference Tags (Associations)",
+          "countIn": 70,
+          "countOut": 70,
+          "fidelityPercent": 100,
+          "notes": "Join table reference_tag linking items to tags"
+        },
+        {
+          "category": "Notes (Standalone & Child)",
+          "countIn": 2,
+          "countOut": 2,
+          "fidelityPercent": 100,
+          "notes": "Mapped to NoteBarn page table + linked via link table to parent reference"
+        },
+        {
+          "category": "Attachments (Files/Links)",
+          "countIn": 2,
+          "countOut": 2,
+          "fidelityPercent": 100,
+          "notes": "Stored files backed by blob table (1), linked files (1)"
+        },
+        {
+          "category": "PDF Annotations/Highlights",
+          "countIn": 3,
+          "countOut": 3,
+          "fidelityPercent": 100,
+          "notes": "Mapped to annotation table with normalized coordinates and text anchors"
+        },
+        {
+          "category": "Deleted Items (Trash)",
+          "countIn": 1,
+          "countOut": 1,
+          "fidelityPercent": 100,
+          "notes": "Soft-delete tombstone preserved via deleted_at timestamp in reference table"
+        }
+      ],
+      "losses": [],
+      "decisionRuleCheck": {
+        "itemsRatio": 1,
+        "collectionsRatio": 1,
+        "tagsRatio": 1,
+        "annotationsRatio": 1,
+        "meetsGoCriteria": true
+      },
+      "integrity": {
+        "foreignKeyViolations": 0,
+        "ftsIndexedReferences": 26,
+        "annotationFtsCount": 3,
+        "blobs": [
+          {
+            "id": "01a1d5b2-5deb-75d2-975d-fe6668f47925",
+            "sha256": "404071121d055a32218fb94d07aebba02ff9108b6d7f1c73ec04af44158d2f30",
+            "byte_size": 333,
+            "mime_type": "application/pdf",
+            "storage_path": "storage/ATT0001/lamport-time-clocks.pdf"
+          }
+        ],
+        "annotations": [
+          {
+            "id": "01a1d5b2-5ded-7baa-906f-1d891c196135",
+            "page_number": 1,
+            "annotation_type": "highlight",
+            "color": "#ffd400",
+            "text": "A system is distributed if the message transmission delay is not negligible compared to the time between events in a single process.",
+            "comment": "Foundational definition of distributed asynchronous execution.",
+            "position_data": "{\"pageIndex\":0,\"pageLabel\":\"1\",\"zoteroRects\":[[72,710,540,725]],\"normalizedRects\":[{\"x\":72,\"y\":710,\"width\":468,\"height\":15}],\"textAnchor\":{\"exact\":\"A system is distributed if the message transmission delay is not negligible compared to the time between events in a single process.\",\"prefix\":\"\",\"suffix\":\"\"}}"
+          },
+          {
+            "id": "01a1d5b2-5ded-7bab-8fd8-49d771a4958a",
+            "page_number": 2,
+            "annotation_type": "highlight",
+            "color": "#5fb236",
+            "text": "Clock Condition: If a -> b then C(a) < C(b).",
+            "comment": "Monotonic partial order condition.",
+            "position_data": "{\"pageIndex\":1,\"pageLabel\":\"2\",\"zoteroRects\":[[100,450,320,465]],\"normalizedRects\":[{\"x\":100,\"y\":450,\"width\":220,\"height\":15}],\"textAnchor\":{\"exact\":\"Clock Condition: If a -> b then C(a) < C(b).\",\"prefix\":\"\",\"suffix\":\"\"}}"
+          },
+          {
+            "id": "01a1d5b2-5ded-7bac-9a22-7e405f7cf1c5",
+            "page_number": 3,
+            "annotation_type": "rect",
+            "color": "#ff6666",
+            "text": null,
+            "comment": "Diagram showing space-time process trajectories.",
+            "position_data": "{\"pageIndex\":2,\"pageLabel\":\"3\",\"zoteroRects\":[[50,200,550,400]],\"normalizedRects\":[{\"x\":50,\"y\":200,\"width\":500,\"height\":200}],\"textAnchor\":{\"exact\":\"\",\"prefix\":\"\",\"suffix\":\"\"}}"
+          }
+        ],
+        "collections": [
+          {
+            "id": "01a1d5b2-5de2-7bd3-84d3-8969e2ff3575",
+            "parent_id": null,
+            "name": "Computer Science"
+          },
+          {
+            "id": "01a1d5b2-5de2-7bd4-9487-f3dd7e0a0b46",
+            "parent_id": "01a1d5b2-5de2-7bd3-84d3-8969e2ff3575",
+            "name": "Distributed Systems"
+          },
+          {
+            "id": "01a1d5b2-5de2-7bd5-8d78-26b776512111",
+            "parent_id": "01a1d5b2-5de2-7bd4-9487-f3dd7e0a0b46",
+            "name": "Byzantine Consensus"
+          },
+          {
+            "id": "01a1d5b2-5de2-7bd6-8386-f763deb97bda",
+            "parent_id": "01a1d5b2-5de2-7bd4-9487-f3dd7e0a0b46",
+            "name": "Vector Clocks & CRDTs"
+          },
+          {
+            "id": "01a1d5b2-5de2-7bd7-afc9-e1a0b4107965",
+            "parent_id": null,
+            "name": "Cognitive Science"
+          },
+          {
+            "id": "01a1d5b2-5de2-7bd8-8542-5788767f09fe",
+            "parent_id": "01a1d5b2-5de2-7bd7-afc9-e1a0b4107965",
+            "name": "Epistemology & Logic"
+          }
+        ],
+        "notes": [
+          {
+            "id": "01a1d5b2-5de9-73b2-880f-6085610e8384",
+            "title": "Research Roadmap"
+          },
+          {
+            "id": "01a1d5b2-5de9-73b3-99bc-0246010f9bdd",
+            "title": "Lamport Clock Insight"
+          }
+        ]
+      }
+    }
+  }
+}

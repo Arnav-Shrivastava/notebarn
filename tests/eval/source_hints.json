@@ -1,0 +1,791 @@
+{
+ "about": "Cases for the source notes. 'preprint' cases check whether a reference is recognised as a preprint. 'journal' cases check matching against a small list written for this set; they test the matching, not any journal's quality.",
+ "made_on": "2026-12-10",
+ "preprint": [
+  {
+   "id": "pre-001",
+   "expected_preprint": true,
+   "kind": "arxiv_doi",
+   "item_type": "preprint",
+   "doi": "10.48550/arXiv.1706.03762",
+   "arxiv_id": null,
+   "journal": null,
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-002",
+   "expected_preprint": true,
+   "kind": "arxiv_doi",
+   "item_type": "journalArticle",
+   "doi": "10.48550/arXiv.1810.04805",
+   "arxiv_id": null,
+   "journal": "arXiv",
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-003",
+   "expected_preprint": true,
+   "kind": "server_doi",
+   "item_type": "journalArticle",
+   "doi": "10.1101/2024.09.14.613029",
+   "arxiv_id": null,
+   "journal": null,
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-004",
+   "expected_preprint": true,
+   "kind": "server_doi",
+   "item_type": "journalArticle",
+   "doi": "10.1101/2024.11.14.623570",
+   "arxiv_id": null,
+   "journal": null,
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-005",
+   "expected_preprint": true,
+   "kind": "server_doi",
+   "item_type": "journalArticle",
+   "doi": "10.21203/rs.3.rs-4840802/v1",
+   "arxiv_id": null,
+   "journal": null,
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-006",
+   "expected_preprint": true,
+   "kind": "server_doi",
+   "item_type": "journalArticle",
+   "doi": "10.2139/ssrn.5238498",
+   "arxiv_id": null,
+   "journal": null,
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-007",
+   "expected_preprint": true,
+   "kind": "server_doi",
+   "item_type": "journalArticle",
+   "doi": "10.26434/chemrxiv.15000484/v1",
+   "arxiv_id": null,
+   "journal": null,
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-008",
+   "expected_preprint": true,
+   "kind": "server_doi",
+   "item_type": "journalArticle",
+   "doi": "10.31234/osf.io/47dx2_v1",
+   "arxiv_id": null,
+   "journal": null,
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-009",
+   "expected_preprint": true,
+   "kind": "server_doi",
+   "item_type": "journalArticle",
+   "doi": "10.31219/osf.io/ynf42_v1",
+   "arxiv_id": null,
+   "journal": null,
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-010",
+   "expected_preprint": true,
+   "kind": "server_doi",
+   "item_type": "journalArticle",
+   "doi": "10.20944/preprints202407.1143.v1",
+   "arxiv_id": null,
+   "journal": null,
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-011",
+   "expected_preprint": true,
+   "kind": "server_doi",
+   "item_type": "journalArticle",
+   "doi": "10.36227/techrxiv.14420315",
+   "arxiv_id": null,
+   "journal": null,
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-012",
+   "expected_preprint": true,
+   "kind": "server_doi",
+   "item_type": "journalArticle",
+   "doi": "10.31235/osf.io/kv2qc",
+   "arxiv_id": null,
+   "journal": null,
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-013",
+   "expected_preprint": true,
+   "kind": "server_doi",
+   "item_type": "journalArticle",
+   "doi": "10.22541/au.164141365.55966776/v1",
+   "arxiv_id": null,
+   "journal": null,
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-014",
+   "expected_preprint": true,
+   "kind": "arxiv_id_only",
+   "item_type": "journalArticle",
+   "doi": null,
+   "arxiv_id": "2005.14165",
+   "journal": null,
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-015",
+   "expected_preprint": true,
+   "kind": "arxiv_id_only",
+   "item_type": "journalArticle",
+   "doi": null,
+   "arxiv_id": "1412.6980",
+   "journal": null,
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-016",
+   "expected_preprint": true,
+   "kind": "arxiv_id_only",
+   "item_type": "journalArticle",
+   "doi": null,
+   "arxiv_id": "1512.03385",
+   "journal": null,
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-017",
+   "expected_preprint": true,
+   "kind": "item_type_only",
+   "item_type": "preprint",
+   "doi": null,
+   "arxiv_id": null,
+   "journal": "Zenodo",
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-018",
+   "expected_preprint": true,
+   "kind": "item_type_only",
+   "item_type": "preprint",
+   "doi": null,
+   "arxiv_id": null,
+   "journal": null,
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-019",
+   "expected_preprint": true,
+   "kind": "service_says_posted",
+   "item_type": "journalArticle",
+   "doi": "10.5281/zenodo.0000000",
+   "arxiv_id": null,
+   "journal": null,
+   "crossref_posted": true
+  },
+  {
+   "id": "pre-020",
+   "expected_preprint": true,
+   "kind": "service_says_posted",
+   "item_type": "journalArticle",
+   "doi": "10.17605/osf.io/00000",
+   "arxiv_id": null,
+   "journal": null,
+   "crossref_posted": true
+  },
+  {
+   "id": "pre-021",
+   "expected_preprint": false,
+   "kind": "same_prefix_journal",
+   "item_type": "journalArticle",
+   "doi": "10.1101/pdb.prot099176",
+   "arxiv_id": null,
+   "journal": "Cold Spring Harbor Protocols",
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-022",
+   "expected_preprint": false,
+   "kind": "same_prefix_journal",
+   "item_type": "journalArticle",
+   "doi": "10.1101/pdb.prot4980",
+   "arxiv_id": null,
+   "journal": "Cold Spring Harbor Protocols",
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-023",
+   "expected_preprint": false,
+   "kind": "same_prefix_journal",
+   "item_type": "journalArticle",
+   "doi": "10.1101/pdb.rec10542",
+   "arxiv_id": null,
+   "journal": "Cold Spring Harbor Protocols",
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-024",
+   "expected_preprint": false,
+   "kind": "same_prefix_journal",
+   "item_type": "journalArticle",
+   "doi": "10.1101/pdb.prot4681",
+   "arxiv_id": null,
+   "journal": "Cold Spring Harbor Protocols",
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-025",
+   "expected_preprint": false,
+   "kind": "same_prefix_journal",
+   "item_type": "journalArticle",
+   "doi": "10.1101/gr.229102",
+   "arxiv_id": null,
+   "journal": "Genome Research",
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-026",
+   "expected_preprint": false,
+   "kind": "published_article",
+   "item_type": "journalArticle",
+   "doi": "10.1038/nature14539",
+   "arxiv_id": null,
+   "journal": "Nature",
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-027",
+   "expected_preprint": false,
+   "kind": "published_article",
+   "item_type": "journalArticle",
+   "doi": "10.1126/science.1225829",
+   "arxiv_id": null,
+   "journal": "Science",
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-028",
+   "expected_preprint": false,
+   "kind": "published_article",
+   "item_type": "journalArticle",
+   "doi": "10.1056/NEJMoa2034577",
+   "arxiv_id": null,
+   "journal": "New England Journal of Medicine",
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-029",
+   "expected_preprint": false,
+   "kind": "published_article",
+   "item_type": "journalArticle",
+   "doi": "10.1038/s41586-021-03819-2",
+   "arxiv_id": null,
+   "journal": "Nature",
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-030",
+   "expected_preprint": false,
+   "kind": "published_article",
+   "item_type": "journalArticle",
+   "doi": "10.1103/PhysRevLett.116.061102",
+   "arxiv_id": null,
+   "journal": "Physical Review Letters",
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-031",
+   "expected_preprint": false,
+   "kind": "published_article",
+   "item_type": "journalArticle",
+   "doi": "10.1016/S0140-6736(20)30183-5",
+   "arxiv_id": null,
+   "journal": "The Lancet",
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-032",
+   "expected_preprint": false,
+   "kind": "published_article",
+   "item_type": "journalArticle",
+   "doi": "10.1371/journal.pmed.0020124",
+   "arxiv_id": null,
+   "journal": "PLoS Medicine",
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-033",
+   "expected_preprint": false,
+   "kind": "published_article",
+   "item_type": "journalArticle",
+   "doi": "10.1126/science.aac4716",
+   "arxiv_id": null,
+   "journal": "Science",
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-034",
+   "expected_preprint": false,
+   "kind": "published_article",
+   "item_type": "journalArticle",
+   "doi": "10.1145/3065386",
+   "arxiv_id": null,
+   "journal": "Communications of the ACM",
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-035",
+   "expected_preprint": false,
+   "kind": "published_article",
+   "item_type": "journalArticle",
+   "doi": "10.1109/CVPR.2016.90",
+   "arxiv_id": null,
+   "journal": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-036",
+   "expected_preprint": false,
+   "kind": "published_article",
+   "item_type": "journalArticle",
+   "doi": "10.1038/nature12373",
+   "arxiv_id": null,
+   "journal": "Nature",
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-037",
+   "expected_preprint": false,
+   "kind": "published_article",
+   "item_type": "journalArticle",
+   "doi": "10.1038/171737a0",
+   "arxiv_id": null,
+   "journal": "Nature",
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-038",
+   "expected_preprint": false,
+   "kind": "arxiv_id_with_venue",
+   "item_type": "conferencePaper",
+   "doi": null,
+   "arxiv_id": "1706.03762",
+   "journal": "Advances in Neural Information Processing Systems",
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-039",
+   "expected_preprint": false,
+   "kind": "arxiv_id_with_venue",
+   "item_type": "conferencePaper",
+   "doi": null,
+   "arxiv_id": "1810.04805",
+   "journal": "NAACL",
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-040",
+   "expected_preprint": false,
+   "kind": "arxiv_id_with_venue",
+   "item_type": "conferencePaper",
+   "doi": null,
+   "arxiv_id": "1412.6980",
+   "journal": "ICLR",
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-041",
+   "expected_preprint": false,
+   "kind": "arxiv_id_with_venue",
+   "item_type": "journalArticle",
+   "doi": null,
+   "arxiv_id": "1301.3781",
+   "journal": "Nature",
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-042",
+   "expected_preprint": false,
+   "kind": "book",
+   "item_type": "book",
+   "doi": null,
+   "arxiv_id": null,
+   "journal": "University of Chicago Press",
+   "crossref_posted": false
+  },
+  {
+   "id": "pre-043",
+   "expected_preprint": false,
+   "kind": "no_identifiers",
+   "item_type": "journalArticle",
+   "doi": null,
+   "arxiv_id": null,
+   "journal": "Science",
+   "crossref_posted": false
+  }
+ ],
+ "journal_list": {
+  "name": "Evaluation list",
+  "rows": [
+   {
+    "title": "PLOS ONE",
+    "issn": "1932-6203"
+   },
+   {
+    "title": "eLife",
+    "issn": "2050-084X"
+   },
+   {
+    "title": "Scientific Reports",
+    "issn": "2045-2322"
+   },
+   {
+    "title": "PeerJ",
+    "issn": "2167-8359"
+   },
+   {
+    "title": "Genome Biology",
+    "issn": "1474-760X"
+   },
+   {
+    "title": "BMC Bioinformatics",
+    "issn": "1471-2105"
+   },
+   {
+    "title": "Frontiers in Psychology",
+    "issn": "1664-1078"
+   },
+   {
+    "title": "PLoS Medicine",
+    "issn": "1549-1676"
+   },
+   {
+    "title": "Journal of Open Source Software",
+    "issn": "2475-9066"
+   },
+   {
+    "title": "Nucleic Acids Research",
+    "issn": "1362-4962"
+   },
+   {
+    "title": "The Lancet",
+    "issn": "0140-6736"
+   },
+   {
+    "title": "Proceedings of the National Academy of Sciences",
+    "issn": "1091-6490"
+   }
+  ]
+ },
+ "journal": [
+  {
+   "id": "jrn-001",
+   "expected_on_list": true,
+   "kind": "same_issn",
+   "journal": "PLOS ONE",
+   "issns": [
+    "1932-6203"
+   ]
+  },
+  {
+   "id": "jrn-002",
+   "expected_on_list": true,
+   "kind": "same_issn",
+   "journal": "eLife",
+   "issns": [
+    "2050-084X"
+   ]
+  },
+  {
+   "id": "jrn-003",
+   "expected_on_list": true,
+   "kind": "same_issn",
+   "journal": "Scientific Reports",
+   "issns": [
+    "2045-2322"
+   ]
+  },
+  {
+   "id": "jrn-004",
+   "expected_on_list": true,
+   "kind": "same_issn",
+   "journal": "PeerJ",
+   "issns": [
+    "2167-8359"
+   ]
+  },
+  {
+   "id": "jrn-005",
+   "expected_on_list": true,
+   "kind": "same_issn",
+   "journal": "Genome Biology",
+   "issns": [
+    "1474-760X"
+   ]
+  },
+  {
+   "id": "jrn-006",
+   "expected_on_list": true,
+   "kind": "same_issn",
+   "journal": "BMC Bioinformatics",
+   "issns": [
+    "1471-2105"
+   ]
+  },
+  {
+   "id": "jrn-007",
+   "expected_on_list": true,
+   "kind": "same_issn",
+   "journal": "Frontiers in Psychology",
+   "issns": [
+    "1664-1078"
+   ]
+  },
+  {
+   "id": "jrn-008",
+   "expected_on_list": true,
+   "kind": "same_issn",
+   "journal": "PLoS Medicine",
+   "issns": [
+    "1549-1676"
+   ]
+  },
+  {
+   "id": "jrn-009",
+   "expected_on_list": true,
+   "kind": "same_issn",
+   "journal": "Journal of Open Source Software",
+   "issns": [
+    "2475-9066"
+   ]
+  },
+  {
+   "id": "jrn-010",
+   "expected_on_list": true,
+   "kind": "same_issn",
+   "journal": "Nucleic Acids Research",
+   "issns": [
+    "1362-4962"
+   ]
+  },
+  {
+   "id": "jrn-011",
+   "expected_on_list": true,
+   "kind": "same_issn",
+   "journal": "The Lancet",
+   "issns": [
+    "0140-6736"
+   ]
+  },
+  {
+   "id": "jrn-012",
+   "expected_on_list": true,
+   "kind": "same_issn",
+   "journal": "Proceedings of the National Academy of Sciences",
+   "issns": [
+    "1091-6490"
+   ]
+  },
+  {
+   "id": "jrn-013",
+   "expected_on_list": true,
+   "kind": "same_issn_other_name",
+   "journal": "Journal of PLOS",
+   "issns": [
+    "1932-6203"
+   ]
+  },
+  {
+   "id": "jrn-014",
+   "expected_on_list": true,
+   "kind": "same_issn_other_name",
+   "journal": "Journal of eLife",
+   "issns": [
+    "2050-084X"
+   ]
+  },
+  {
+   "id": "jrn-015",
+   "expected_on_list": true,
+   "kind": "same_issn_other_name",
+   "journal": "Journal of Scientific",
+   "issns": [
+    "2045-2322"
+   ]
+  },
+  {
+   "id": "jrn-016",
+   "expected_on_list": true,
+   "kind": "same_issn_other_name",
+   "journal": "Journal of PeerJ",
+   "issns": [
+    "2167-8359"
+   ]
+  },
+  {
+   "id": "jrn-017",
+   "expected_on_list": true,
+   "kind": "same_issn_other_name",
+   "journal": "Journal of Genome",
+   "issns": [
+    "1474-760X"
+   ]
+  },
+  {
+   "id": "jrn-018",
+   "expected_on_list": true,
+   "kind": "same_issn_other_name",
+   "journal": "Journal of BMC",
+   "issns": [
+    "1471-2105"
+   ]
+  },
+  {
+   "id": "jrn-019",
+   "expected_on_list": true,
+   "kind": "name_only_case",
+   "journal": "plos one",
+   "issns": []
+  },
+  {
+   "id": "jrn-020",
+   "expected_on_list": true,
+   "kind": "name_only_the",
+   "journal": "Lancet",
+   "issns": []
+  },
+  {
+   "id": "jrn-021",
+   "expected_on_list": true,
+   "kind": "name_only_the",
+   "journal": "The Lancet",
+   "issns": []
+  },
+  {
+   "id": "jrn-022",
+   "expected_on_list": true,
+   "kind": "name_only_exact",
+   "journal": "Proceedings of the National Academy of Sciences",
+   "issns": []
+  },
+  {
+   "id": "jrn-023",
+   "expected_on_list": true,
+   "kind": "name_only_accents",
+   "journal": "ELIFE",
+   "issns": []
+  },
+  {
+   "id": "jrn-024",
+   "expected_on_list": false,
+   "kind": "not_listed",
+   "journal": "Nature",
+   "issns": [
+    "0028-0836"
+   ]
+  },
+  {
+   "id": "jrn-025",
+   "expected_on_list": false,
+   "kind": "not_listed",
+   "journal": "Science",
+   "issns": [
+    "0036-8075"
+   ]
+  },
+  {
+   "id": "jrn-026",
+   "expected_on_list": false,
+   "kind": "not_listed",
+   "journal": "Cell",
+   "issns": [
+    "0092-8674"
+   ]
+  },
+  {
+   "id": "jrn-027",
+   "expected_on_list": false,
+   "kind": "not_listed",
+   "journal": "Journal of Molecular Biology",
+   "issns": [
+    "0022-2836"
+   ]
+  },
+  {
+   "id": "jrn-028",
+   "expected_on_list": false,
+   "kind": "not_listed",
+   "journal": "Machine Learning",
+   "issns": [
+    "0885-6125"
+   ]
+  },
+  {
+   "id": "jrn-029",
+   "expected_on_list": false,
+   "kind": "not_listed",
+   "journal": "Neural Computation",
+   "issns": [
+    "0899-7667"
+   ]
+  },
+  {
+   "id": "jrn-030",
+   "expected_on_list": false,
+   "kind": "not_listed_name_only",
+   "journal": "Nature Methods",
+   "issns": []
+  },
+  {
+   "id": "jrn-031",
+   "expected_on_list": false,
+   "kind": "not_listed_name_only",
+   "journal": "Physical Review Letters",
+   "issns": []
+  },
+  {
+   "id": "jrn-032",
+   "expected_on_list": false,
+   "kind": "near_name",
+   "journal": "PLOS Biology",
+   "issns": []
+  },
+  {
+   "id": "jrn-033",
+   "expected_on_list": false,
+   "kind": "near_name",
+   "journal": "Scientific Data",
+   "issns": []
+  },
+  {
+   "id": "jrn-034",
+   "expected_on_list": false,
+   "kind": "near_name",
+   "journal": "BMC Genomics",
+   "issns": []
+  },
+  {
+   "id": "jrn-035",
+   "expected_on_list": false,
+   "kind": "near_name",
+   "journal": "Frontiers in Neuroscience",
+   "issns": []
+  },
+  {
+   "id": "jrn-036",
+   "expected_on_list": false,
+   "kind": "no_journal",
+   "journal": "",
+   "issns": []
+  }
+ ]
+}

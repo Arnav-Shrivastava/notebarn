@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "count": 30,
+    "page": 2,
+    "per_page": 25
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W9000001100",
+      "title": "Further paper number 0 on school start times",
+      "publication_year": 2023,
+      "cited_by_count": 5,
+      "authorships": [
+        {
+          "author": {
+            "id": "https://openalex.org/A9000000001",
+            "display_name": "Rina Okafor"
+          }
+        }
+      ],
+      "primary_location": {
+        "source": {
+          "display_name": "Journal of Imaginary Studies"
+        }
+      },
+      "doi": "https://doi.org/10.9999/cit.b0"
+    },
+    {
+      "id": "https://openalex.org/W9000001101",
+      "title": "Further paper number 1 on school start times",
+      "publication_year": 2023,
+      "cited_by_count": 5,
+      "authorships": [
+        {
+          "author": {
+            "id": "https://openalex.org/A9000000001",
+            "display_name": "Rina Okafor"
+          }
+        }
+      ],
+      "primary_location": {
+        "source": {
+          "display_name": "Journal of Imaginary Studies"
+        }
+      },
+      "doi": "https://doi.org/10.9999/cit.b1"
+    },
+    {
+      "id": "https://openalex.org/W9000001102",
+      "title": "Further paper number 2 on school start times",
+      "publication_year": 2023,
+      "cited_by_count": 5,
+      "authorships": [
+        {
+          "author": {
+            "id": "https://openalex.org/A9000000001",
+            "display_name": "Rina Okafor"
+          }
+        }
+      ],
+      "primary_location": {
+        "source": {
+          "display_name": "Journal of Imaginary Studies"
+        }
+      },
+      "doi": "https://doi.org/10.9999/cit.b2"
+    },
+    {
+      "id": "https://openalex.org/W9000001103",
+      "title": "Further paper number 3 on school start times",
+      "publication_year": 2023,
+      "cited_by_count": 5,
+      "authorships": [
+        {
+          "author": {
+            "id": "https://openalex.org/A9000000001",
+            "display_name": "Rina Okafor"
+          }
+        }
+      ],
+      "primary_location": {
+        "source": {
+          "display_name": "Journal of Imaginary Studies"
+        }
+      },
+      "doi": "https://doi.org/10.9999/cit.b3"
+    },
+    {
+      "id": "https://openalex.org/W9000001104",
+      "title": "Further paper number 4 on school start times",
+      "publication_year": 2023,
+      "cited_by_count": 5,
+      "authorships": [
+        {
+          "author": {
+            "id": "https://openalex.org/A9000000001",
+            "display_name": "Rina Okafor"
+          }
+        }
+      ],
+      "primary_location": {
+        "source": {
+          "display_name": "Journal of Imaginary Studies"
+        }
+      },
+      "doi": "https://doi.org/10.9999/cit.b4"
+    }
+  ]
+}

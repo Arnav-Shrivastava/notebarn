@@ -1,0 +1,398 @@
+{
+  "library": "preprints",
+  "review": {
+    "draftedBy": "Claude",
+    "draftedOn": "2026-12-03",
+    "founderReviewedOn": "2026-12-03",
+    "founderReviewedBy": "Founder (recorded by Claude on the founder's instruction)"
+  },
+  "questions": [
+    {
+      "id": "pp-a01",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "How many qubits does Preskill expect near-term quantum computers to have?",
+      "answer": "Quantum computers with 50 to 100 qubits.",
+      "gold": [
+        {
+          "paper": "preskill",
+          "pages": [1],
+          "evidence": "50 100 qubits"
+        }
+      ]
+    },
+    {
+      "id": "pp-a02",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What does NISQ stand for in Preskill's article?",
+      "answer": "Noisy Intermediate-Scale Quantum.",
+      "gold": [
+        {
+          "paper": "preskill",
+          "pages": [4],
+          "evidence": "i made up a word nisq"
+        }
+      ]
+    },
+    {
+      "id": "pp-a03",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "Why is 50 qubits a significant milestone, according to Preskill?",
+      "answer": "It is beyond what can be simulated by brute force using the most powerful existing digital supercomputers.",
+      "gold": [
+        {
+          "paper": "preskill",
+          "pages": [5],
+          "evidence": "beyond what can be simulated by brute force"
+        }
+      ]
+    },
+    {
+      "id": "pp-a04",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What does Preskill say about the near-term commercial potential of quantum technology?",
+      "answer": "We cannot be nearly so confident about the commercial potential of quantum technology in the next five to ten years.",
+      "gold": [
+        {
+          "paper": "preskill",
+          "pages": [1],
+          "evidence": "commercial potential of quantum technology in the near term"
+        }
+      ]
+    },
+    {
+      "id": "pp-a05",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "How many qubits does the D-Wave 2000Q machine have, and is it a circuit-based quantum computer?",
+      "answer": "About 2000 qubits; it is not a circuit-based quantum computer but a quantum annealer.",
+      "gold": [
+        {
+          "paper": "preskill",
+          "pages": [8],
+          "evidence": "d wave 2000q machine"
+        }
+      ]
+    },
+    {
+      "id": "pp-a06",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "Which hybrid quantum-classical procedure does Preskill name for quantum problems?",
+      "answer": "The Variational Quantum Eigensolver (VQE).",
+      "gold": [
+        {
+          "paper": "preskill",
+          "pages": [8],
+          "evidence": "variational quantum eigensolver"
+        }
+      ]
+    },
+    {
+      "id": "pp-a07",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What did Tang show after Preskill's paper was submitted?",
+      "answer": "A quantum-inspired classical algorithm for the recommendation problem, so the proposed quantum algorithm does not achieve an exponential speedup.",
+      "gold": [
+        {
+          "paper": "preskill",
+          "pages": [12],
+          "evidence": "tang 45 exhibited"
+        }
+      ]
+    },
+    {
+      "id": "pp-a08",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What does Preskill say quantum supremacy characterises?",
+      "answer": "Computational tasks performable by quantum devices that no existing or easily foreseeable classical device could perform.",
+      "gold": [
+        {
+          "paper": "preskill",
+          "pages": [7],
+          "evidence": "computational tasks performable by quantum devices"
+        }
+      ]
+    },
+    {
+      "id": "pp-a09",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "How do Wei and colleagues define an emergent ability of a language model?",
+      "answer": "An ability that is not present in smaller models but is present in larger models, so it cannot be predicted by extrapolating from smaller models.",
+      "gold": [
+        {
+          "paper": "wei",
+          "pages": [1],
+          "evidence": "not present in smaller models but is present in larger models"
+        }
+      ]
+    },
+    {
+      "id": "pp-a10",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "At what model scale does GPT-3 performance jump above random on the few-shot tasks Wei and colleagues describe?",
+      "answer": "At about 2 x 10^22 training FLOPs, which is 13B parameters, for GPT-3 (and 10^23 FLOPs, 68B parameters, for LaMDA).",
+      "gold": [
+        {
+          "paper": "wei",
+          "pages": [3],
+          "evidence": "68b parameters for lamda"
+        }
+      ]
+    },
+    {
+      "id": "pp-a11",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What is chain-of-thought prompting?",
+      "answer": "A prompting strategy that guides a language model to produce a sequence of intermediate steps before the final answer.",
+      "gold": [
+        {
+          "paper": "wei",
+          "pages": [5],
+          "evidence": "chain of thought prompting enables language models"
+        }
+      ]
+    },
+    {
+      "id": "pp-a12",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What is BIG-Bench, according to Wei and colleagues?",
+      "answer": "A crowd-sourced suite of over 200 benchmarks for language model evaluation.",
+      "gold": [
+        {
+          "paper": "wei",
+          "pages": [3],
+          "evidence": "crowd sourced suite of over 200 benchmarks"
+        }
+      ]
+    },
+    {
+      "id": "pp-a13",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What does the TruthfulQA benchmark measure?",
+      "answer": "The ability to answer questions truthfully.",
+      "gold": [
+        {
+          "paper": "wei",
+          "pages": [3],
+          "evidence": "ability to answer questions truthfully"
+        }
+      ]
+    },
+    {
+      "id": "pp-a14",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What do Wei and colleagues say about emergent risks?",
+      "answer": "Just as abilities emerge, risks could also emerge, including phenomena that exist only in future models or are not yet characterised.",
+      "gold": [
+        {
+          "paper": "wei",
+          "pages": [8, 9],
+          "evidence": "risks could also emerge"
+        }
+      ]
+    },
+    {
+      "id": "pp-a15",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What does a phase transition mean in the paper on emergent abilities?",
+      "answer": "A qualitative change: a dramatic change in overall behaviour that would not have been foreseen by examining smaller-scale systems.",
+      "gold": [
+        {
+          "paper": "wei",
+          "pages": [2],
+          "evidence": "a dramatic change in overall behavior that would not have been foreseen"
+        }
+      ]
+    },
+    {
+      "id": "pp-a16",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "Along which factors have language models mainly been scaled, according to Wei and colleagues?",
+      "answer": "Amount of computation, number of model parameters and training dataset size.",
+      "gold": [
+        {
+          "paper": "wei",
+          "pages": [2],
+          "evidence": "scaled primarily along three factors"
+        }
+      ]
+    },
+    {
+      "id": "pp-u01",
+      "kind": "unanswerable",
+      "scope": "library",
+      "question": "How many qubits does the Google Sycamore processor have?",
+      "why": "Preskill's paper predates the question; Sycamore is never named.",
+      "absentTerms": ["sycamore"]
+    },
+    {
+      "id": "pp-u02",
+      "kind": "unanswerable",
+      "scope": "library",
+      "question": "How many parameters does GPT-4 have according to Wei and colleagues?",
+      "why": "GPT-4 is not discussed.",
+      "absentTerms": ["gpt 4"]
+    },
+    {
+      "id": "pp-u03",
+      "kind": "unanswerable",
+      "scope": "library",
+      "question": "What does Preskill say about ChatGPT?",
+      "why": "Not discussed.",
+      "absentTerms": ["chatgpt"]
+    },
+    {
+      "id": "pp-u04",
+      "kind": "unanswerable",
+      "scope": "library",
+      "question": "What training dataset size did Wei and colleagues use for the LLaMA models?",
+      "why": "LLaMA is not discussed.",
+      "absentTerms": ["llama"]
+    },
+    {
+      "id": "pp-u05",
+      "kind": "unanswerable",
+      "scope": "paper:preskill",
+      "question": "What does this paper say about chain-of-thought prompting?",
+      "why": "A quantum computing article; it never mentions prompting.",
+      "absentTerms": ["chain of thought", "prompting"]
+    },
+    {
+      "id": "pp-u06",
+      "kind": "unanswerable",
+      "scope": "paper:wei",
+      "question": "What does this paper say about the D-Wave quantum annealer?",
+      "why": "A language-model paper; it never mentions annealing.",
+      "absentTerms": ["d wave", "annealer", "qubit"]
+    },
+    {
+      "id": "pp-u07",
+      "kind": "unanswerable",
+      "scope": "library",
+      "question": "What energy consumption did Wei and colleagues measure when training their largest model?",
+      "why": "No energy figures are given.",
+      "absentTerms": ["energy consumption", "kilowatt"]
+    },
+    {
+      "id": "pp-u08",
+      "kind": "unanswerable",
+      "scope": "library",
+      "question": "What price do cloud providers charge for an hour on a 50-qubit machine?",
+      "why": "No prices are given.",
+      "absentTerms": ["per hour", "pricing"]
+    },
+    {
+      "id": "pp-u09",
+      "kind": "unanswerable",
+      "scope": "library",
+      "question": "Which company built the first fault-tolerant quantum computer?",
+      "why": "Preskill says none exists yet; no company is credited.",
+      "absentTerms": ["first fault tolerant quantum computer"]
+    },
+    {
+      "id": "pp-u10",
+      "kind": "unanswerable",
+      "scope": "paper:wei",
+      "question": "What does this paper say about quantum error correction?",
+      "why": "A language-model paper; it never mentions error correction.",
+      "absentTerms": ["error correction", "fault tolerant"]
+    },
+    {
+      "id": "pp-u11",
+      "kind": "unanswerable",
+      "scope": "library",
+      "question": "What is a good recipe for tomato soup?",
+      "why": "Off topic: nothing in the library is about it.",
+      "absentTerms": ["tomato"],
+      "offTopic": true
+    },
+    {
+      "id": "pp-u12",
+      "kind": "unanswerable",
+      "scope": "library",
+      "question": "How tall is Mount Everest?",
+      "why": "Off topic: nothing in the library is about it.",
+      "absentTerms": ["mount everest"],
+      "offTopic": true
+    },
+    {
+      "id": "pp-u13",
+      "kind": "unanswerable",
+      "scope": "library",
+      "question": "When does the next train to Edinburgh leave?",
+      "why": "Off topic: nothing in the library is about it.",
+      "absentTerms": ["edinburgh"],
+      "offTopic": true
+    },
+    {
+      "id": "pp-m01",
+      "kind": "matrix",
+      "paper": "preskill",
+      "column": "Key findings",
+      "reported": true,
+      "goldPages": [1],
+      "evidence": "50 100 qubits",
+      "note": "The abstract on page 1 gives the size of near-term devices."
+    },
+    {
+      "id": "pp-m02",
+      "kind": "matrix",
+      "paper": "wei",
+      "column": "Research question",
+      "reported": true,
+      "goldPages": [1],
+      "evidence": "not present in smaller models but is present",
+      "note": "The introduction on page 1 defines emergent abilities, the question the paper asks about."
+    },
+    {
+      "id": "pp-m03",
+      "kind": "matrix",
+      "paper": "preskill",
+      "column": "Sample size",
+      "reported": false,
+      "absentTerms": ["participants", "respondents"],
+      "note": "A perspective article, not an empirical study: no sample."
+    },
+    {
+      "id": "pp-m04",
+      "kind": "matrix",
+      "paper": "preskill",
+      "column": "Methodology",
+      "reported": false,
+      "absentTerms": ["participants", "respondents", "questionnaire"],
+      "note": "A perspective article: it reports no method of its own for gathering data."
+    },
+    {
+      "id": "pp-r01",
+      "kind": "reading",
+      "paper": "preskill",
+      "task": "summary",
+      "bodyPages": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+      "keyPages": [1, 4, 5],
+      "note": "The argument runs to about page 15; the rest is references."
+    },
+    {
+      "id": "pp-r02",
+      "kind": "reading",
+      "paper": "wei",
+      "task": "key_claims",
+      "bodyPages": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+      "keyPages": [2, 3],
+      "note": "Definition and few-shot examples early; references from page 12."
+    }
+  ]
+}

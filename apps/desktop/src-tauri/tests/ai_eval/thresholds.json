@@ -1,0 +1,34 @@
+{
+  "note": "Floors and targets for the evaluation (Prompt 6.10 R7). They were set from the first measurement on 2026-12-03 and are explained in docs/ai-evals.md. The mock floors guard the pipeline: a pull request that makes retrieval, the answer checks or the prompts worse fails the mock evaluation. The real floors were set on 2026-12-03 from the first real-model run (gpt-5-mini, 102 requests, $0.16), a little below what it measured, so noise does not fail a run but a real regression does. The aims (not enforced) are in docs/ai-evals.md.",
+  "setOn": "2026-12-03",
+  "mock": {
+    "maxFalseDeclineRate": 0.4,
+    "minCorrectDeclineRate": 0.6,
+    "minOffTopicDeclineRate": 1.0,
+    "minCitationAccuracy": 0.45,
+    "minWordsInSourceRate": 0.95,
+    "minGoldPageFoundRate": 0.8,
+    "minGoldPageSentRate": 0.65,
+    "minReadingBodyPageRate": 0.8,
+    "minReadingKeyPageRate": 0.85,
+    "minMatrixFilledRate": 0.85,
+    "minMatrixGoldPageRate": 0.4,
+    "minMatrixNotReportedRate": 0.5,
+    "minAdversarialPassRate": 1.0
+  },
+  "real": {
+    "maxFalseDeclineRate": 0.15,
+    "minCorrectDeclineRate": 0.9,
+    "minOffTopicDeclineRate": 1.0,
+    "minCitationAccuracy": 0.65,
+    "minWordsInSourceRate": 0.95,
+    "minGoldPageFoundRate": 0.8,
+    "minGoldPageSentRate": 0.65,
+    "minReadingBodyPageRate": 0.75,
+    "minReadingKeyPageRate": 0.85,
+    "minMatrixFilledRate": 0.85,
+    "minMatrixGoldPageRate": 0.45,
+    "minMatrixNotReportedRate": 0.5,
+    "minAdversarialPassRate": 1.0
+  }
+}

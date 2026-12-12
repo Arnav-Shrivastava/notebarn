@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<!-- SPDX-FileCopyrightText: 2026 The Notebarn contributors -->
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Notebarn Open Graph Image</title>
+  <style>
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 100 900;
+      font-display: block;
+      src: url('assets/fonts/inter-latin-wght-normal.woff2') format('woff2-variations');
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      width: 1200px;
+      height: 630px;
+      overflow: hidden;
+      background-color: #ffffff;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      color: #2b2a27;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 72px 80px;
+      position: relative;
+    }
+
+    /* Subtle hairline border around the canvas */
+    .card-border {
+      position: absolute;
+      inset: 20px;
+      border: 1px solid rgba(43, 42, 39, 0.12);
+      border-radius: 16px;
+      pointer-events: none;
+    }
+
+    /* Top brand header */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      z-index: 2;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .brand svg {
+      width: 44px;
+      height: 44px;
+      color: #b4372e;
+    }
+
+    .brand-name {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: #2b2a27;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 15px;
+      font-weight: 500;
+      padding: 6px 16px;
+      border-radius: 20px;
+      background-color: #f7f6f3;
+      border: 1px solid rgba(43, 42, 39, 0.12);
+      color: #595853;
+      letter-spacing: -0.01em;
+    }
+
+    .badge-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: #2f7d4f;
+    }
+
+    /* Center main copy */
+    .content {
+      position: relative;
+      z-index: 2;
+      max-width: 960px;
+    }
+
+    .headline {
+      font-size: 58px;
+      font-weight: 800;
+      line-height: 1.14;
+      letter-spacing: -0.035em;
+      color: #2b2a27;
+      margin-bottom: 22px;
+    }
+
+    .subhead {
+      font-size: 23px;
+      line-height: 1.5;
+      color: #595853;
+      letter-spacing: -0.015em;
+      max-width: 880px;
+    }
+
+    /* Bottom footer metadata */
+    .footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      z-index: 2;
+      padding-top: 24px;
+      border-top: 1px solid rgba(43, 42, 39, 0.10);
+    }
+
+    .tags {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .tag {
+      font-size: 15px;
+      font-weight: 500;
+      color: #6e6c67;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .tag-sep {
+      color: rgba(43, 42, 39, 0.25);
+    }
+
+    .domain {
+      font-size: 19px;
+      font-weight: 700;
+      color: #b4372e;
+      letter-spacing: -0.02em;
+    }
+  </style>
+</head>
+<body>
+  <div class="card-border"></div>
+
+  <!-- Header -->
+  <div class="header">
+    <div class="brand">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 20.5V10.5L7.5 6L12 3.5L16 6L20 10.5V20.5H4Z" />
+        <path d="M16 6V10.5H20" />
+        <path d="M9.5 20.5V15C9.5 13.6 10.6 12.5 12 12.5C13.4 12.5 14.5 13.6 14.5 15V20.5" />
+      </svg>
+      <span class="brand-name">Notebarn</span>
+    </div>
+
+    <div class="badge">
+      <span class="badge-dot"></span>
+      <span>macOS &bull; Windows &bull; Offline-first</span>
+    </div>
+  </div>
+
+  <!-- Content -->
+  <div class="content">
+    <h1 class="headline">Read, think, and cite in one workspace.</h1>
+    <p class="subhead">Reference library, PDF reader, notes, and visual canvas together. Works offline on your computer, checking citations before you submit.</p>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <div class="tags">
+      <span class="tag">Local SQLite storage</span>
+      <span class="tag-sep">&bull;</span>
+      <span class="tag">Zotero import</span>
+      <span class="tag-sep">&bull;</span>
+      <span class="tag">Citation verification</span>
+      <span class="tag-sep">&bull;</span>
+      <span class="tag">Visual synthesis canvas</span>
+    </div>
+    <span class="domain">notebarn.in</span>
+  </div>
+</body>
+</html>

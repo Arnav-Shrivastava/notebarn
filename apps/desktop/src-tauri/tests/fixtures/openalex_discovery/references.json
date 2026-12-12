@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "count": 3,
+    "page": 1,
+    "per_page": 100
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W9000000203",
+      "title": "Sleep timing and school performance in adolescents",
+      "publication_year": 2019,
+      "cited_by_count": 40,
+      "authorships": [
+        {
+          "author": {
+            "id": "https://openalex.org/A9000000001",
+            "display_name": "Rina Okafor"
+          }
+        }
+      ],
+      "primary_location": {
+        "source": {
+          "display_name": "Journal of Imaginary Studies"
+        }
+      },
+      "doi": "https://doi.org/10.9999/ref.203"
+    },
+    {
+      "id": "https://openalex.org/W9000000201",
+      "title": "A randomised trial of later school start times",
+      "publication_year": 2017,
+      "cited_by_count": 210,
+      "authorships": [
+        {
+          "author": {
+            "id": "https://openalex.org/A9000000002",
+            "display_name": "Tomas Lindqvist"
+          }
+        },
+        {
+          "author": {
+            "id": "https://openalex.org/A9000000001",
+            "display_name": "Rina Okafor"
+          }
+        }
+      ],
+      "primary_location": {
+        "source": {
+          "display_name": "Journal of Imaginary Studies"
+        }
+      },
+      "doi": "https://doi.org/10.9999/ref.201"
+    },
+    {
+      "id": "https://openalex.org/W9000000202",
+      "title": "Daytime sleepiness in teenagers: a survey",
+      "publication_year": 2015,
+      "cited_by_count": 12,
+      "authorships": [
+        {
+          "author": {
+            "id": "https://openalex.org/A9000000001",
+            "display_name": "Rina Okafor"
+          }
+        }
+      ],
+      "primary_location": {
+        "source": {
+          "display_name": "Journal of Imaginary Studies"
+        }
+      }
+    }
+  ]
+}

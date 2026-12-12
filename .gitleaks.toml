@@ -1,0 +1,29 @@
+# Secret scanning. The default rules stay on; the entries below are the only exceptions, each for
+# a value that is public on purpose. They match whole values, so a real key in the same file is
+# still reported.
+title = "Notebarn"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Made-up OpenAI keys the tests give to a mocked keychain"
+regexes = ['''^sk-test-0123456789abcdefghij(KLMNOP)?$''']
+
+[[allowlists]]
+description = "Citation key of a sample reference (author, year, title word)"
+regexes = ['''^fowler2012surface$''']
+
+[[allowlists]]
+description = "The ID of the public update key, read out of the pubkey in tauri.conf.json"
+regexes = ['''^E8916F0941ACB205$''']
+
+[[allowlists]]
+description = "Build output and installed packages; they are not committed"
+paths = [
+  '''(^|/)node_modules/''',
+  '''(^|/)target/''',
+  '''(^|/)dist[^/]*/''',
+  '''(^|/)\.turbo/''',
+  '''(^|/)test-results/''',
+]

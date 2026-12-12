@@ -1,0 +1,51 @@
+{
+  "header": {
+    "type": "esummary",
+    "version": "0.3"
+  },
+  "result": {
+    "uids": ["33242416"],
+    "33242416": {
+      "uid": "33242416",
+      "pubdate": "2020 Dec",
+      "epubdate": "2020 Nov 25",
+      "source": "Nature",
+      "authors": [
+        {
+          "name": "Senior AW",
+          "authtype": "Author"
+        },
+        {
+          "name": "Evans R",
+          "authtype": "Author"
+        },
+        {
+          "name": "Jumper J",
+          "authtype": "Author"
+        },
+        {
+          "name": "Hassabis D",
+          "authtype": "Author"
+        }
+      ],
+      "title": "Improved protein structure prediction using potentials from deep learning.",
+      "volume": "577",
+      "issue": "7792",
+      "pages": "706-710",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idvalue": "33242416"
+        },
+        {
+          "idtype": "doi",
+          "idvalue": "10.1038/s41586-019-1923-7"
+        },
+        {
+          "idtype": "pmc",
+          "idvalue": "PMC7686884"
+        }
+      ]
+    }
+  }
+}

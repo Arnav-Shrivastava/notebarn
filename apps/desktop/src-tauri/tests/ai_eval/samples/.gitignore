@@ -1,0 +1,3 @@
+# The sample papers are downloaded by tools/ai-eval/fetch-samples.mjs and never committed.
+*
+!.gitignore

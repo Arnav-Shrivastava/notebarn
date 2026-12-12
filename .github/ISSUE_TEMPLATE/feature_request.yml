@@ -1,0 +1,32 @@
+name: Feature request
+description: Suggest something Notebarn should do
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Notebarn works offline, needs no account and has no server of its own. Nothing is paid.
+        A suggestion that needs a server or an account cannot be accepted.
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What are you trying to do, and what makes it hard today?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What you would like
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What you do today instead
+  - type: checkboxes
+    id: work
+    attributes:
+      label: Help
+      options:
+        - label: I would like to work on this myself

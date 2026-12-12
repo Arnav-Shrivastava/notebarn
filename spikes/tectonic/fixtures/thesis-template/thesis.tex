@@ -1,0 +1,50 @@
+\documentclass[12pt,a4paper,oneside]{report}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{geometry}
+\geometry{top=1in,bottom=1in,left=1.25in,right=1in}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{microtype}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    citecolor=blue,
+    urlcolor=blue,
+    pdftitle={Scalable Local-First Research Architecture},
+    pdfauthor={Mira Okonkwo}
+}
+
+\title{\LARGE \textbf{Scalable Local-First Knowledge Systems: \\ High-Performance Graph Visualisation, Resilient Offline Synchronization, and Embedded Document Typesetting}}
+\author{\textbf{Mira Okonkwo} \\ \small School of Computer Science and Engineering}
+\date{A dissertation submitted in partial fulfillment of the requirements \\ for the degree of Master of Science in Computer Science \\ \vspace{2em} \textbf{November 2026}}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+As research data expands in volume and interdisciplinary complexity, desktop knowledge systems must combine low-latency visual manipulation with resilient data ownership. This dissertation explores the convergence of local-first distributed systems, high-density 2D canvas interfaces, and self-contained document typesetting. We present an empirical evaluation of an embedded LaTeX compilation engine operating strictly offline, establishing baseline guarantees for document durability, multi-pass convergence, and citation processing.
+\end{abstract}
+
+\chapter*{Acknowledgements}
+I express my deepest gratitude to the advisors and colleagues whose invaluable feedback made this work possible.
+
+\tableofcontents
+\listoffigures
+\listoftables
+
+\include{chapters/ch1_intro}
+\include{chapters/ch2_literature}
+\include{chapters/ch3_architecture}
+\include{chapters/ch4_evaluation}
+
+\bibliographystyle{plainnat}
+\bibliography{thesis}
+
+\end{document}
+

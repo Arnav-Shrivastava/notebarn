@@ -1,0 +1,22 @@
+{
+  "status": "ok",
+  "message": {
+    "DOI": "10.1364/opticaopen.29459153.v1",
+    "title": [
+      "Optical Frequency Comb Bandwidth Enhancement of a Monolithically Integrated Gain Switched Device"
+    ],
+    "type": "posted-content",
+    "relation": {
+      "is-preprint-of": [
+        {
+          "id-type": "doi",
+          "id": "10.1364/OE.572415",
+          "asserted-by": "subject"
+        }
+      ]
+    },
+    "issued": {
+      "date-parts": [[2025, 7, 3]]
+    }
+  }
+}

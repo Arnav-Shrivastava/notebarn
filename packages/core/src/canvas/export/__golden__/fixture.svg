@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1016" height="836" viewBox="-48 -48 1016 836" font-family="Inter, system-ui, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif">
+<title>Fixture canvas</title>
+<rect x="-48" y="-48" width="1016" height="836" fill="#ffffff"/>
+<rect x="0" y="600" width="520" height="56" rx="12" fill="#ebe5f6" stroke="#5f4a8f" stroke-width="1.5" stroke-dasharray="8 5"/>
+<text x="16" y="626" font-size="15" font-weight="700" fill="#5f4a8f">Parked ideas</text>
+<rect x="454.49" y="614" width="53.51" height="18" rx="4" fill="#ffffffcc"/>
+<text x="460.49" y="627" font-size="11" font-weight="600" fill="#5f4a8f">2 cards</text>
+<rect x="0" y="0" width="560" height="340" rx="12" fill="#e3f2e8" stroke="#2f6b47" stroke-width="1.5" stroke-dasharray="8 5"/>
+<text x="16" y="26" font-size="15" font-weight="700" fill="#2f6b47">Methods</text>
+<polyline points="264,134 269.36,134 273.54,134 276.65,134 278.85,134 280.25,134 280.99,134 281.21,134 281.02,134 280.58,134 280,134 279.42,134 278.98,134 278.79,134 279.01,134 279.75,134 281.15,134 283.35,134 286.46,134 290.64,134 296,134" fill="none" stroke="#6b6a65" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="296,134 287,138.5 287,129.5" fill="#6b6a65"/>
+<rect x="264.27" y="125" width="31.45" height="18" rx="4" fill="#ffffff" stroke="#e0dfdb" stroke-width="1"/>
+<text x="280" y="138" font-size="11" font-weight="400" text-anchor="middle" fill="#2b2a27">then</text>
+<polyline points="536,134 541.88,133.57 547.55,132.35 553.03,130.42 558.34,127.86 563.5,124.78 568.54,121.26 573.49,117.38 578.37,113.23 583.2,108.91 588,104.5 592.8,100.09 597.63,95.77 602.51,91.62 607.46,87.74 612.5,84.22 617.66,81.14 622.97,78.58 628.45,76.65 634.12,75.43 640,75" fill="none" stroke="#2b5f94" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="640,75 631,79.5 631,70.5" fill="#2b5f94"/>
+<polyline points="120,520 121.02,527.47 123.92,533.85 128.51,539.25 134.56,543.8 141.88,547.62 150.24,550.82 159.45,553.54 169.28,555.9 179.54,558.01 190,560 200.47,561.99 210.72,564.1 220.56,566.46 229.76,569.18 238.13,572.38 245.44,576.2 251.5,580.75 256.08,586.15 258.99,592.53 260,600" fill="none" stroke="#6b6a65" stroke-width="1.5" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<polygon points="260,600 255.5,591 264.5,591" fill="#6b6a65"/>
+<rect x="24" y="64" width="240" height="140" rx="8" fill="#ffffff" stroke="#e0dfdb" stroke-width="1"/>
+<text x="36" y="89" font-size="13" font-weight="400" fill="#2b2a27">The sample was drawn at random</text>
+<text x="36" y="107.2" font-size="13" font-weight="400" fill="#2b2a27">from three clinics.</text>
+<rect x="296" y="64" width="240" height="140" rx="8" fill="#ffffff" stroke="#e0dfdb" stroke-width="1"/>
+<text x="308" y="89" font-size="13" font-weight="400" fill="#2b2a27">Second card with a quote: a &lt; b &amp;</text>
+<text x="308" y="107.2" font-size="13" font-weight="400" fill="#2b2a27">&quot;c&quot;</text>
+<rect x="24" y="230" width="240" height="120" rx="8" fill="#ffffff" stroke="#e0dfdb" stroke-width="1"/>
+<text x="36" y="254" font-size="13" font-weight="700" fill="#2b2a27">Attention is all you need</text>
+<text x="36" y="275" font-size="11" font-weight="400" fill="#6b6a65">Vaswani, Shazeer</text>
+<rect x="36" y="320" width="95.25" height="18" rx="4" fill="#f6ece9"/>
+<text x="42" y="333" font-size="11" font-weight="600" fill="#8a2a24">Vaswani, 2017</text>
+<rect x="640" y="0" width="280" height="150" rx="4" fill="#fbf1c7"/>
+<rect x="640" y="0" width="4" height="150" fill="#8a6a05"/>
+<text x="656" y="24" font-size="13" font-weight="400" font-style="italic" fill="#2b2a27">Attention weights are computed over</text>
+<text x="656" y="41" font-size="13" font-weight="400" font-style="italic" fill="#2b2a27">every pair of positions.</text>
+<rect x="656" y="122" width="95.25" height="18" rx="4" fill="#ffffffb3"/>
+<text x="662" y="135" font-size="11" font-weight="600" fill="#8a6a05">Vaswani, 2017</text>
+<rect x="757.25" y="122" width="33.34" height="18" rx="4" fill="#ffffffb3"/>
+<text x="763.25" y="135" font-size="11" font-weight="600" fill="#6b6a65">p. 5</text>
+<rect x="640" y="190" width="280" height="150" rx="4" fill="#e1edf8"/>
+<rect x="640" y="190" width="4" height="150" fill="#2b5f94"/>
+<text x="656" y="214" font-size="13" font-weight="400" font-style="italic" fill="#2b2a27">A passage whose annotation was</text>
+<text x="656" y="231" font-size="13" font-weight="400" font-style="italic" fill="#2b2a27">deleted.</text>
+<rect x="656" y="312" width="33.34" height="18" rx="4" fill="#ffffffb3"/>
+<text x="662" y="325" font-size="11" font-weight="600" fill="#6b6a65">p. 9</text>
+<rect x="695.34" y="312" width="97.35" height="18" rx="4" fill="#fdf0d5"/>
+<text x="701.34" y="325" font-size="11" font-weight="600" fill="#7a4a05">Source missing</text>
+<rect x="0" y="420" width="240" height="100" rx="8" fill="#ffffff" stroke="#e0dfdb" stroke-width="1"/>
+<text x="12" y="442" font-size="10" font-weight="600" fill="#6b6a65">Page</text>
+<text x="12" y="460" font-size="13" font-weight="700" fill="#2b2a27">Reading notes, week 3</text>
+<image x="300" y="420" width="160" height="120" preserveAspectRatio="xMidYMid slice" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAIAAAD91JpzAAAAEklEQVR42mN4+PbH74/HGSAUAE0fCvMnTcejAAAAAElFTkSuQmCC"/>
+<rect x="300" y="420" width="160" height="120" rx="6" fill="none" stroke="#e0dfdb" stroke-width="1"/>
+<rect x="520" y="420" width="180" height="120" rx="3" fill="#fbf1c7"/>
+<text x="532" y="445" font-size="13" font-weight="400" fill="#2b2a27">Ask about the control</text>
+<text x="532" y="463.2" font-size="13" font-weight="400" fill="#2b2a27">group</text>
+<polygon points="840,420 920,470 840,520 760,470" fill="#ffffff" stroke="#6b6a65" stroke-width="1.5"/>
+<text x="840" y="474" font-size="13" font-weight="400" text-anchor="middle" fill="#2b2a27">Decision</text>
+<rect x="640" y="600" width="240" height="140" rx="8" fill="#ffffff" stroke="#e0dfdb" stroke-width="1"/>
+<text x="652" y="625" font-size="13" font-weight="400" fill="#2b2a27">Today I read three papers.</text>
+<text x="652" y="647.75" font-size="13" font-weight="400" fill="#2b2a27">The second was the best.</text>
+</svg>

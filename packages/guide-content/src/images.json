@@ -1,0 +1,308 @@
+{
+  "viewport": {
+    "width": 1440,
+    "height": 900,
+    "scale": 2
+  },
+  "images": [
+    {
+      "name": "onboarding-tour",
+      "article": "start",
+      "alt": "The first step of the tour, a small card beside the library with the Add item button outlined.",
+      "caption": "The tour sits beside the real screen and points at the control it is about.",
+      "annotations": [],
+      "section": "tour"
+    },
+    {
+      "name": "library-overview",
+      "article": "library",
+      "section": "find",
+      "alt": "The library: a table of seven papers with their authors, years and publications, and a toolbar with Check references, Import and Export.",
+      "caption": "The library is a table. Search, Filter, Sort and Group sit above it, and Import and Export in the toolbar.",
+      "annotations": []
+    },
+    {
+      "name": "library-import",
+      "article": "library",
+      "alt": "The library with the Add item window open, ready for a DOI, a web address or typed details.",
+      "caption": "Choose Add item, then paste a DOI or type the details. You can also drop a PDF onto the library.",
+      "annotations": [],
+      "section": "add",
+      "also": []
+    },
+    {
+      "name": "reader-highlight",
+      "article": "reading",
+      "alt": "A paper open in the reader with a highlighted passage and the highlight tool outlined in the toolbar.",
+      "caption": "Select the highlight tool, then drag over text. Add a note to keep your thought with the passage.",
+      "annotations": [
+        {
+          "selector": "[data-tour=\"reader-highlight\"]",
+          "label": "Highlight tool"
+        }
+      ],
+      "section": "highlight"
+    },
+    {
+      "name": "writing-database",
+      "article": "writing",
+      "section": "databases",
+      "alt": "The Projects database shown as a table with one row, the views All projects and By status, and Filter, Sort and Group controls.",
+      "caption": "A database is a table of rows with views. Add a view with the plus beside the view names.",
+      "annotations": []
+    },
+    {
+      "name": "canvas-connect",
+      "article": "canvas",
+      "alt": "A canvas with two cards joined by an arrow and a paper placed below them.",
+      "caption": "Add cards, put a paper on the board, and connect two cards with the connector tool.",
+      "annotations": [
+        {
+          "selector": "[data-tour=\"canvas-card-tool\"]",
+          "label": "Card tool"
+        },
+        {
+          "selector": "[data-tour=\"canvas-connector-tool\"]",
+          "label": "Connector tool"
+        }
+      ],
+      "section": "connect"
+    },
+    {
+      "name": "citations-insert",
+      "article": "cite",
+      "alt": "A page with a sentence that cites a paper, and a bibliography block listing it below.",
+      "caption": "Type / and choose Citation to cite a paper. A Bibliography block lists everything you cited.",
+      "annotations": [],
+      "section": "list",
+      "also": [
+        {
+          "article": "example_review",
+          "section": "four"
+        }
+      ]
+    },
+    {
+      "name": "verify-results",
+      "article": "check",
+      "alt": "The Verification results window listing papers, each labelled Could not check, with the reason in plain words and Open and Dismiss buttons.",
+      "caption": "Each result is a flag to look at, with the reason in plain words. Here the online lookups are off, so Notebarn says it could not check, and says nothing more.",
+      "annotations": [],
+      "section": "read",
+      "also": [
+        {
+          "article": "example_review",
+          "section": "seven"
+        }
+      ]
+    },
+    {
+      "name": "settings-online",
+      "article": "check",
+      "section": "lookups",
+      "alt": "Settings open on Online lookups, starting with Retraction notices, a button to download the retraction list, and switches that are off by default.",
+      "caption": "Settings, Online lookups lists every service Notebarn can ask and what it is sent. Each one has its own switch.",
+      "annotations": []
+    },
+    {
+      "name": "explore-tab",
+      "article": "discover",
+      "section": "explore",
+      "alt": "A paper open in the side panel on its Explore tab, which says what it will send before it asks anything, with a Show the lists button.",
+      "caption": "The Explore tab says what it will send, one DOI, and only lists related work when you choose Show the lists.",
+      "annotations": []
+    },
+    {
+      "name": "feed-view",
+      "article": "discover",
+      "section": "feed",
+      "alt": "The Feed page with Follow and Show menus, Check now and Mark all seen buttons, and a note that nothing is followed yet.",
+      "caption": "The Feed lists new papers found by what you follow. Nothing is checked until you choose Check now.",
+      "annotations": []
+    },
+    {
+      "name": "backup-restore",
+      "article": "backups",
+      "alt": "Settings open on Backups, with the Back up now button outlined above the list of saved backups.",
+      "caption": "Back up now makes a copy at once. Copy your backups to a USB drive or another disk from time to time.",
+      "annotations": [
+        {
+          "selector": "[data-tour=\"backups-now\"]",
+          "label": "Back up now"
+        }
+      ],
+      "section": "make",
+      "also": [
+        {
+          "article": "example_recover",
+          "section": "one"
+        }
+      ]
+    },
+    {
+      "name": "backup-confirm",
+      "article": "backups",
+      "section": "restore",
+      "alt": "The confirmation that says the library will go back to how it was on a date and that the current state is saved first.",
+      "caption": "Restore the backup from a date. What is there now is saved as a backup first.",
+      "annotations": [],
+      "also": [
+        {
+          "article": "example_recover",
+          "section": "three"
+        }
+      ]
+    },
+    {
+      "name": "ai-settings",
+      "article": "ai",
+      "alt": "Settings open on AI, with no key saved and the key field outlined.",
+      "caption": "AI is off until you add your own key. Nothing is sent without showing you what first.",
+      "annotations": [
+        {
+          "selector": "[data-tour=\"ai-key\"]",
+          "label": "Your own key"
+        }
+      ],
+      "section": "own",
+      "target": "web"
+    },
+    {
+      "name": "shortcuts-sheet",
+      "article": "shortcuts",
+      "alt": "The keyboard shortcuts sheet, listing shortcuts under General, Navigation, Pages and View.",
+      "caption": "Press Ctrl+/ (Cmd+/ on a Mac) to see every shortcut.",
+      "annotations": [],
+      "section": "sheet"
+    },
+    {
+      "name": "trash-view",
+      "article": "troubleshooting",
+      "section": "deleted",
+      "alt": "The Trash window with tabs for Pages, References, Database rows, Databases, Canvases and Canvas items, and a deleted page with Restore and Delete forever buttons.",
+      "caption": "Deleted items wait in the Trash until you restore them or delete them for good.",
+      "annotations": [],
+      "also": [
+        {
+          "article": "example_recover",
+          "section": "two"
+        }
+      ]
+    },
+    {
+      "name": "settings-about",
+      "article": "troubleshooting",
+      "section": "report",
+      "alt": "Settings open on About, showing the app version, the database version, the operating system, and the note that release builds are not code-signed, with the update check switch below it.",
+      "caption": "Settings, About shows the version to give when you report a problem, says that release builds are not code-signed, and holds the switch for update checks.",
+      "annotations": [],
+      "also": [
+        {
+          "article": "install",
+          "section": "unsigned"
+        }
+      ]
+    },
+    {
+      "name": "settings-storage",
+      "article": "faq",
+      "section": "data",
+      "alt": "Settings open on Library and Storage, starting with the Citation style list, with the storage section further down.",
+      "caption": "Settings, Library and Storage: scroll down to see where your library is kept on this computer.",
+      "annotations": []
+    },
+    {
+      "name": "zotero-library",
+      "article": "example_zotero",
+      "section": "one",
+      "alt": "The library with the Import button outlined in the toolbar.",
+      "caption": "Step 1: the Import button in the Library toolbar.",
+      "annotations": [
+        {
+          "text": "Import",
+          "label": "Import"
+        }
+      ]
+    },
+    {
+      "name": "zotero-wizard-format",
+      "article": "example_zotero",
+      "section": "two",
+      "alt": "The import window listing the formats it can read, including Zotero Data Directory, BibTeX and RIS.",
+      "caption": "Step 2: the import window asks which format you are bringing in.",
+      "annotations": []
+    },
+    {
+      "name": "zotero-wizard-paste",
+      "article": "example_zotero",
+      "section": "three",
+      "alt": "The import window with BibTeX chosen and the text of the sample file pasted into the box.",
+      "caption": "Step 3: choose BibTeX and paste the text of sample-library.bib.",
+      "annotations": []
+    },
+    {
+      "name": "zotero-wizard-summary",
+      "article": "example_zotero",
+      "section": "four",
+      "alt": "The inspection summary, saying how many references were found with a few sample items.",
+      "caption": "Step 4: the summary says what was found before anything is added.",
+      "annotations": []
+    },
+    {
+      "name": "zotero-wizard-done",
+      "article": "example_zotero",
+      "section": "five",
+      "alt": "The import window after it finished, showing how many references were added and how many duplicates were skipped.",
+      "caption": "Step 5: the result says how many references were added.",
+      "annotations": []
+    },
+    {
+      "name": "zotero-library-after",
+      "article": "example_zotero",
+      "section": "six",
+      "alt": "The library table now listing fifteen items: the eight invented papers from the sample file and the seven already in the sample workspace.",
+      "caption": "Step 6: the imported papers are in All Items.",
+      "annotations": []
+    },
+    {
+      "name": "review-new-page",
+      "article": "example_review",
+      "section": "one",
+      "alt": "A new empty page with a title typed at the top.",
+      "caption": "Step 1: a new page with its title.",
+      "annotations": []
+    },
+    {
+      "name": "review-slash-menu",
+      "article": "example_review",
+      "section": "two",
+      "alt": "A page with the slash menu open and Citation listed among the choices.",
+      "caption": "Step 2: type a slash and choose Citation.",
+      "annotations": []
+    },
+    {
+      "name": "review-citation-picker",
+      "article": "example_review",
+      "section": "three",
+      "alt": "The citation picker open under a sentence, with a REFERENCES list of papers from the library and a section to quote a highlight.",
+      "caption": "Step 3: choose the paper to cite from your library.",
+      "annotations": []
+    },
+    {
+      "name": "review-style-picker",
+      "article": "example_review",
+      "section": "five",
+      "alt": "Settings open on Library and Storage, with the Citation style picker showing a search box and the chosen style.",
+      "caption": "Step 5: choose another Citation style in Settings. The citations and the bibliography change together.",
+      "annotations": []
+    },
+    {
+      "name": "review-manuscript",
+      "article": "example_review",
+      "section": "six",
+      "alt": "The Manuscript panel scrolled down to the Format list of citation styles and the Export to Word, Export to PDF and Export to Markdown buttons.",
+      "caption": "Step 6: the Manuscript panel exports to Word, PDF or Markdown, to your Downloads folder.",
+      "annotations": []
+    }
+  ]
+}

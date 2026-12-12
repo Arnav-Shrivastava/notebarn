@@ -1,0 +1,8 @@
+# Settings for the OCR engine (`tesseract-rs`), which compiles Tesseract into the app. They apply
+# to every cargo command run anywhere under this folder, so a build never differs by who ran it.
+[env]
+# The smaller, faster English model ("tessdata_fast", about 4 MB) instead of the default "best".
+TESSERACT_RS_TESSDATA_VARIANT = "fast"
+# English only. More languages are a deliberate later decision, each adding to the installer.
+TESSERACT_RS_TESSDATA_LANGUAGES = "eng"
+TESSERACT_EMBED_LANGUAGES = "eng"

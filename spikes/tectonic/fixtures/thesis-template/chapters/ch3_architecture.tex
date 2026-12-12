@@ -1,0 +1,28 @@
+\chapter{System Architecture}
+\label{ch:architecture}
+
+\section{Local-First Core Design}
+Our architecture combines a lightweight Rust native core with a webview user interface. State management relies on an embedded SQLite database configured in Write-Ahead Logging (WAL) mode for high-concurrency read operations.
+
+\section{Embedded Engine Isolation}
+Executing untrusted or user-supplied LaTeX input presents security challenges. In standard LaTeX engines, arbitrary code execution is possible through shell escapes (e.g., \verb|\write18|). To eliminate this risk, our engine enforces an untrusted sandbox mode where all external process spawning is disabled:
+
+\begin{equation}
+\label{eq:sandbox_security}
+\mathcal{P}_{\text{allowed}} = \emptyset, \quad \mathcal{F}_{\text{write}} \subseteq \mathcal{D}_{\text{temp}}
+\end{equation}
+
+\section{Multi-Pass Engine Orchestration}
+Typesetting documents with citations and cross-references requires multiple passes. Figure~\ref{fig:workflow_spec} highlights the deterministic orchestration pipeline executing within the sidecar runtime.
+
+\begin{figure}[h]
+\centering
+\fbox{\parbox{0.8\textwidth}{\centering
+\vspace{1em}
+\textbf{Document Source (.tex)} $\longrightarrow$ \textbf{Pass 1 (XeTeX Engine)} $\longrightarrow$ \textbf{Pass 2 (Embedded BibTeX)} $\longrightarrow$ \textbf{Pass 3 (xdvipdfmx / Final PDF)}
+\vspace{1em}
+}}
+\caption{Three-stage compilation and citation convergence pipeline.}
+\label{fig:workflow_spec}
+\end{figure}
+

@@ -1,0 +1,87 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{geometry}
+\geometry{margin=1in}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows.meta, positioning, calc, backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+\usepackage{hyperref}
+
+\title{\textbf{Vector Graphics and Parametric Plots with TikZ and PGFPlots}}
+\author{NoteBarn Graphics Benchmark Suite}
+\date{November 2026}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+Evaluating embedded LaTeX engines requires testing sophisticated macro packages such as TikZ and PGFPlots. These packages perform extensive mathematical computations, coordinate expansions, and driver transformations during the typesetting pass.
+
+\section{Distributed System State Machine}
+Figure~\ref{fig:state_machine} illustrates a finite state transition diagram representing a local-first node lifecycle.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+    node distance=2.2cm and 2.5cm,
+    state/.style={circle, draw=blue!70, fill=blue!10, thick, minimum size=16mm, font=\small\bfseries},
+    accept/.style={circle, draw=green!70!black, fill=green!15, double, thick, minimum size=16mm, font=\small\bfseries},
+    err/.style={circle, draw=red!70, fill=red!10, thick, minimum size=16mm, font=\small\bfseries},
+    arrow/.style={-{Stealth[length=2.5mm]}, thick, shorten >=1pt, shorten <=1pt}
+]
+    % Nodes
+    \node[state] (idle) {Idle};
+    \node[state, right=of idle] (edit) {Editing};
+    \node[state, below=of edit] (sync) {Syncing};
+    \node[accept, below=of idle] (saved) {Persisted};
+    \node[err, right=of sync] (conflict) {Conflict};
+
+    % Transitions
+    \draw[arrow] (idle) -- node[above, font=\footnotesize] {user input} (edit);
+    \draw[arrow] (edit) -- node[right, font=\footnotesize] {debounce timeout} (sync);
+    \draw[arrow] (sync) -- node[above, font=\footnotesize] {converged} (saved);
+    \draw[arrow] (saved) -- node[left, font=\footnotesize] {ready} (idle);
+    \draw[arrow] (sync) -- node[above, font=\footnotesize] {HLC skew} (conflict);
+    \draw[arrow, dashed] (conflict) |- node[below, font=\footnotesize] {LWW resolve} (saved);
+\end{tikzpicture}
+\caption{Local-first replica state transitions under concurrent edits.}
+\label{fig:state_machine}
+\end{figure}
+
+\section{Parametric Function and Convergence Curves}
+Figure~\ref{fig:convergence_plot} displays an analytical function plot demonstrating the decay of sync latency under varying network contention.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    width=11cm,
+    height=7cm,
+    xlabel={Simulated Logical Steps ($t$)},
+    ylabel={Sync Latency ($\text{ms}$)},
+    xmin=0, xmax=10,
+    ymin=0, ymax=100,
+    grid=both,
+    grid style={line width=.1pt, draw=gray!20},
+    major grid style={line width=.2pt, draw=gray!50},
+    legend pos=north east,
+    legend style={font=\footnotesize}
+]
+    \addplot[domain=0:10, samples=100, color=blue, thick] {85*exp(-0.4*x) + 12};
+    \addlegendentry{Optimistic Local Merge}
+
+    \addplot[domain=0:10, samples=100, color=red!80!black, dashed, thick] {95*exp(-0.15*x) + 20};
+    \addlegendentry{Three-Way Server Relay}
+\end{axis}
+\end{tikzpicture}
+\caption{Latency convergence curves plotted via pgfplots math engine.}
+\label{fig:convergence_plot}
+\end{figure}
+
+\end{document}
+

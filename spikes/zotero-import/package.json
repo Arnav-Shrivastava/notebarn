@@ -1,0 +1,32 @@
+{
+  "name": "@notebarn/spike-zotero-import",
+  "version": "0.7.0",
+  "private": true,
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "generate": "node generate-fixtures.mjs",
+    "import": "node --experimental-strip-types run-import.mjs",
+    "benchmark": "node --experimental-strip-types run-import.mjs && node run-benchmark.mjs"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.73.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.3.0",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.5.33",
+    "tailwindcss": "^3.4.17",
+    "typescript": "7.0.2",
+    "vite": "^8.3.8"
+  }
+}

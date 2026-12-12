@@ -1,0 +1,72 @@
+== apa
+C (Shannon, 1948, p. 14)
+C (Knuth, 1997; van der Berg & O'Neil, 2020, pp. 5–7)
+C (World Health Organization, 2001)
+C (Shannon, 1948)
+B Knuth, D. E. (1997). The art of computer programming (3rd ed.). Addison-Wesley.
+B Shannon, C. E. (1948). A mathematical theory of communication. Bell System Technical Journal, 27(3), 379–423. https://doi.org/10.1002/j.1538-7305.1948.tb01338.x
+B van der Berg, J.-W., & O'Neil, M. (2020). Studies in the second sample. Journal of Examples, 5, 11.
+B World Health Organization. (2001). A report about things. Example Press.
+== modern-language-association
+C (Shannon 14)
+C (Knuth; van der Berg and O'Neil 5–7)
+C (World Health Organization)
+C (Shannon)
+B Knuth, Donald Ervin. The Art of Computer Programming. 3rd ed., Addison-Wesley, 1997.
+B Shannon, Claude Elwood. “A Mathematical Theory of Communication.” Bell System Technical Journal, vol. 27, no. 3, July 1948, pp. 379–423, https://doi.org/10.1002/j.1538-7305.1948.tb01338.x.
+B van der Berg, Jan-Willem, and Mary O'Neil. “Studies in the Second Sample.” Journal of Examples, vol. 5, Mar. 2020, p. 11.
+B World Health Organization. A Report About Things. Example Press, 2001.
+== chicago-author-date
+C (Shannon 1948, 14)
+C (Knuth 1997; van der Berg and O'Neil 2020, 5–7)
+C (World Health Organization 2001)
+C (Shannon 1948)
+B Berg, Jan-Willem van der, and Mary O'Neil. 2020. “Studies in the Second Sample.” Journal of Examples 5 (March): 11.
+B Knuth, Donald Ervin. 1997. The Art of Computer Programming. 3rd ed. Addison-Wesley.
+B Shannon, Claude Elwood. 1948. “A Mathematical Theory of Communication.” Bell System Technical Journal 27 (3): 379–423. https://doi.org/10.1002/j.1538-7305.1948.tb01338.x.
+B World Health Organization. 2001. A Report About Things. Example Press.
+== ieee
+C [1, p. 14]
+C [2], [3, pp. 5–7]
+C [4]
+C [1]
+B [1]C. E. Shannon, “A mathematical theory of communication,” Bell System Technical Journal, vol. 27, no. 3, pp. 379–423, Jul. 1948, doi: 10.1002/j.1538-7305.1948.tb01338.x.
+B [2]D. E. Knuth, The art of computer programming, 3rd ed. Addison-Wesley, 1997.
+B [3]J.-W. van der Berg and M. O'Neil, “Studies in the second sample,” Journal of Examples, vol. 5, p. 11, Mar. 2020.
+B [4]World Health Organization, “A report about things,” Example Press, 2001.
+== elsevier-vancouver
+C [1]
+C [2,3]
+C [4]
+C [1]
+B [1]Shannon CE. A mathematical theory of communication. Bell System Technical Journal 1948;27:379–423. https://doi.org/10.1002/j.1538-7305.1948.tb01338.x.
+B [2]Knuth DE. The art of computer programming. 3rd ed. Addison-Wesley; 1997.
+B [3]van der Berg J-W, O'Neil M. Studies in the second sample. Journal of Examples 2020;5:11.
+B [4]World Health Organization. A report about things. Example Press; 2001.
+== harvard-cite-them-right
+C (Shannon, 1948, p. 14)
+C (Knuth, 1997; van der Berg and O'Neil, 2020, pp. 5–7)
+C (World Health Organization, 2001)
+C (Shannon, 1948)
+B van der Berg, J.-W. and O'Neil, M. (2020) “Studies in the second sample,” Journal of Examples, 5, p. 11.
+B Knuth, D.E. (1997) The art of computer programming. 3rd ed. Addison-Wesley.
+B Shannon, C.E. (1948) “A mathematical theory of communication,” Bell System Technical Journal, 27(3), pp. 379–423. Available at: https://doi.org/10.1002/j.1538-7305.1948.tb01338.x.
+B World Health Organization (2001) A report about things. Example Press.
+== nature
+C 1
+C 2,3
+C 4
+C 1
+B 1.Shannon, C. E. A mathematical theory of communication. Bell System Technical Journal 27, 379–423 (1948).
+B 2.Knuth, D. E. The Art of Computer Programming. (Addison-Wesley, 1997).
+B 3.van der Berg, J.-W. & O'Neil, M. Studies in the second sample. Journal of Examples 5, 11 (2020).
+B 4.World Health Organization. A Report About Things. (2001).
+== chicago-notes-bibliography
+C Claude Elwood Shannon, “A Mathematical Theory of Communication,” Bell System Technical Journal 27, no. 3 (1948): 14, https://doi.org/10.1002/j.1538-7305.1948.tb01338.x.
+C Donald Ervin Knuth, The Art of Computer Programming, 3rd ed. (Addison-Wesley, 1997); Jan-Willem van der Berg and Mary O'Neil, “Studies in the Second Sample,” Journal of Examples 5 (March 2020): 5–7.
+C World Health Organization, A Report About Things (Example Press, 2001).
+C Shannon, “A Mathematical Theory of Communication”.
+B Berg, Jan-Willem van der, and Mary O'Neil. “Studies in the Second Sample.” Journal of Examples 5 (March 2020): 11.
+B Knuth, Donald Ervin. The Art of Computer Programming. 3rd ed. Addison-Wesley, 1997.
+B Shannon, Claude Elwood. “A Mathematical Theory of Communication.” Bell System Technical Journal 27, no. 3 (1948): 379–423. https://doi.org/10.1002/j.1538-7305.1948.tb01338.x.
+B World Health Organization. A Report About Things. Example Press, 2001.

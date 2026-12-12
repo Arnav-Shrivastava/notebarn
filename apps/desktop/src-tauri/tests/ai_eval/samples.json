@@ -1,0 +1,107 @@
+{
+  "note": "Openly licensed papers for the AI evaluation (docs/ai-evals.md). The files are downloaded by tools/ai-eval/fetch-samples.mjs and checked against these SHA-256 values; they are never committed (P-22). Licences were read on 2026-12-03: on the PDF itself for the PLOS papers (the copyright line), on the arXiv abstract page for the preprints (the licence link, which is not printed in the PDF).",
+  "libraries": [
+    {
+      "id": "meta-science",
+      "title": "Meta-science and research practice",
+      "papers": [
+        {
+          "id": "ioannidis",
+          "title": "Why Most Published Research Findings Are False",
+          "authors": "John P. A. Ioannidis",
+          "year": 2005,
+          "venue": "PLOS Medicine",
+          "identifier": "doi:10.1371/journal.pmed.0020124",
+          "url": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.0020124&type=printable",
+          "licence": "CC BY (version not stated)",
+          "licenceSource": "copyright line on the PDF",
+          "credit": "Ioannidis JPA (2005) Why Most Published Research Findings Are False. PLoS Med 2(8): e124. Licensed CC BY.",
+          "pages": 6,
+          "bytes": 255629,
+          "sha256": "ffc1005680cb620eec4c913437dfabbf311b535cfe16cbaeb2faec1f92afc362"
+        },
+        {
+          "id": "head",
+          "title": "The Extent and Consequences of P-Hacking in Science",
+          "authors": "Megan L. Head, Luke Holman, Rob Lanfear, Andrew T. Kahn, Michael D. Jennions",
+          "year": 2015,
+          "venue": "PLOS Biology",
+          "identifier": "doi:10.1371/journal.pbio.1002106",
+          "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.1002106&type=printable",
+          "licence": "CC BY (version not stated on the PDF; 4.0 on the article page)",
+          "licenceSource": "copyright line on the PDF",
+          "credit": "Head ML, Holman L, Lanfear R, Kahn AT, Jennions MD (2015) The Extent and Consequences of P-Hacking in Science. PLoS Biol 13(3): e1002106. Licensed CC BY.",
+          "pages": 15,
+          "bytes": 579104,
+          "sha256": "769d967609d464d2079e92a0c968ce8eb9d895bcfefd51256e097584eb050a4a"
+        },
+        {
+          "id": "sandve",
+          "title": "Ten Simple Rules for Reproducible Computational Research",
+          "authors": "Geir Kjetil Sandve, Anton Nekrutenko, James Taylor, Eivind Hovig",
+          "year": 2013,
+          "venue": "PLOS Computational Biology",
+          "identifier": "doi:10.1371/journal.pcbi.1003285",
+          "url": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1003285&type=printable",
+          "licence": "CC BY (version not stated)",
+          "licenceSource": "copyright line on the PDF",
+          "credit": "Sandve GK, Nekrutenko A, Taylor J, Hovig E (2013) Ten Simple Rules for Reproducible Computational Research. PLoS Comput Biol 9(10): e1003285. Licensed CC BY.",
+          "pages": 4,
+          "bytes": 131527,
+          "sha256": "35648a3880bdd8bf30e8212a3847b7bd35f504ee5ccbd1ad3856d206acd181db"
+        },
+        {
+          "id": "wilson2014",
+          "title": "Best Practices for Scientific Computing",
+          "authors": "Greg Wilson, D. A. Aruliah, C. Titus Brown, and others",
+          "year": 2014,
+          "venue": "PLOS Biology",
+          "identifier": "doi:10.1371/journal.pbio.1001745",
+          "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.1001745&type=printable",
+          "licence": "CC BY (version not stated on the PDF; 4.0 on the article page)",
+          "licenceSource": "copyright line on the PDF",
+          "credit": "Wilson G, Aruliah DA, Brown CT, et al. (2014) Best Practices for Scientific Computing. PLoS Biol 12(1): e1001745. Licensed CC BY.",
+          "pages": 7,
+          "bytes": 183769,
+          "sha256": "8e85cf1b7bc9738f152e16709105b8951cecbe8621b55933d17ecdf63f75ea47"
+        }
+      ]
+    },
+    {
+      "id": "preprints",
+      "title": "Quantum computing and language models",
+      "papers": [
+        {
+          "id": "preskill",
+          "title": "Quantum Computing in the NISQ era and beyond",
+          "authors": "John Preskill",
+          "year": 2018,
+          "venue": "arXiv:1801.00862 (v3), published in Quantum",
+          "identifier": "arXiv:1801.00862v3",
+          "url": "https://arxiv.org/pdf/1801.00862v3",
+          "licence": "CC BY 4.0",
+          "licenceSource": "licence link on the arXiv abstract page (https://arxiv.org/abs/1801.00862), read 2026-12-03",
+          "credit": "Preskill J (2018) Quantum Computing in the NISQ era and beyond. Quantum 2, 79. arXiv:1801.00862v3. Licensed CC BY 4.0.",
+          "pages": 20,
+          "bytes": 470175,
+          "sha256": "cf64a00c519e800c0753b89c243b59013a6cd777187910912e029b068e17de69"
+        },
+        {
+          "id": "wei",
+          "title": "Emergent Abilities of Large Language Models",
+          "authors": "Jason Wei, Yi Tay, Rishi Bommasani, and others",
+          "year": 2022,
+          "venue": "arXiv:2206.07682 (v2), published in TMLR",
+          "identifier": "arXiv:2206.07682v2",
+          "url": "https://arxiv.org/pdf/2206.07682v2",
+          "licence": "CC BY 4.0",
+          "licenceSource": "licence link on the arXiv abstract page (https://arxiv.org/abs/2206.07682), read 2026-12-03",
+          "credit": "Wei J, Tay Y, Bommasani R, et al. (2022) Emergent Abilities of Large Language Models. Transactions on Machine Learning Research. arXiv:2206.07682v2. Licensed CC BY 4.0.",
+          "pages": 30,
+          "bytes": 842905,
+          "sha256": "f457f08102eb381f2300e1653bf4c82a9aa5dce0eb8dba8fe744ccc2500c3755"
+        }
+      ]
+    }
+  ]
+}

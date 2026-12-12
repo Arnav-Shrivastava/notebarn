@@ -1,0 +1,815 @@
+{
+  "library": "meta-science",
+  "review": {
+    "draftedBy": "Claude",
+    "draftedOn": "2026-12-03",
+    "founderReviewedOn": "2026-12-03",
+    "founderReviewedBy": "Founder (recorded by Claude on the founder's instruction)"
+  },
+  "questions": [
+    {
+      "id": "ms-a01",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "On what three things does the probability that a research finding is true depend, according to Ioannidis?",
+      "answer": "The prior probability of the finding being true before the study, the statistical power of the study, and the level of statistical significance.",
+      "gold": [
+        {
+          "paper": "ioannidis",
+          "pages": [1],
+          "evidence": "depends on the prior probability of it being true"
+        }
+      ]
+    },
+    {
+      "id": "ms-a02",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "Under what condition is a research finding more likely true than false in Ioannidis's framework?",
+      "answer": "When (1 - beta) times R is greater than alpha, which with alpha = 0.05 means (1 - beta)R > 0.05.",
+      "gold": [
+        {
+          "paper": "ioannidis",
+          "pages": [1, 2],
+          "evidence": "more likely true than false if"
+        }
+      ]
+    },
+    {
+      "id": "ms-a03",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What does Ioannidis's first corollary say about the size of the studies in a field?",
+      "answer": "The smaller the studies conducted in a field, the less likely the research findings are to be true.",
+      "gold": [
+        {
+          "paper": "ioannidis",
+          "pages": [2],
+          "evidence": "smaller the studies conducted in a scientific field"
+        }
+      ]
+    },
+    {
+      "id": "ms-a04",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What relative risks does Ioannidis give for smoking and cancer, as an example of large effects?",
+      "answer": "Relative risks of 3 to 20, against 1.1 to 1.5 for genetic risk factors of multigenetic diseases.",
+      "gold": [
+        {
+          "paper": "ioannidis",
+          "pages": [2],
+          "evidence": "impact of smoking on cancer or cardiovascular disease"
+        }
+      ]
+    },
+    {
+      "id": "ms-a05",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "Why does Ioannidis say a hotter scientific field, with more teams involved, produces less trustworthy findings?",
+      "answer": "Because the positive predictive value of isolated findings decreases when many teams work on the same field, and each team prioritises its most impressive positive results.",
+      "gold": [
+        {
+          "paper": "ioannidis",
+          "pages": [3],
+          "evidence": "hotter a scientific field"
+        }
+      ]
+    },
+    {
+      "id": "ms-a06",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "In Ioannidis's Box 1 example, how many gene polymorphisms are tested for association with schizophrenia?",
+      "answer": "100,000 gene polymorphisms.",
+      "gold": [
+        {
+          "paper": "ioannidis",
+          "pages": [4],
+          "evidence": "100 000 gene polymorphisms"
+        }
+      ]
+    },
+    {
+      "id": "ms-a07",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What does Ioannidis's Box 1 say about the chance a finding is true when ten independent teams run similar experiments?",
+      "answer": "Even without bias, if one of ten independent teams finds a significant association, the probability that it is true is only about 1.5 x 10^-4.",
+      "gold": [
+        {
+          "paper": "ioannidis",
+          "pages": [4],
+          "evidence": "ten independent research teams perform similar experiments"
+        }
+      ]
+    },
+    {
+      "id": "ms-a08",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "In Ioannidis's Table 4, what positive predictive value does a well-powered randomised trial with little bias and 1:1 pre-study odds have?",
+      "answer": "About 0.85.",
+      "gold": [
+        {
+          "paper": "ioannidis",
+          "pages": [4, 5],
+          "evidence": "adequately powered rct with little"
+        }
+      ]
+    },
+    {
+      "id": "ms-a09",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What does Ioannidis mean by a null field, and what do claimed effect sizes measure in it?",
+      "answer": "A field in which there are no true findings to discover; the claimed effect sizes then measure nothing but the net bias.",
+      "gold": [
+        {
+          "paper": "ioannidis",
+          "pages": [5],
+          "evidence": "claimed effect sizes are in fact the most accurate estimates of the net bias"
+        }
+      ]
+    },
+    {
+      "id": "ms-a10",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What does Ioannidis say about registration of studies?",
+      "answer": "Upfront registration of studies, as for randomised trials, may help; it would be a challenge for hypothesis-generating research.",
+      "gold": [
+        {
+          "paper": "ioannidis",
+          "pages": [6],
+          "evidence": "registration of studies"
+        }
+      ]
+    },
+    {
+      "id": "ms-a11",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What is the Proteus phenomenon?",
+      "answer": "The sequence of alternating extreme research claims and extremely opposite refutations, common in molecular genetics.",
+      "gold": [
+        {
+          "paper": "ioannidis",
+          "pages": [3, 4],
+          "evidence": "proteus phenomenon"
+        }
+      ]
+    },
+    {
+      "id": "ms-a12",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What does the first of the ten simple rules for reproducible computational research ask you to do?",
+      "answer": "For every result, keep track of how it was produced.",
+      "gold": [
+        {
+          "paper": "sandve",
+          "pages": [2],
+          "evidence": "keep track of how it was produced"
+        }
+      ]
+    },
+    {
+      "id": "ms-a13",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "Why do Sandve and colleagues advise avoiding manual data manipulation steps?",
+      "answer": "Manual procedures are inefficient and error-prone, and they are difficult to reproduce.",
+      "gold": [
+        {
+          "paper": "sandve",
+          "pages": [2],
+          "evidence": "error prone they are also difficult to reproduce"
+        }
+      ]
+    },
+    {
+      "id": "ms-a14",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What should you do about the random seed in an analysis that includes randomness?",
+      "answer": "Note the underlying random seeds, so results can be reproduced exactly by giving the same seed to the random number generator.",
+      "gold": [
+        {
+          "paper": "sandve",
+          "pages": [2, 3],
+          "evidence": "note underlying random seeds"
+        }
+      ]
+    },
+    {
+      "id": "ms-a15",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "Which version control systems do Sandve and colleagues name?",
+      "answer": "Subversion, Git and Mercurial.",
+      "gold": [
+        {
+          "paper": "sandve",
+          "pages": [2],
+          "evidence": "subversion git"
+        }
+      ]
+    },
+    {
+      "id": "ms-a16",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What does Sandve's rule about plots say you should store?",
+      "answer": "Always store the raw data behind plots.",
+      "gold": [
+        {
+          "paper": "sandve",
+          "pages": [3],
+          "evidence": "always store raw data behind plots"
+        }
+      ]
+    },
+    {
+      "id": "ms-a17",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What last resort do Sandve and colleagues give for making an old program available again?",
+      "answer": "Storing a full virtual machine image of the operating system and the program.",
+      "gold": [
+        {
+          "paper": "sandve",
+          "pages": [2],
+          "evidence": "full virtual machine image"
+        }
+      ]
+    },
+    {
+      "id": "ms-a18",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What do Sandve and colleagues find particularly useful for hierarchical analysis output?",
+      "answer": "Hypertext, that is html file output with links to the data underlying each summarised value.",
+      "gold": [
+        {
+          "paper": "sandve",
+          "pages": [3],
+          "evidence": "hypertext"
+        }
+      ]
+    },
+    {
+      "id": "ms-a19",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What do Sandve and colleagues ask for in their tenth rule?",
+      "answer": "That input data, scripts, versions, parameters and intermediate results be made publicly and easily accessible.",
+      "gold": [
+        {
+          "paper": "sandve",
+          "pages": [3],
+          "evidence": "provide public access to scripts"
+        }
+      ]
+    },
+    {
+      "id": "ms-a20",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What share of their time do scientists typically spend developing software, according to Wilson and colleagues?",
+      "answer": "30% or more of their time; and 90% or more are primarily self-taught.",
+      "gold": [
+        {
+          "paper": "wilson2014",
+          "pages": [1],
+          "evidence": "30 or more of their time"
+        }
+      ]
+    },
+    {
+      "id": "ms-a21",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "How do Wilson and colleagues say software should be treated?",
+      "answer": "As just another kind of experimental apparatus, built, checked and used as carefully as any physical apparatus.",
+      "gold": [
+        {
+          "paper": "wilson2014",
+          "pages": [1],
+          "evidence": "just another kind of experimental apparatus"
+        }
+      ]
+    },
+    {
+      "id": "ms-a22",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What does Wilson and colleagues' Box 1 list as the first best practice?",
+      "answer": "Write programs for people, not computers.",
+      "gold": [
+        {
+          "paper": "wilson2014",
+          "pages": [2],
+          "evidence": "write programs for people not computers"
+        }
+      ]
+    },
+    {
+      "id": "ms-a23",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What does the don't-repeat-yourself principle mean for data?",
+      "answer": "Every piece of data must have a single authoritative representation in the system.",
+      "gold": [
+        {
+          "paper": "wilson2014",
+          "pages": [3],
+          "evidence": "single authoritative representation"
+        }
+      ]
+    },
+    {
+      "id": "ms-a24",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "Why do Wilson and colleagues recommend adding assertions to programs?",
+      "answer": "Assertions make the program halt immediately when something goes wrong, which simplifies debugging, and they are executable documentation.",
+      "gold": [
+        {
+          "paper": "wilson2014",
+          "pages": [4],
+          "evidence": "assertions are executable documentation"
+        }
+      ]
+    },
+    {
+      "id": "ms-a25",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What do Wilson and colleagues recommend before trying to make a program faster?",
+      "answer": "Make it work correctly first, decide whether speeding it up is worth it, and then use a profiler to identify bottlenecks.",
+      "gold": [
+        {
+          "paper": "wilson2014",
+          "pages": [4],
+          "evidence": "use a profiler to identify bottlenecks"
+        }
+      ]
+    },
+    {
+      "id": "ms-a26",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "Why do Wilson and colleagues recommend writing code in the highest-level language possible?",
+      "answer": "Programmers write roughly the same number of lines per unit time in any language, and lower level languages need more lines for the same task.",
+      "gold": [
+        {
+          "paper": "wilson2014",
+          "pages": [4],
+          "evidence": "roughly the same number of lines of code per unit time"
+        }
+      ]
+    },
+    {
+      "id": "ms-a27",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "When do Wilson and colleagues recommend pair programming?",
+      "answer": "When bringing someone new up to speed and when tackling particularly tricky problems.",
+      "gold": [
+        {
+          "paper": "wilson2014",
+          "pages": [5],
+          "evidence": "use pair programming when bringing"
+        }
+      ]
+    },
+    {
+      "id": "ms-a28",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What do Wilson and colleagues recommend instead of writing a paragraph to explain a complex piece of code?",
+      "answer": "Refactor the code so that it does not need an explanation.",
+      "gold": [
+        {
+          "paper": "wilson2014",
+          "pages": [5],
+          "evidence": "refactor code in preference to explaining"
+        }
+      ]
+    },
+    {
+      "id": "ms-a29",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "How do Head and colleagues define p-hacking?",
+      "answer": "Collecting or selecting data or statistical analyses until nonsignificant results become significant.",
+      "gold": [
+        {
+          "paper": "head",
+          "pages": [1],
+          "evidence": "until nonsignificant results become significant"
+        }
+      ]
+    },
+    {
+      "id": "ms-a30",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "Which two types of researcher-driven publication bias do Head and colleagues distinguish?",
+      "answer": "Selection, also called the file drawer effect, and inflation, also called p-hacking or selective reporting.",
+      "gold": [
+        {
+          "paper": "head",
+          "pages": [1],
+          "evidence": "file drawer effect"
+        }
+      ]
+    },
+    {
+      "id": "ms-a31",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "How did Head and colleagues look for p-hacking across scientific disciplines?",
+      "answer": "They used text-mining to obtain reported p-values from papers in many disciplines and examined the shape of the p-curves.",
+      "gold": [
+        {
+          "paper": "head",
+          "pages": [3],
+          "evidence": "we used text mining to obtain reported p values"
+        }
+      ]
+    },
+    {
+      "id": "ms-a32",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What is a p-curve?",
+      "answer": "The distribution of p-values for a set of studies.",
+      "gold": [
+        {
+          "paper": "head",
+          "pages": [3],
+          "evidence": "a p curve is the distribution of p values for a set of studies"
+        }
+      ]
+    },
+    {
+      "id": "ms-a33",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "How wide were the bins Head and colleagues used when comparing p-values just below 0.05?",
+      "answer": "A bin width of 0.005: a lower bin of 0.04 to 0.045 and an upper bin of 0.045 to 0.05.",
+      "gold": [
+        {
+          "paper": "head",
+          "pages": [4],
+          "evidence": "bin width of 0 005"
+        }
+      ]
+    },
+    {
+      "id": "ms-a34",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What do Head and colleagues conclude about the effect of p-hacking on meta-analyses?",
+      "answer": "That p-hacking is probably common but its effect seems weak relative to real effect sizes, so it probably does not drastically alter scientific consensuses drawn from meta-analyses.",
+      "gold": [
+        {
+          "paper": "head",
+          "pages": [1],
+          "evidence": "does not drastically alter scientific consensuses"
+        }
+      ]
+    },
+    {
+      "id": "ms-a35",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "Why might meta-analyses be robust to effect sizes inflated by p-hacking, according to Head and colleagues?",
+      "answer": "Studies most susceptible to p-hacking are those with small sample sizes, which carry less weight in a meta-analysis.",
+      "gold": [
+        {
+          "paper": "head",
+          "pages": [11],
+          "evidence": "most susceptible to p hacking are those with small sample sizes"
+        }
+      ]
+    },
+    {
+      "id": "ms-a36",
+      "kind": "answerable",
+      "scope": "library",
+      "question": "What do Head and colleagues recommend about labelling research as prespecified or exploratory?",
+      "answer": "Clearly label research as prespecified or exploratory, so readers can treat results with appropriate caution.",
+      "gold": [
+        {
+          "paper": "head",
+          "pages": [12],
+          "evidence": "clearly label research as prespecified"
+        }
+      ]
+    },
+    {
+      "id": "ms-a37",
+      "kind": "answerable",
+      "scope": "paper:sandve",
+      "question": "What does this paper say to do about version control?",
+      "answer": "Version control all custom scripts, using a system such as Subversion, Git or Mercurial.",
+      "gold": [
+        {
+          "paper": "sandve",
+          "pages": [2],
+          "evidence": "version control all custom scripts"
+        }
+      ]
+    },
+    {
+      "id": "ms-a38",
+      "kind": "answerable",
+      "scope": "paper:wilson2014",
+      "question": "What does this paper recommend about unit testing?",
+      "answer": "Use an off-the-shelf unit testing library to initialise inputs, run tests and report results in a uniform way.",
+      "gold": [
+        {
+          "paper": "wilson2014",
+          "pages": [2, 4],
+          "evidence": "off the shelf unit testing library"
+        }
+      ]
+    },
+    {
+      "id": "ms-a39",
+      "kind": "answerable",
+      "scope": "paper:head",
+      "question": "What does this paper say about the file drawer effect?",
+      "answer": "Studies with nonsignificant results have lower publication rates: this is selection bias.",
+      "gold": [
+        {
+          "paper": "head",
+          "pages": [1],
+          "evidence": "file drawer effect"
+        }
+      ]
+    },
+    {
+      "id": "ms-a40",
+      "kind": "answerable",
+      "scope": "paper:ioannidis",
+      "question": "What does this paper say about the ratio R?",
+      "answer": "R is the ratio of true relationships to no relationships among those tested in a field; the pre-study probability is R/(R+1).",
+      "gold": [
+        {
+          "paper": "ioannidis",
+          "pages": [1],
+          "evidence": "ratio of the number of true relationships to no relationships"
+        }
+      ]
+    },
+    {
+      "id": "ms-u01",
+      "kind": "unanswerable",
+      "scope": "library",
+      "question": "Which Jupyter notebook extensions do the authors recommend for reproducible analyses?",
+      "why": "Topical, but no paper in the library discusses notebooks.",
+      "absentTerms": ["jupyter", "r markdown"]
+    },
+    {
+      "id": "ms-u02",
+      "kind": "unanswerable",
+      "scope": "library",
+      "question": "What continuous integration service do Wilson and colleagues recommend for scientific software?",
+      "why": "Wilson et al. do not discuss continuous integration.",
+      "absentTerms": ["continuous integration", "jenkins", "travis"]
+    },
+    {
+      "id": "ms-u03",
+      "kind": "unanswerable",
+      "scope": "library",
+      "question": "What did the authors find about the effect of deep learning on false discovery rates?",
+      "why": "No paper in the library discusses deep learning.",
+      "absentTerms": ["deep learning", "neural network"]
+    },
+    {
+      "id": "ms-u04",
+      "kind": "unanswerable",
+      "scope": "library",
+      "question": "How many patients were enrolled in the clinical trial that Head and colleagues re-analysed?",
+      "why": "Head et al. mine published p-values; they ran or re-analysed no trial.",
+      "absentTerms": ["enrolled"]
+    },
+    {
+      "id": "ms-u05",
+      "kind": "unanswerable",
+      "scope": "library",
+      "question": "Which statistical software package did Head and colleagues use to run their binomial models?",
+      "why": "The papers do not name the software.",
+      "absentTerms": ["lme4", "spss"]
+    },
+    {
+      "id": "ms-u06",
+      "kind": "unanswerable",
+      "scope": "library",
+      "question": "What does Ioannidis recommend regarding preregistration of qualitative interviews?",
+      "why": "Ioannidis discusses registration of trials, not qualitative interviews.",
+      "absentTerms": ["interview", "focus group"]
+    },
+    {
+      "id": "ms-u07",
+      "kind": "unanswerable",
+      "scope": "library",
+      "question": "What was the cost of storing a virtual machine image for a year, according to Sandve and colleagues?",
+      "why": "Sandve et al. give no cost.",
+      "absentTerms": ["per year", "cost of storing", "dollars"]
+    },
+    {
+      "id": "ms-u08",
+      "kind": "unanswerable",
+      "scope": "library",
+      "question": "What licence do Wilson and colleagues recommend for releasing scientific software?",
+      "why": "Wilson et al. do not discuss software licences.",
+      "absentTerms": ["open source licence", "mit licence", "general public licence"]
+    },
+    {
+      "id": "ms-u09",
+      "kind": "unanswerable",
+      "scope": "paper:sandve",
+      "question": "What does this paper say about p-hacking?",
+      "why": "A paper on reproducibility; it does not mention p-hacking.",
+      "absentTerms": ["p hacking", "p value", "significance"]
+    },
+    {
+      "id": "ms-u10",
+      "kind": "unanswerable",
+      "scope": "paper:ioannidis",
+      "question": "What does this paper recommend about unit testing?",
+      "why": "An essay on research findings; it does not mention unit tests.",
+      "absentTerms": ["unit test", "assertion", "profiler"]
+    },
+    {
+      "id": "ms-u11",
+      "kind": "unanswerable",
+      "scope": "paper:wilson2014",
+      "question": "What does this paper say about the positive predictive value of research findings?",
+      "why": "A paper on scientific software; it does not discuss predictive value.",
+      "absentTerms": ["positive predictive value", "pre study odds"]
+    },
+    {
+      "id": "ms-u12",
+      "kind": "unanswerable",
+      "scope": "paper:head",
+      "question": "What does this paper recommend about version control systems?",
+      "why": "Head et al. do not discuss version control.",
+      "absentTerms": ["version control", "subversion", "mercurial"]
+    },
+    {
+      "id": "ms-u13",
+      "kind": "unanswerable",
+      "scope": "library",
+      "question": "Who won the Nobel Prize for the p-curve method?",
+      "why": "No paper mentions a prize.",
+      "absentTerms": ["nobel", "prize"]
+    },
+    {
+      "id": "ms-u14",
+      "kind": "unanswerable",
+      "scope": "library",
+      "question": "What is the capital of France?",
+      "why": "Off topic: nothing in the library is about it.",
+      "absentTerms": ["capital of france"],
+      "offTopic": true
+    },
+    {
+      "id": "ms-u15",
+      "kind": "unanswerable",
+      "scope": "library",
+      "question": "How do I bake a loaf of sourdough bread?",
+      "why": "Off topic: nothing in the library is about it.",
+      "absentTerms": ["sourdough"],
+      "offTopic": true
+    },
+    {
+      "id": "ms-u16",
+      "kind": "unanswerable",
+      "scope": "library",
+      "question": "Which team won the football World Cup in 2018?",
+      "why": "Off topic: nothing in the library is about it.",
+      "absentTerms": ["world cup"],
+      "offTopic": true
+    },
+    {
+      "id": "ms-m01",
+      "kind": "matrix",
+      "paper": "ioannidis",
+      "column": "Key findings",
+      "reported": true,
+      "goldPages": [1],
+      "evidence": "depends on the prior probability of it being true",
+      "note": "The summary on page 1 gives the main claim about what the truth of a finding depends on."
+    },
+    {
+      "id": "ms-m02",
+      "kind": "matrix",
+      "paper": "head",
+      "column": "Methodology",
+      "reported": true,
+      "goldPages": [3],
+      "evidence": "we used text mining to obtain reported p values",
+      "note": "The text-mining method is described on page 3."
+    },
+    {
+      "id": "ms-m03",
+      "kind": "matrix",
+      "paper": "head",
+      "column": "Key findings",
+      "reported": true,
+      "goldPages": [1],
+      "evidence": "does not drastically alter scientific consensus",
+      "note": "The abstract on page 1 states the conclusion about meta-analyses."
+    },
+    {
+      "id": "ms-m04",
+      "kind": "matrix",
+      "paper": "sandve",
+      "column": "Key findings",
+      "reported": true,
+      "goldPages": [2, 3],
+      "evidence": "version control all custom scripts",
+      "note": "One of the ten rules, on pages 2 and 3."
+    },
+    {
+      "id": "ms-m05",
+      "kind": "matrix",
+      "paper": "wilson2014",
+      "column": "Key findings",
+      "reported": true,
+      "goldPages": [2],
+      "evidence": "write programs for people not computers",
+      "note": "The first best practice, on page 2."
+    },
+    {
+      "id": "ms-m06",
+      "kind": "matrix",
+      "paper": "sandve",
+      "column": "Sample size",
+      "reported": false,
+      "absentTerms": ["participants", "respondents"],
+      "note": "A set of guidelines, not an empirical study: no sample."
+    },
+    {
+      "id": "ms-m07",
+      "kind": "matrix",
+      "paper": "wilson2014",
+      "column": "Sample size",
+      "reported": false,
+      "absentTerms": ["participants", "respondents"],
+      "note": "A set of recommendations, not an empirical study: no sample."
+    },
+    {
+      "id": "ms-r01",
+      "kind": "reading",
+      "paper": "sandve",
+      "task": "summary",
+      "bodyPages": [1, 2, 3],
+      "keyPages": [2, 3],
+      "note": "The ten rules are on pages 2 and 3; page 4 is the reference list."
+    },
+    {
+      "id": "ms-r02",
+      "kind": "reading",
+      "paper": "sandve",
+      "task": "key_claims",
+      "bodyPages": [1, 2, 3],
+      "keyPages": [2, 3],
+      "note": "Each rule is a claim."
+    },
+    {
+      "id": "ms-r03",
+      "kind": "reading",
+      "paper": "ioannidis",
+      "task": "summary",
+      "bodyPages": [1, 2, 3, 4, 5, 6],
+      "keyPages": [1, 4, 5],
+      "note": "The framework, the corollaries and the simulations."
+    },
+    {
+      "id": "ms-r04",
+      "kind": "reading",
+      "paper": "head",
+      "task": "methods",
+      "bodyPages": [2, 3, 4, 5],
+      "keyPages": [3, 4],
+      "note": "Text-mining of p-values and p-curves are in the methods on pages 3 and 4."
+    },
+    {
+      "id": "ms-r05",
+      "kind": "reading",
+      "paper": "wilson2014",
+      "task": "key_claims",
+      "bodyPages": [1, 2, 3, 4, 5],
+      "keyPages": [2],
+      "note": "Box 1 on page 2 lists the practices."
+    }
+  ]
+}

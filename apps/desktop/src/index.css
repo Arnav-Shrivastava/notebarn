@@ -1,0 +1,100 @@
+/* SPDX-FileCopyrightText: 2026 The Notebarn contributors */
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+@import "@notebarn/ui/tokens.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  user-select: none;
+}
+
+:root[data-font="serif"] {
+  font-family: var(--font-serif, "Source Serif 4", serif);
+}
+
+:root[data-font="mono"] {
+  font-family: var(--font-mono, "JetBrains Mono", monospace);
+}
+
+:root[data-size="small"] {
+  font-size: 14px;
+}
+
+:root[data-size="normal"] {
+  font-size: 16px;
+}
+
+:root[data-size="large"] {
+  font-size: 18px;
+}
+
+/* A running canvas presentation hides the canvas chrome so only the slide and its controls show. */
+[data-presenting="true"] [data-chrome] {
+  display: none !important;
+}
+
+/*
+ * Keyboard focus is always visible. Many controls drop the outline for the pointer, which would
+ * otherwise drop it for the keyboard too. Text fields show a caret, and the containers listed
+ * highlight their own current item.
+ */
+:focus-visible:not(
+  input,
+  textarea,
+  [contenteditable="true"],
+  [role="dialog"],
+  [role="menu"],
+  [role="listbox"]
+) {
+  outline: 2px solid var(--focus-ring) !important;
+}
+
+/* A control that appears on hover also appears when the keyboard reaches it or its row. */
+.group:focus-within .group-hover\:opacity-100,
+.opacity-0:focus-visible {
+  opacity: 1;
+}
+
+/*
+ * The edge of a field is how it is found, so it needs 3:1 against the page (WCAG 1.4.11). Fields
+ * drawn without a border, such as a page title, have no width and stay as they are.
+ */
+input:not([type="checkbox"], [type="radio"], [type="range"]),
+select,
+textarea {
+  border-color: var(--border-control) !important;
+}
+
+/* The ring the tour draws round the control it is describing. It never blocks a click. */
+.tour-spotlight {
+  border: 3px solid var(--focus-ring);
+  box-shadow: 0 0 0 2px var(--bg-page);
+}
+
+@media (forced-colors: active) {
+  .tour-spotlight {
+    border-color: Highlight;
+    box-shadow: none;
+  }
+}
+
+/* A control that shows only on hover must show while the tour points at it. */
+html[data-tour-running] [data-tour] {
+  opacity: 1 !important;
+}
+
+/* While the tour is on, Settings moves left so the tour card has the right edge to itself. */
+html[data-tour-running] [data-tour-nonmodal] {
+  left: 12px !important;
+  transform: translate(0, -50%) !important;
+  max-width: calc(100vw - 372px) !important;
+}

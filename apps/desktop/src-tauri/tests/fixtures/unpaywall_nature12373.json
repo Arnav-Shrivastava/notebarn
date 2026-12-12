@@ -1,0 +1,26 @@
+{
+  "doi": "10.1038/nature12373",
+  "title": "Nanometre-scale thermometry in a living cell",
+  "year": 2013,
+  "journal_name": "Nature",
+  "is_oa": true,
+  "best_oa_location": {
+    "url": "https://dash.harvard.edu/bitstream/handle/1/12373/thermometry.pdf",
+    "url_for_pdf": "https://dash.harvard.edu/bitstream/handle/1/12373/thermometry.pdf",
+    "version": "publishedVersion"
+  },
+  "z_authors": [
+    {
+      "given": "G.",
+      "family": "Kucsko"
+    },
+    {
+      "given": "P. C.",
+      "family": "Maurer"
+    },
+    {
+      "given": "M. D.",
+      "family": "Lukin"
+    }
+  ]
+}

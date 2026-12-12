@@ -1,0 +1,200 @@
+<!-- SPDX-FileCopyrightText: 2026 The Notebarn contributors -->
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
+<div class="win w-full" aria-hidden="true" role="presentation">
+  <!-- Window chrome -->
+  <div class="win-chrome">
+    <div class="win-dots">
+      <span class="win-dot"></span>
+      <span class="win-dot"></span>
+      <span class="win-dot"></span>
+    </div>
+    <div class="win-title">Library &mdash; 128 references</div>
+    <div class="w-12"></div>
+  </div>
+
+  <!-- Table Toolbar -->
+  <div class="px-4 py-2.5 border-b border-border bg-sidebar/50 flex flex-wrap items-center justify-between gap-3 text-xs">
+    <div class="flex items-center gap-3">
+      <!-- Search input mock -->
+      <div class="flex items-center gap-2 px-2.5 py-1 rounded-md bg-elevated border border-border text-secondary w-52">
+        <svg class="w-3.5 h-3.5 text-tertiary flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+        <span class="text-tertiary">Filter 128 papers...</span>
+      </div>
+
+      <!-- View Selector -->
+      <div class="flex items-center gap-1 px-1.5 py-0.5 rounded bg-hover text-primary font-medium">
+        <svg class="w-3.5 h-3.5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3v18"></path>
+          <rect width="18" height="18" x="3" y="3" rx="2"></rect>
+          <path d="M3 9h18"></path>
+          <path d="M3 15h18"></path>
+        </svg>
+        <span>Table view</span>
+      </div>
+    </div>
+
+    <div class="flex items-center gap-2 text-secondary">
+      <span class="font-medium text-primary">Sort: Year (desc)</span>
+      <span class="text-tertiary">&bull;</span>
+      <span>128 items</span>
+    </div>
+  </div>
+
+  <!-- Database Table -->
+  <div class="mock-table-container">
+    <table class="mock-table">
+      <thead>
+        <tr>
+          <th class="w-1/2">
+            <div class="flex items-center gap-1.5">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+              </svg>
+              <span>Title</span>
+            </div>
+          </th>
+          <th class="w-1/4">
+            <div class="flex items-center gap-1.5">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+              <span>Authors</span>
+            </div>
+          </th>
+          <th class="w-20">
+            <div class="flex items-center gap-1.5">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect>
+                <line x1="16" x2="16" y1="2" y2="6"></line>
+                <line x1="8" x2="8" y1="2" y2="6"></line>
+                <line x1="3" x2="21" y1="10" y2="10"></line>
+              </svg>
+              <span>Year</span>
+            </div>
+          </th>
+          <th class="w-28">
+            <div class="flex items-center gap-1.5">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2H2v10l9.29 9.29c.94.94 2.48.94 3.42 0l6.58-6.58c.94-.94.94-2.48 0-3.42L12 2Z"></path>
+                <path d="M7 7h.01"></path>
+              </svg>
+              <span>Status</span>
+            </div>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Row 1: Hover state displayed -->
+        <tr class="mock-row-hover">
+          <td>
+            <div class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span>
+              <span class="font-medium text-primary">Soil carbon dynamics under cover cropping</span>
+            </div>
+          </td>
+          <td class="text-secondary text-xs">Okafor, Lindqvist, Rao</td>
+          <td class="text-secondary font-mono text-xs">2024</td>
+          <td>
+            <span class="mock-tag mock-tag-yellow">
+              <span class="w-1.5 h-1.5 rounded-full bg-[#8a6a05] dark:bg-[#e5c962]"></span>
+              <span>Reading</span>
+            </span>
+          </td>
+        </tr>
+        <!-- Row 2 -->
+        <tr>
+          <td>
+            <div class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-transparent flex-shrink-0"></span>
+              <span class="text-primary">Microbial necromass contributions to subsoil organic matter</span>
+            </div>
+          </td>
+          <td class="text-secondary text-xs">Rao, M., Chen, T.</td>
+          <td class="text-secondary font-mono text-xs">2023</td>
+          <td>
+            <span class="mock-tag mock-tag-green">
+              <span class="w-1.5 h-1.5 rounded-full bg-[#2f6b47] dark:bg-[#5cc189]"></span>
+              <span>Done</span>
+            </span>
+          </td>
+        </tr>
+        <!-- Row 3 -->
+        <tr>
+          <td>
+            <div class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-transparent flex-shrink-0"></span>
+              <span class="text-primary">Long-term soil aggregate stability in temperate agroecosystems</span>
+            </div>
+          </td>
+          <td class="text-secondary text-xs">Lindqvist, E., Bauer, K.</td>
+          <td class="text-secondary font-mono text-xs">2022</td>
+          <td>
+            <span class="mock-tag mock-tag-green">
+              <span class="w-1.5 h-1.5 rounded-full bg-[#2f6b47] dark:bg-[#5cc189]"></span>
+              <span>Done</span>
+            </span>
+          </td>
+        </tr>
+        <!-- Row 4 -->
+        <tr>
+          <td>
+            <div class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-transparent flex-shrink-0"></span>
+              <span class="text-primary">Comparative nitrogen mineralization across tillage regimes</span>
+            </div>
+          </td>
+          <td class="text-secondary text-xs">Morales, H., Jensen, S.</td>
+          <td class="text-secondary font-mono text-xs">2024</td>
+          <td>
+            <span class="mock-tag mock-tag-orange">
+              <span class="w-1.5 h-1.5 rounded-full bg-[#a8570f] dark:bg-[#e0a14b]"></span>
+              <span>To read</span>
+            </span>
+          </td>
+        </tr>
+        <!-- Row 5 -->
+        <tr>
+          <td>
+            <div class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-transparent flex-shrink-0"></span>
+              <span class="text-primary">Deep rhizosphere priming effects on recalcitrant mineral carbon</span>
+            </div>
+          </td>
+          <td class="text-secondary text-xs">Kim, D., Okafor, C., Vance, P.</td>
+          <td class="text-secondary font-mono text-xs">2023</td>
+          <td>
+            <span class="mock-tag mock-tag-orange">
+              <span class="w-1.5 h-1.5 rounded-full bg-[#a8570f] dark:bg-[#e0a14b]"></span>
+              <span>To read</span>
+            </span>
+          </td>
+        </tr>
+        <!-- Row 6 -->
+        <tr>
+          <td>
+            <div class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-transparent flex-shrink-0"></span>
+              <span class="text-primary">Meta-analysis of continuous cover crop root biomass accumulation</span>
+            </div>
+          </td>
+          <td class="text-secondary text-xs">Alvarez, G., Sampaio, F.</td>
+          <td class="text-secondary font-mono text-xs">2021</td>
+          <td>
+            <span class="mock-tag mock-tag-green">
+              <span class="w-1.5 h-1.5 rounded-full bg-[#2f6b47] dark:bg-[#5cc189]"></span>
+              <span>Done</span>
+            </span>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

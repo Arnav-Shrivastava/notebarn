@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "count": 2,
+    "page": 1,
+    "per_page": 100
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W9000000301",
+      "title": "Light exposure and the adolescent body clock",
+      "publication_year": 2021,
+      "cited_by_count": 33,
+      "authorships": [
+        {
+          "author": {
+            "id": "https://openalex.org/A9000000001",
+            "display_name": "Rina Okafor"
+          }
+        }
+      ],
+      "primary_location": {
+        "source": {
+          "display_name": "Journal of Imaginary Studies"
+        }
+      },
+      "doi": "https://doi.org/10.9999/rel.301"
+    },
+    {
+      "id": "https://openalex.org/W9000000302",
+      "title": "Evening screen use and sleep onset",
+      "publication_year": 2022,
+      "cited_by_count": 58,
+      "authorships": [
+        {
+          "author": {
+            "id": "https://openalex.org/A9000000001",
+            "display_name": "Rina Okafor"
+          }
+        }
+      ],
+      "primary_location": {
+        "source": {
+          "display_name": "Journal of Imaginary Studies"
+        }
+      },
+      "doi": "https://doi.org/10.9999/rel.302"
+    }
+  ]
+}

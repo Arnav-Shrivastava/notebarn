@@ -1,0 +1,52 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [[2024, 1, 15]],
+      "date-time": "2024-01-15T10:00:00Z",
+      "timestamp": 1705312800000
+    },
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "7463",
+    "DOI": "10.1038/nature12373",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [[2013, 8, 14]],
+      "date-time": "2013-08-14T12:00:00Z",
+      "timestamp": 1376481600000
+    },
+    "page": "456-460",
+    "source": "Crossref",
+    "title": ["Nanometre-scale thermometry in a living cell"],
+    "volume": "500",
+    "author": [
+      {
+        "given": "G.",
+        "family": "Kucsko",
+        "sequence": "first",
+        "affiliation": []
+      },
+      {
+        "given": "P. C.",
+        "family": "Maurer",
+        "sequence": "additional",
+        "affiliation": []
+      },
+      {
+        "given": "M. D.",
+        "family": "Lukin",
+        "sequence": "additional",
+        "ORCID": "http://orcid.org/0000-0002-8501-4433",
+        "affiliation": []
+      }
+    ],
+    "container-title": ["Nature"],
+    "published-print": {
+      "date-parts": [[2013, 8, 15]]
+    },
+    "URL": "https://doi.org/10.1038/nature12373",
+    "abstract": "<jats:p>Accurate thermometry with submicrometre spatial resolution has widespread applications in biology and nanotechnology.</jats:p>"
+  }
+}

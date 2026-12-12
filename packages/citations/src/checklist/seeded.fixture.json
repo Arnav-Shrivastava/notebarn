@@ -1,0 +1,545 @@
+{
+  "data": {
+    "duplicates": [
+      {
+        "certain": true,
+        "ids": ["copy-a", "copy-b"],
+        "reason": "Shared DOI: 10.5555/same"
+      }
+    ],
+    "readingList": [
+      {
+        "id": "kept",
+        "title": "A merged work"
+      },
+      {
+        "id": "clean",
+        "title": "A sound study"
+      },
+      {
+        "id": "unread",
+        "title": "Never cited"
+      }
+    ],
+    "references": [
+      {
+        "arxivId": null,
+        "checkState": "verified",
+        "creators": [
+          {
+            "family": "Okafor",
+            "given": "Ada",
+            "literal": null
+          }
+        ],
+        "date": "2020",
+        "doi": "10.5555/clean",
+        "id": "clean",
+        "issue": null,
+        "itemType": "journalArticle",
+        "pages": "1-9",
+        "publicationTitle": "Journal of Examples",
+        "publisher": null,
+        "retracted": false,
+        "title": "A sound study",
+        "url": null,
+        "volume": "3",
+        "workId": "clean"
+      },
+      {
+        "arxivId": null,
+        "checkState": "unchecked",
+        "creators": [
+          {
+            "family": "Rivera",
+            "given": "Ada",
+            "literal": null
+          }
+        ],
+        "date": "2020",
+        "doi": "10.5555/retracted",
+        "id": "retracted",
+        "issue": null,
+        "itemType": "journalArticle",
+        "pages": "1-9",
+        "publicationTitle": "Journal of Examples",
+        "publisher": null,
+        "retracted": true,
+        "title": "A retracted trial",
+        "url": null,
+        "volume": "3",
+        "workId": "retracted"
+      },
+      {
+        "arxivId": null,
+        "checkState": "unchecked",
+        "creators": [
+          {
+            "family": "Sato",
+            "given": "Ada",
+            "literal": null
+          }
+        ],
+        "date": "2020",
+        "doi": "10.5555/concern",
+        "id": "concern",
+        "issue": null,
+        "itemType": "journalArticle",
+        "pages": "1-9",
+        "publicationTitle": "Journal of Examples",
+        "publisher": null,
+        "retracted": false,
+        "title": "A trial under question",
+        "url": null,
+        "volume": "3",
+        "workId": "concern"
+      },
+      {
+        "arxivId": null,
+        "checkState": "altered",
+        "creators": [
+          {
+            "family": "Lind",
+            "given": "Ada",
+            "literal": null
+          }
+        ],
+        "date": "2020",
+        "doi": "10.5555/altered",
+        "id": "altered",
+        "issue": null,
+        "itemType": "journalArticle",
+        "pages": "1-9",
+        "publicationTitle": "Journal of Examples",
+        "publisher": null,
+        "retracted": false,
+        "title": "An altered measurement",
+        "url": null,
+        "volume": "3",
+        "workId": "altered"
+      },
+      {
+        "arxivId": null,
+        "checkState": "not_found",
+        "creators": [
+          {
+            "family": "Moreau",
+            "given": "Ada",
+            "literal": null
+          }
+        ],
+        "date": "2020",
+        "doi": "10.5555/invented",
+        "id": "invented",
+        "issue": null,
+        "itemType": "journalArticle",
+        "pages": "1-9",
+        "publicationTitle": "Journal of Examples",
+        "publisher": null,
+        "retracted": false,
+        "title": "Findings nobody published",
+        "url": null,
+        "volume": "3",
+        "workId": "invented"
+      },
+      {
+        "arxivId": null,
+        "checkState": "not_found",
+        "creators": [
+          {
+            "family": "Haas",
+            "given": "Ada",
+            "literal": null
+          }
+        ],
+        "date": "2020",
+        "doi": "10.5555/unfound",
+        "id": "unfound",
+        "issue": null,
+        "itemType": "journalArticle",
+        "pages": "1-9",
+        "publicationTitle": "Journal of Examples",
+        "publisher": null,
+        "retracted": false,
+        "title": "A paper no service knows",
+        "url": null,
+        "volume": "3",
+        "workId": "unfound"
+      },
+      {
+        "arxivId": null,
+        "checkState": "accepted",
+        "creators": [
+          {
+            "family": "Mbeki",
+            "given": "Ada",
+            "literal": null
+          }
+        ],
+        "date": "2020",
+        "doi": "10.5555/accepted",
+        "id": "accepted",
+        "issue": null,
+        "itemType": "journalArticle",
+        "pages": "1-9",
+        "publicationTitle": "Journal of Examples",
+        "publisher": null,
+        "retracted": false,
+        "title": "A report of my own",
+        "url": null,
+        "volume": "3",
+        "workId": "accepted"
+      },
+      {
+        "arxivId": null,
+        "checkState": "unchecked",
+        "creators": [
+          {
+            "family": "Novak",
+            "given": "Ada",
+            "literal": null
+          }
+        ],
+        "date": "2020",
+        "doi": "10.5555/unchecked",
+        "id": "unchecked",
+        "issue": null,
+        "itemType": "journalArticle",
+        "pages": "1-9",
+        "publicationTitle": "Journal of Examples",
+        "publisher": null,
+        "retracted": false,
+        "title": "Not looked up yet",
+        "url": null,
+        "volume": "3",
+        "workId": "unchecked"
+      },
+      {
+        "arxivId": null,
+        "checkState": "unchecked",
+        "creators": [
+          {
+            "family": "Duarte",
+            "given": "Ada",
+            "literal": null
+          }
+        ],
+        "date": "2020",
+        "doi": "10.5555/same",
+        "id": "copy-a",
+        "issue": null,
+        "itemType": "journalArticle",
+        "pages": "1-9",
+        "publicationTitle": "Journal of Examples",
+        "publisher": null,
+        "retracted": false,
+        "title": "The same study twice",
+        "url": null,
+        "volume": "3",
+        "workId": "copy-a"
+      },
+      {
+        "arxivId": null,
+        "checkState": "unchecked",
+        "creators": [
+          {
+            "family": "Duarte",
+            "given": "Ada",
+            "literal": null
+          }
+        ],
+        "date": "2020",
+        "doi": "10.5555/same",
+        "id": "copy-b",
+        "issue": null,
+        "itemType": "journalArticle",
+        "pages": "1-9",
+        "publicationTitle": "Journal of Examples",
+        "publisher": null,
+        "retracted": false,
+        "title": "The same study twice",
+        "url": null,
+        "volume": "3",
+        "workId": "copy-b"
+      },
+      {
+        "arxivId": null,
+        "checkState": "unchecked",
+        "creators": [
+          {
+            "family": "Kaya",
+            "given": "Ada",
+            "literal": null
+          }
+        ],
+        "date": "2020",
+        "doi": "10.5555/merged",
+        "id": "merged",
+        "issue": null,
+        "itemType": "journalArticle",
+        "pages": "1-9",
+        "publicationTitle": "Journal of Examples",
+        "publisher": null,
+        "retracted": false,
+        "title": "A merged work",
+        "url": null,
+        "volume": "3",
+        "workId": "kept"
+      }
+    ]
+  },
+  "doc": {
+    "content": [
+      {
+        "content": [
+          {
+            "text": "A claim about clean ",
+            "type": "text"
+          },
+          {
+            "attrs": {
+              "fallbackLabel": "clean",
+              "referenceId": "clean"
+            },
+            "type": "citation"
+          },
+          {
+            "text": ".",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "text": "A claim about retracted ",
+            "type": "text"
+          },
+          {
+            "attrs": {
+              "fallbackLabel": "retracted",
+              "referenceId": "retracted"
+            },
+            "type": "citation"
+          },
+          {
+            "text": ".",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "text": "A claim about concern ",
+            "type": "text"
+          },
+          {
+            "attrs": {
+              "fallbackLabel": "concern",
+              "referenceId": "concern"
+            },
+            "type": "citation"
+          },
+          {
+            "text": ".",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "text": "A claim about altered ",
+            "type": "text"
+          },
+          {
+            "attrs": {
+              "fallbackLabel": "altered",
+              "referenceId": "altered"
+            },
+            "type": "citation"
+          },
+          {
+            "text": ".",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "text": "A claim about invented ",
+            "type": "text"
+          },
+          {
+            "attrs": {
+              "fallbackLabel": "invented",
+              "referenceId": "invented"
+            },
+            "type": "citation"
+          },
+          {
+            "text": ".",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "text": "A claim about unfound ",
+            "type": "text"
+          },
+          {
+            "attrs": {
+              "fallbackLabel": "unfound",
+              "referenceId": "unfound"
+            },
+            "type": "citation"
+          },
+          {
+            "text": ".",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "text": "A claim about accepted ",
+            "type": "text"
+          },
+          {
+            "attrs": {
+              "fallbackLabel": "accepted",
+              "referenceId": "accepted"
+            },
+            "type": "citation"
+          },
+          {
+            "text": ".",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "text": "A claim about unchecked ",
+            "type": "text"
+          },
+          {
+            "attrs": {
+              "fallbackLabel": "unchecked",
+              "referenceId": "unchecked"
+            },
+            "type": "citation"
+          },
+          {
+            "text": ".",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "text": "A claim about copy-a ",
+            "type": "text"
+          },
+          {
+            "attrs": {
+              "fallbackLabel": "copy-a",
+              "referenceId": "copy-a"
+            },
+            "type": "citation"
+          },
+          {
+            "text": ".",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "text": "A claim about copy-b ",
+            "type": "text"
+          },
+          {
+            "attrs": {
+              "fallbackLabel": "copy-b",
+              "referenceId": "copy-b"
+            },
+            "type": "citation"
+          },
+          {
+            "text": ".",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "text": "A claim about merged ",
+            "type": "text"
+          },
+          {
+            "attrs": {
+              "fallbackLabel": "merged",
+              "referenceId": "merged"
+            },
+            "type": "citation"
+          },
+          {
+            "text": ".",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "text": "A claim about deleted ",
+            "type": "text"
+          },
+          {
+            "attrs": {
+              "fallbackLabel": "deleted",
+              "referenceId": "deleted"
+            },
+            "type": "citation"
+          },
+          {
+            "text": ".",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      },
+      {
+        "content": [
+          {
+            "text": "Typed by hand (Lind, 2018). Still to do [citation needed].",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    ],
+    "type": "doc"
+  }
+}

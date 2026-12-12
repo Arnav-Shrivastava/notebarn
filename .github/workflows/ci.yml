@@ -1,0 +1,169 @@
+name: CI
+
+# CI is deliberately light to save Actions minutes (private repo: Windows runs count double and
+# macOS ten times). Every pull request and push to main runs formatting, lint, typecheck, core unit
+# tests, Rust formatting and clippy. The slow checks (browser tests, Rust tests, Windows) run only
+# when started by hand: Actions, CI, "Run workflow". Run them locally with `pnpm verify` before
+# merging, and start the full run before a release. See docs/ci-and-launch.md.
+on:
+  pull_request:
+    paths-ignore:
+      - 'docs/**'
+      - '**/*.md'
+      - 'prompts/**'
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - 'docs/**'
+      - '**/*.md'
+      - 'prompts/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality:
+    name: Frontend Quality Checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: '.nvmrc'
+          cache: 'pnpm'
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Check that nothing asks for money
+        run: pnpm check:no-paid
+
+      - name: Check that nothing personal or private is in the repository
+        run: pnpm check:public
+
+      - name: Check that every source file has its license header
+        run: pnpm check:license
+
+      - name: Check the release steps and who can read the release key
+        run: pnpm check:release
+
+      - name: Check that the third-party licenses match the dependencies
+        run: pnpm check:notices
+
+      - name: Check that every string is in the message catalogue
+        run: pnpm check:strings
+
+      - name: Check formatting
+        run: pnpm format:check
+
+      - name: Run linter
+        run: pnpm lint
+
+      - name: Run typecheck
+        run: pnpm typecheck
+
+      - name: Run core unit tests
+        run: pnpm --filter @notebarn/core test
+
+      - name: Get Playwright version
+        if: github.event_name == 'workflow_dispatch'
+        id: playwright-version
+        run: echo "version=$(pnpm --filter=desktop exec playwright --version)" >> $GITHUB_OUTPUT
+
+      - name: Cache Playwright browser binaries
+        if: github.event_name == 'workflow_dispatch'
+        id: playwright-cache
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/ms-playwright
+          key: ${{ runner.os }}-playwright-${{ steps.playwright-version.outputs.version }}
+
+      - name: Install Playwright OS dependencies
+        if: github.event_name == 'workflow_dispatch'
+        run: pnpm --filter=desktop exec playwright install-deps chromium
+
+      - name: Install Playwright browser
+        if: github.event_name == 'workflow_dispatch' && steps.playwright-cache.outputs.cache-hit != 'true'
+        run: pnpm --filter=desktop exec playwright install chromium
+
+      - name: Run browser tests (manual runs only)
+        if: github.event_name == 'workflow_dispatch'
+        run: pnpm test
+
+  rust:
+    name: Rust Quality Checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Free runner disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet
+          sudo rm -rf /usr/local/lib/android
+          sudo rm -rf /opt/ghc
+
+      - name: Install Linux system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev
+
+      - name: Setup Rust toolchain
+        uses: dtolnay/rust-toolchain@b725eda525362e7cf34af9a7243cac1e3f01a7ec # stable
+        with:
+          components: clippy, rustfmt
+
+      - name: Rust cache
+        uses: swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          workspaces: apps/desktop/src-tauri
+          # The embedding model the build fetches (133 MB), kept between runs.
+          cache-directories: apps/desktop/src-tauri/resources/models
+
+      - name: Check Rust formatting
+        run: cargo fmt --manifest-path apps/desktop/src-tauri/Cargo.toml --check
+
+      # Linting does not need the model, so it skips the download.
+      - name: Run Clippy
+        env:
+          NOTEBARN_MODEL_FETCH: skip
+        run: cargo clippy --locked --manifest-path apps/desktop/src-tauri/Cargo.toml -- -D warnings
+
+      - name: Run Cargo tests (manual runs only)
+        if: github.event_name == 'workflow_dispatch'
+        run: cargo test --locked --manifest-path apps/desktop/src-tauri/Cargo.toml
+
+  rust-windows:
+    name: Rust Windows Checks
+    runs-on: windows-latest
+    if: github.event_name == 'workflow_dispatch'
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup Rust toolchain
+        uses: dtolnay/rust-toolchain@b725eda525362e7cf34af9a7243cac1e3f01a7ec # stable
+
+      - name: Rust cache
+        uses: swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          workspaces: apps/desktop/src-tauri
+          cache-directories: apps/desktop/src-tauri/resources/models
+
+      - name: Run Cargo tests
+        run: cargo test --locked --manifest-path apps/desktop/src-tauri/Cargo.toml

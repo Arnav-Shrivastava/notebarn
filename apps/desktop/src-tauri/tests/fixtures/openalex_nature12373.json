@@ -1,0 +1,60 @@
+{
+  "id": "https://openalex.org/W2087967812",
+  "doi": "https://doi.org/10.1038/nature12373",
+  "title": "Nanometre-scale thermometry in a living cell",
+  "display_name": "Nanometre-scale thermometry in a living cell",
+  "publication_year": 2013,
+  "publication_date": "2013-08-01",
+  "type": "article",
+  "primary_location": {
+    "is_oa": true,
+    "pdf_url": "https://dash.harvard.edu/bitstream/handle/1/12373/thermometry.pdf",
+    "source": {
+      "id": "https://openalex.org/S137773608",
+      "display_name": "Nature",
+      "issn_l": "0028-0836",
+      "type": "journal"
+    }
+  },
+  "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://dash.harvard.edu/bitstream/handle/1/12373/thermometry.pdf"
+  },
+  "biblio": {
+    "volume": "500",
+    "issue": "7463",
+    "first_page": "456",
+    "last_page": "460"
+  },
+  "authorships": [
+    {
+      "author_position": "first",
+      "author": {
+        "id": "https://openalex.org/A502391283",
+        "display_name": "G. Kucsko",
+        "orcid": null
+      }
+    },
+    {
+      "author_position": "last",
+      "author": {
+        "id": "https://openalex.org/A501234567",
+        "display_name": "M. D. Lukin",
+        "orcid": "https://orcid.org/0000-0002-8501-4433"
+      }
+    }
+  ],
+  "abstract_inverted_index": {
+    "Accurate": [0],
+    "thermometry": [1],
+    "with": [2],
+    "submicrometre": [3],
+    "spatial": [4],
+    "resolution": [5],
+    "operates": [6],
+    "within": [7],
+    "living": [8],
+    "cells.": [9]
+  }
+}

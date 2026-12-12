@@ -1,0 +1,21 @@
+{
+  "ISBN:9780306406157": {
+    "url": "https://openlibrary.org/books/OL24211116M/Quantum_mechanics",
+    "key": "/books/OL24211116M",
+    "title": "Quantum mechanics",
+    "subtitle": "a modern development",
+    "authors": [
+      {
+        "url": "https://openlibrary.org/authors/OL26783A/Leslie_E._Ballentine",
+        "name": "Leslie E. Ballentine"
+      }
+    ],
+    "number_of_pages": 658,
+    "publishers": [
+      {
+        "name": "World Scientific"
+      }
+    ],
+    "publish_date": "1998"
+  }
+}

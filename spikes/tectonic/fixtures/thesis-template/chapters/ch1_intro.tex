@@ -1,0 +1,19 @@
+\chapter{Introduction}
+\label{ch:intro}
+
+\section{Background and Motivation}
+Academic researchers face an unprecedented deluge of literature, experimental datasets, and multidisciplinary notes. Traditional monolithic desktop software tools typically isolate these modalities into disjoint silos: citation managers (such as Zotero or Mendeley) manage bibliographic metadata, standalone PDF readers store highlights in proprietary annotations, and document editors lack tight coupling with reference graphs.
+
+As established by \citet{kleppmann2019local}, the emerging paradigm of local-first software guarantees that users retain permanent sovereignty over their data, ensuring that critical academic work remains editable, searchable, and printable without active network access.
+
+\section{Problem Statement}
+Offline document generation remains a persistent bottleneck in modern knowledge management. Web-based collaborative platforms require continuous server round-trips to compile LaTeX source into PDF documents. Conversely, traditional desktop TeX installations (such as MacTeX or TeX Live) require several gigabytes of disk space ($> 5\,\text{GB}$) and complex configuration, creating immense friction for students and researchers.
+
+\section{Research Objectives}
+The primary objective of this thesis is to evaluate whether a lightweight, self-contained typesetting engine can be embedded directly within an offline-first desktop environment. We specifically examine:
+\begin{enumerate}
+    \item Out-of-the-box offline compilation feasibility using a pre-packaged bundle.
+    \item Multi-pass convergence for citations, cross-references, and auxiliary files.
+    \item Complex vector graphic rendering through TikZ and PGFPlots without external system dependencies.
+\end{enumerate}
+

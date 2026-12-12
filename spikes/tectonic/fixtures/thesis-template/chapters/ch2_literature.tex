@@ -1,0 +1,18 @@
+\chapter{Foundations and Literature Review}
+\label{ch:literature}
+
+\section{Information Theory and Ordering in Distributed Systems}
+The foundation of modern communication and storage traces back to \citet{shannon1948mathematical}, who established fundamental limits on entropy and channel capacity. In distributed collaborative systems where disconnected replicas experience unbounded network delays, event ordering cannot rely on physical wall-clock synchronization alone.
+
+\citet{lamport1978time} demonstrated that partial ordering of events in distributed networks can be established via logical clocks without synchronized physical clocks:
+\begin{equation}
+\label{eq:lamport_order}
+a \to b \iff C(a) < C(b)
+\end{equation}
+Building upon this principle, \citet{kulkarni2014hlc} introduced Hybrid Logical Clocks (HLC), which bound logical clock drift within an $\epsilon$-neighborhood of physical NTP time while preserving strict causality.
+
+\section{Evolution of Typesetting Systems}
+The history of digital typography is anchored in the seminal work of \citet{knuth1984texbook}. Knuth's TeX engine introduced optimal line-breaking algorithms, dynamic mathematical macro expansions, and device-independent (DVI) representation. 
+
+Subsequent evolutions introduced pdfTeX and XeTeX, adding native UTF-8 parsing and system font integration. Modern modular architectures like Tectonic modernize this legacy Web2C C codebase into memory-safe Rust with automated package dependency resolution.
+

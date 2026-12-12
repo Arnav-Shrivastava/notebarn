@@ -1,0 +1,10 @@
+# Advisories `cargo audit` is told to accept, each with its reason. Run `cargo audit` from this
+# folder. Anything new fails the audit. The full record is docs/dependency-audit.md.
+[advisories]
+ignore = [
+    # quick-xml 0.38.4, only through citationberg 0.7.0 (the newest release), which parses citation
+    # style files. A style file is checked for the shapes these two need before it is parsed
+    # (src/cite/styles.rs, has_safe_shape). Remove when citationberg moves to quick-xml 0.41 or later.
+    "RUSTSEC-2026-0194",
+    "RUSTSEC-2026-0195",
+]

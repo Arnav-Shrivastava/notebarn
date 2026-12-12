@@ -1,0 +1,107 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{geometry}
+\geometry{margin=1in}
+\usepackage{booktabs}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=cyan,
+    pdftitle={Offline-First Collaborative Graph Compilation},
+    pdfpagemode=FullScreen,
+}
+
+\title{\textbf{Offline-First Collaborative Knowledge Graphs: \\ Performance, Convergence, and Embedded Typesetting}}
+\author{Mira Okonkwo \and The NoteBarn Architecture Team}
+\date{November 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Modern research tools require local-first durability, deterministic synchronisation across disconnected clients, and instantaneous compilation of complex documents. In this paper, we evaluate embedded typesetting pipelines capable of operating in air-gapped environments. We introduce a hybrid clock model combined with conflict-free replicated data types (CRDTs) to ensure zero data loss during concurrent offline edits. Empirical benchmarks demonstrate sub-second compilation times for multi-section technical manuscripts.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:intro}
+Researchers frequently operate in transit, field stations, or restricted local networks without continuous cloud connectivity \cite{kleppmann2019local}. Traditional web-based LaTeX compilers impose network round-trip overheads and risk document unavailability during connectivity loss.
+
+We address this limitation by embedding a self-contained typesetting engine directly inside desktop environments. As established in Section~\ref{sec:methods}, our architecture isolates the compilation process to guarantee deterministic PDF output.
+
+\section{Mathematical Formulations}
+\label{sec:math}
+Consider a state graph $G = (V, E)$ where vertices represent discrete research cards and edges represent typed references. The convergence state $\sigma(t)$ under Hybrid Logical Clocks (HLC) satisfies:
+
+\begin{equation}
+\label{eq:hlc_update}
+l_i' = \max(l_i, m.l), \quad c_i' = \begin{cases} 
+c_i + 1 & \text{if } l_i' = l_i = m.l \\
+m.c + 1 & \text{if } l_i' = m.l > l_i \\
+0 & \text{otherwise}
+\end{cases}
+\end{equation}
+
+Furthermore, the invariant state space transition is governed by the continuous flow constraint:
+
+\begin{equation}
+\label{eq:matrix_flow}
+\begin{bmatrix}
+\dot{x}_1 \\
+\dot{x}_2 \\
+\dot{x}_3
+\end{bmatrix}
+=
+\begin{bmatrix}
+-\gamma_1 & \omega_{12} & 0 \\
+-\omega_{21} & -\gamma_2 & \alpha \\
+0 & \beta & -\lambda
+\end{bmatrix}
+\begin{bmatrix}
+x_1 \\
+x_2 \\
+x_3
+\end{bmatrix}
++
+\mathbf{\Xi}(t)
+\end{equation}
+where $\mathbf{\Xi}(t)$ denotes a Gaussian stochastic perturbation vector with zero mean and covariance $\mathbb{E}[\mathbf{\Xi}(t)\mathbf{\Xi}(t')^\top] = 2\mathcal{D}\delta(t - t')$.
+
+\section{Empirical Evaluation}
+\label{sec:methods}
+We measure execution times across three distinct document tiers. Table~\ref{tab:benchmarks} summarizes baseline throughput on local desktop hardware.
+
+\begin{table}[h]
+\centering
+\caption{Baseline execution latency and memory consumption across synthetic document sets.}
+\label{tab:benchmarks}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Workload} & \textbf{Nodes} & \textbf{Edges} & \textbf{Latency (ms)} & \textbf{Memory (MB)} \\
+\midrule
+Plain Article & 12 & 34 & 342 & 18.4 \\
+Thesis Chapter & 150 & 420 & 890 & 32.1 \\
+Full Corpus & 5,000 & 14,200 & 1,420 & 64.8 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Conclusion}
+\label{sec:conclusion}
+The mathematical convergence demonstrated in Equation~\ref{eq:hlc_update} and experimental metrics presented in Table~\ref{tab:benchmarks} confirm that embedded engines provide superior reliability for local-first desktop applications.
+
+\begin{thebibliography}{9}
+\bibitem{kleppmann2019local}
+Martin Kleppmann, Adam Wiggins, Peter van Hardenberg, and Mark McGranaghan.
+\newblock Local-first software: you own your data, in spite of the cloud.
+\newblock \emph{Proceedings of the ACM on Human-Computer Interaction}, 3(OOPSLA):1--21, 2019.
+\end{thebibliography}
+
+\end{document}
+

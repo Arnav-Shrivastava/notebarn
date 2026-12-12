@@ -1,0 +1,56 @@
+{
+  "meta": { "count": 3, "page": 1, "per_page": 10 },
+  "results": [
+    {
+      "id": "https://openalex.org/W9000000001",
+      "doi": "https://doi.org/10.9999/sleep.2024.001",
+      "title": "Later school start times and sleep in adolescents: a randomised trial",
+      "publication_year": 2024,
+      "authorships": [
+        { "author": { "display_name": "Rina Okafor" } },
+        { "author": { "display_name": "Tomas Lindqvist" } }
+      ],
+      "primary_location": { "source": { "display_name": "Journal of Imaginary Sleep Studies" } },
+      "abstract_inverted_index": {
+        "We": [0],
+        "randomised": [1],
+        "240": [2],
+        "adolescents": [3, 9],
+        "to": [4],
+        "a": [5],
+        "later": [6],
+        "school": [7],
+        "start.": [8],
+        "Adolescents": [10],
+        "slept": [11],
+        "longer.": [12]
+      }
+    },
+    {
+      "id": "https://openalex.org/W9000000002",
+      "doi": "https://doi.org/10.9999/sleep.2022.014",
+      "title": "Melatonin timing in teenagers: a cluster randomised trial",
+      "publication_year": 2022,
+      "authorships": [{ "author": { "display_name": "Ines Duarte" } }],
+      "primary_location": { "source": { "display_name": "Fictional Journal of Chronobiology" } },
+      "abstract_inverted_index": {
+        "Clusters": [0],
+        "of": [1],
+        "teenagers": [2],
+        "took": [3],
+        "melatonin": [4],
+        "or": [5],
+        "placebo.": [6]
+      }
+    },
+    {
+      "id": "https://openalex.org/W9000000003",
+      "doi": null,
+      "title": "Screen time and bedtime in secondary school pupils",
+      "publication_year": 2021,
+      "authorships": [{ "author": { "display_name": "Wei Chen" } }],
+      "primary_location": null,
+      "abstract_inverted_index": null
+    }
+  ]
+}

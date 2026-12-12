@@ -1,0 +1,20 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "abc123456",
+      "volumeInfo": {
+        "title": "Quantum Mechanics",
+        "subtitle": "A Modern Development",
+        "authors": ["Leslie E. Ballentine"],
+        "publisher": "World Scientific Publishing Company",
+        "publishedDate": "1998",
+        "description": "Although there are many textbooks that deal with the formal apparatus of quantum mechanics, this text aims to present the subject in a modern light.",
+        "pageCount": 658,
+        "language": "en"
+      }
+    }
+  ]
+}

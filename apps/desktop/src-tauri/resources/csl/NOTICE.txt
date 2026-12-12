@@ -1,0 +1,15 @@
+Citation styles and locale files
+
+The files in styles/ and locales/ come from the Citation Style Language project and are not part of
+Notebarn's own code. They are shipped unchanged.
+
+  Styles:  https://github.com/citation-style-language/styles
+           commit df0f8b62d64dccc09ccf4ce1a315ebd5c475310b
+  Locales: https://github.com/citation-style-language/locales
+           commit 1d8cae8dcf374f0afc637d4b2085ccba99efde97
+
+Licence: Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0),
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Each file names its authors and contributors in its <info> section. That licence applies to these
+files only. If you change one of them, you have to share your changed file under the same licence.

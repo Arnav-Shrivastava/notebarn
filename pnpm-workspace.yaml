@@ -1,0 +1,20 @@
+packages:
+  - 'apps/*'
+  - 'packages/*'
+  - 'spikes/*'
+
+# No package runs a script when it is installed. These three ask to; each one only checks or copies
+# a file that its platform package already holds, and the build works without it.
+allowBuilds:
+  '@swc/core': false
+  esbuild: false
+  msw: false
+
+# Security overrides (pnpm audit). Each stays inside the same major version. Remove one when the
+# parent package asks for a patched version itself.
+overrides:
+  # 2026-12-03, development tools only.
+  cross-spawn: '^7.1.2'
+  ws: '^8.23.1'
+  # 2026-12-10, GHSA-hrxw-jjj6-2g2j: used by mermaid to clean the diagrams it draws.
+  dompurify: '^3.5.0'

@@ -1,0 +1,3 @@
+# Folders `tauri dev` must not watch. The first build downloads the search model into this one
+# (build.rs); watching it restarted the build, which restarted the download, without end.
+resources/models/

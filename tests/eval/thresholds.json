@@ -1,0 +1,35 @@
+{
+  "about": "Floors for the evaluation. They were written on 2026-12-10 before the set was run for the first time, and are not changed to fit a result. A figure is compared as a point estimate; the 95 % interval is printed next to it because the sets are small. See README.md.",
+  "written_on": "2026-12-10",
+  "minimum_rows": {
+    "citations_real": 30,
+    "citations_altered": 30,
+    "citations_invented": 20,
+    "citations_out_of_coverage": 5,
+    "retraction_positive": 25,
+    "retraction_negative": 30,
+    "preprint_cases": 40,
+    "journal_cases": 30
+  },
+  "reference_check": {
+    "real_verified_at_least": 0.80,
+    "real_false_flag_at_most": 0.10,
+    "altered_flagged_at_least": 0.80,
+    "invented_flagged_at_least": 0.90,
+    "invented_verified_at_most": 0.0,
+    "flag_precision_at_least": 0.90,
+    "out_of_coverage_possibly_hallucinated_at_most": 0,
+    "could_not_check_at_most": 0.05
+  },
+  "retraction_flags": {
+    "precision_at_least": 0.95,
+    "recall_at_least": 0.95,
+    "false_matches_on_lookalikes_at_most": 0
+  },
+  "source_hints": {
+    "preprint_precision_at_least": 0.95,
+    "preprint_recall_at_least": 0.95,
+    "journal_list_precision_at_least": 0.95,
+    "journal_list_recall_at_least": 0.95
+  }
+}

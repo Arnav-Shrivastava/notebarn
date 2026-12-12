@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<!-- SPDX-FileCopyrightText: 2026 The Notebarn contributors -->
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NoteBarn LaTeX PDF Viewer</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f1f5f9;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 32px;
+      padding: 32px;
+    }
+    .header {
+      width: 100%;
+      max-width: 900px;
+      background: white;
+      padding: 16px 24px;
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .header h1 {
+      margin: 0;
+      font-size: 18px;
+      color: #0f172a;
+    }
+    .header .badge {
+      background: #e0f2fe;
+      color: #0369a1;
+      padding: 4px 10px;
+      border-radius: 9999px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .page-card {
+      background: white;
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+      border-radius: 6px;
+      overflow: hidden;
+      border: 1px solid #e2e8f0;
+    }
+    canvas {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1 id="doc-title">Document Preview</h1>
+    <span class="badge" id="badge-info">Compiled Offline via Tectonic</span>
+  </div>
+  <div id="pages-container" style="display: flex; flex-direction: column; gap: 24px; align-items: center;"></div>
+
+  <script>
+    pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+
+    async function loadAndRender(base64Data, title, pageIndices) {
+      document.getElementById('doc-title').innerText = title;
+      const raw = atob(base64Data);
+      const uint8Array = new Uint8Array(raw.length);
+      for (let i = 0; i < raw.length; i++) {
+        uint8Array[i] = raw.charCodeAt(i);
+      }
+      const loadingTask = pdfjsLib.getDocument({ data: uint8Array });
+      const doc = await loadingTask.promise;
+      const container = document.getElementById('pages-container');
+      container.innerHTML = '';
+
+      for (const pageNum of pageIndices) {
+        if (pageNum < 1 || pageNum > doc.numPages) continue;
+        const page = await doc.getPage(pageNum);
+        const viewport = page.getViewport({ scale: 1.5 });
+        const card = document.createElement('div');
+        card.className = 'page-card';
+        const canvas = document.createElement('canvas');
+        canvas.width = viewport.width;
+        canvas.height = viewport.height;
+        card.appendChild(canvas);
+        container.appendChild(card);
+        await page.render({ canvasContext: canvas.getContext('2d'), viewport }).promise;
+      }
+      window.__PDF_RENDERED__ = true;
+    }
+  </script>
+</body>
+</html>
+

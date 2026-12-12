@@ -1,0 +1,147 @@
+[package]
+name = "notebarn"
+version = "0.7.0"
+description = "Notebarn desktop app"
+authors = ["The Notebarn contributors"]
+license = "GPL-3.0-or-later"
+repository = "https://github.com/Arnav-Shrivastava/notebarn"
+edition = "2021"
+rust-version = "1.90"
+
+[lib]
+name = "notebarn_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.7.4", features = [] }
+# Checks the embedding model's checksum at build time (already a dependency of the app).
+sha2 = "0.11.1"
+
+[dependencies]
+serde_json = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+log = "0.4"
+tauri = { version = "2.12.5", features = [] }
+tauri-plugin-log = "2"
+tauri-plugin-window-state = "2"
+tauri-plugin-single-instance = { version = "2", features = ["deep-link"] }
+tauri-plugin-deep-link = "2"
+rusqlite = { version = "0.43.0", features = ["bundled", "backup", "limits"] }
+r2d2 = "0.8.10"
+uuid = { version = "1.29.2", features = ["v4", "v7", "serde"] }
+chrono = { version = "0.4.45", features = ["serde"] }
+thiserror = "2.0.21"
+dirs = "7.0.0"
+ts-rs = { version = "12.0.1", features = ["serde-compat", "uuid-impl", "chrono-impl"] }
+reqwest = { version = "0.13.5", default-features = false, features = ["rustls", "json", "blocking"] }
+tokio = { version = "1.54.1", features = ["sync", "time", "rt", "macros"] }
+quick-xml = { version = "0.42.0" }
+regex = { version = "1.13.1" }
+unicode-normalization = "0.1.26"
+url = { version = "2.5.8" }
+fastrand = { version = "2.3.0" }
+async-trait = { version = "0.1.92" }
+sha2 = "0.11.1"
+zip = { version = "9.5.1", default-features = false, features = ["deflate"] }
+lopdf = "0.47.0"
+image = { version = "0.25.10", default-features = false, features = ["png", "webp"] }
+tiny_http = "0.12.0"
+keyring = "4.2.0"
+base64 = "0.23.1"
+# Reads the Retraction Watch list, a 68 MB comma-separated file with quoted multi-line fields
+# (Unlicense OR MIT; Andrew Gallant, BurntSushi; 1.4.0 released 2025-10-17; widely used, 130 million
+# downloads). Chosen over splitting lines by hand, which breaks on a quoted new line.
+csv = "=1.4.0"
+tauri-plugin-notification = "2.8.1"
+tauri-plugin-global-shortcut = "2.4.1"
+tauri-plugin-opener = "2"
+# Runs the local embedding model (pure Rust; MIT OR Apache-2.0; Sonos; 0.23.11 released
+# 2026-11-27). Chosen over `ort`, which is a release candidate that downloads a native runtime.
+tract-onnx = "=0.23.11"
+# Turns text into the token ids the model reads (Apache-2.0; Hugging Face; 0.23.2 released
+# 2026-09-03). No default features: no C regex library and none of its download code.
+tokenizers = { version = "=0.23.2", default-features = false, features = ["fancy-regex"] }
+# Nearest-neighbour search inside SQLite (MIT OR Apache-2.0; Alex Garcia; 0.1.9 released
+# 2026-03-31). Loaded into the search index file's connection only, never the main database's.
+sqlite-vec = "=0.1.9"
+# Draws a PDF page as a picture so a scan can be read (MIT OR Apache-2.0; Laurenz Stampfl and the
+# Linebender community; 0.9.0 released 2026-11-02). Pure Rust, no unsafe code, no native library.
+# Fonts and character maps are left out: a scan is a picture and needs neither.
+hayro = { version = "=0.9.0", default-features = false }
+# Reads the words in a picture (Tesseract 5.5.5, Apache-2.0, compiled into the app by this crate;
+# crate MIT; 0.6.0 released 2026-12-01). The English model is embedded, so nothing is installed or
+# downloaded at run time. The build needs CMake and a C++ compiler, and fetches the Tesseract and
+# Leptonica sources from GitHub at pinned SHA-256 values (docs/ai.md).
+tesseract-rs = { version = "=0.6.0", features = ["build-tesseract", "embed-tessdata"] }
+# Formats citations and bibliographies from CSL style files (MIT OR Apache-2.0; Typst;
+# 0.10.1). Chosen over citeproc-js (CPAL-1.0 OR AGPL-1.0, not usable in a GPL-3.0 project) and
+# citeproc-rs (not published on crates.io). No default features: styles are the files in
+# resources/csl, not an embedded archive.
+hayagriva = { version = "=0.10.1", default-features = false, features = ["csl-json"] }
+citationberg = { version = "=0.7.0", features = ["json"] }
+# Writes the PDF export, embedding only the glyphs used (MIT OR Apache-2.0; Laurenz Stampfl;
+# 0.7.0, the newest release whose minimum Rust version we meet). rustybuzz (MIT) is the shaper
+# krilla itself uses; we use it to measure lines.
+krilla = { version = "=0.7.0", default-features = false, features = ["raster-images", "simple-text"] }
+rustybuzz = "=0.20.1"
+# The system's open and save dialogs, called from Rust only, so the page can use no path the person
+# did not pick (MIT OR Apache-2.0; the Tauri team).
+tauri-plugin-dialog = "=2.8.4"
+# Looks for a newer release and, on Windows, runs its installer (Apache-2.0 OR MIT; the Tauri
+# team; 2.14.1). It checks the update key's signature, bound to the version, before anything is
+# installed. Called from Rust only, and only after the person turns update checks on. No zip
+# feature: the installer is a plain program.
+tauri-plugin-updater = { version = "=2.14.1", default-features = false, features = ["rustls-tls", "system-proxy"] }
+
+[target.'cfg(windows)'.dependencies]
+# Finds the processes running one particular program, so a roll back ends only those (MIT OR
+# Apache-2.0; Microsoft; 0.61.2, already built as part of Tauri).
+windows-sys = { version = "=0.61.2", features = [
+    "Win32_Foundation",
+    "Win32_System_ProcessStatus",
+    "Win32_System_Threading",
+] }
+
+[dev-dependencies]
+tempfile = "3.27.0"
+# A stand-in app for the update tests.
+tauri = { version = "2.12.5", features = ["test"] }
+# The tests draw text with the standard fonts to make a scanned PDF to read.
+hayro = { version = "=0.9.0", features = ["embed-fonts"] }
+
+[profile.dev]
+debug = 0
+strip = "debuginfo"
+
+# The embedding model is far too slow unoptimized, so these dependencies are optimized in
+# development builds too. Our own code keeps its fast rebuilds.
+[profile.dev.package.tract-core]
+opt-level = 3
+[profile.dev.package.tract-data]
+opt-level = 3
+[profile.dev.package.tract-hir]
+opt-level = 3
+[profile.dev.package.tract-linalg]
+opt-level = 3
+[profile.dev.package.tract-nnef]
+opt-level = 3
+[profile.dev.package.tract-onnx]
+opt-level = 3
+[profile.dev.package.tract-onnx-opl]
+opt-level = 3
+[profile.dev.package.tract-extra]
+opt-level = 3
+[profile.dev.package.tract-transformers]
+opt-level = 3
+[profile.dev.package.ndarray]
+opt-level = 3
+[profile.dev.package.tokenizers]
+opt-level = 3
+
+[profile.test]
+debug = 0
+strip = "debuginfo"
+
+[profile.test.package."*"]
+opt-level = 2
+

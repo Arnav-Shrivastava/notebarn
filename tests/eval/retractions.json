@@ -1,0 +1,834 @@
+{
+ "about": "DOIs checked against a list built from the notices below. Labels come from Crossref's public update-to records (the Retraction Watch data Crossref hosts); they are not the full Retraction Watch file.",
+ "made_on": "2026-12-10",
+ "list": [
+  {
+   "record_id": "46356",
+   "original_doi": "10.1002/hsr2.768",
+   "nature": "Retraction",
+   "date": [
+    2023,
+    7,
+    25
+   ],
+   "notice_doi": "10.1002/hsr2.1456"
+  },
+  {
+   "record_id": "16670",
+   "original_doi": "10.1016/j.infrared.2014.03.011",
+   "nature": "Retraction",
+   "date": [
+    2017,
+    11,
+    16
+   ],
+   "notice_doi": "10.1016/j.infrared.2017.11.012"
+  },
+  {
+   "record_id": "4199",
+   "original_doi": "10.1021/jp012238v",
+   "nature": "Retraction",
+   "date": [
+    2006,
+    4,
+    19
+   ],
+   "notice_doi": "10.1021/jp061688q"
+  },
+  {
+   "record_id": "39871",
+   "original_doi": "10.1002/biof.1609",
+   "nature": "Retraction",
+   "date": [
+    2022,
+    10,
+    14
+   ],
+   "notice_doi": "10.1002/biof.1903"
+  },
+  {
+   "record_id": "6538",
+   "original_doi": "10.1016/s0026-2692(02)00028-9",
+   "nature": "Retraction",
+   "date": [
+    2010,
+    10,
+    1
+   ],
+   "notice_doi": "10.1016/j.mejo.2010.09.001"
+  },
+  {
+   "record_id": "21384",
+   "original_doi": "10.1016/j.memsci.2019.117186",
+   "nature": "Retraction",
+   "date": [
+    2019,
+    6,
+    14
+   ],
+   "notice_doi": "10.1016/j.memsci.2019.117186"
+  },
+  {
+   "record_id": "19744",
+   "original_doi": "10.1016/j.powtec.2013.12.053",
+   "nature": "Retraction",
+   "date": [
+    2018,
+    12,
+    7
+   ],
+   "notice_doi": "10.1016/j.powtec.2018.11.088"
+  },
+  {
+   "record_id": "66537",
+   "original_doi": "10.1016/j.ssc.2022.114741",
+   "nature": "Retraction",
+   "date": [
+    2024,
+    1,
+    4
+   ],
+   "notice_doi": "10.1016/j.ssc.2023.115350"
+  },
+  {
+   "record_id": "28585",
+   "original_doi": "10.1002/jcb.26431",
+   "nature": "Retraction",
+   "date": [
+    2021,
+    4,
+    20
+   ],
+   "notice_doi": "10.1002/jcb.29930"
+  },
+  {
+   "record_id": "41795",
+   "original_doi": "10.1002/nme.6523",
+   "nature": "Retraction",
+   "date": [
+    2022,
+    12,
+    11
+   ],
+   "notice_doi": "10.1002/nme.7185"
+  },
+  {
+   "record_id": "69248",
+   "original_doi": "10.3892/or.2013.2369",
+   "nature": "Retraction",
+   "date": [
+    2023,
+    12,
+    27
+   ],
+   "notice_doi": "10.3892/or.2023.8691"
+  },
+  {
+   "record_id": "35220",
+   "original_doi": "10.1007/s00595-014-1096-9",
+   "nature": "Retraction",
+   "date": [
+    2022,
+    2,
+    6
+   ],
+   "notice_doi": "10.1007/s00595-022-02466-y"
+  },
+  {
+   "record_id": "37562",
+   "original_doi": "10.1007/s12652-020-02168-8",
+   "nature": "Retraction",
+   "date": [
+    2022,
+    6,
+    7
+   ],
+   "notice_doi": "10.1007/s12652-022-04043-0"
+  },
+  {
+   "record_id": "70986",
+   "original_doi": "10.18632/oncotarget.3126",
+   "nature": "Retraction",
+   "date": [
+    2026,
+    4,
+    24
+   ],
+   "notice_doi": "10.18632/oncotarget.28864"
+  },
+  {
+   "record_id": "58122",
+   "original_doi": "10.1177/1063293x211058450",
+   "nature": "Retraction",
+   "date": [
+    2023,
+    9,
+    10
+   ],
+   "notice_doi": "10.1177/1063293x231200990"
+  },
+  {
+   "record_id": "57594",
+   "original_doi": "10.1016/j.psep.2024.07.004",
+   "nature": "Retraction",
+   "date": [
+    2024,
+    9,
+    12
+   ],
+   "notice_doi": "10.1016/j.psep.2024.08.060"
+  },
+  {
+   "record_id": "65965",
+   "original_doi": "10.1007/s00170-020-05224-x",
+   "nature": "Retraction",
+   "date": [
+    2023,
+    9,
+    21
+   ],
+   "notice_doi": "10.1007/s00170-023-12363-4"
+  },
+  {
+   "record_id": "50023",
+   "original_doi": "10.1177/1548512920970288",
+   "nature": "Retraction",
+   "date": [
+    2023,
+    7,
+    5
+   ],
+   "notice_doi": "10.1177/15485129231186854"
+  },
+  {
+   "record_id": "19780",
+   "original_doi": "10.1597/16-006",
+   "nature": "Retraction",
+   "date": [
+    2017,
+    1,
+    1
+   ],
+   "notice_doi": "10.1597/1545-1569-54.1.e14"
+  },
+  {
+   "record_id": "70202",
+   "original_doi": "10.1007/s00500-023-08735-3",
+   "nature": "Retraction",
+   "date": [
+    2026,
+    3,
+    4
+   ],
+   "notice_doi": "10.1007/s00500-026-11252-8"
+  },
+  {
+   "record_id": "70372",
+   "original_doi": "10.1007/s00500-023-09449-2",
+   "nature": "Retraction",
+   "date": [
+    2026,
+    1,
+    27
+   ],
+   "notice_doi": "10.1007/s00500-026-11195-0"
+  },
+  {
+   "record_id": "43405",
+   "original_doi": "10.1177/17448069221106844",
+   "nature": "Retraction",
+   "date": [
+    2023,
+    3,
+    23
+   ],
+   "notice_doi": "10.1177/17448069231155072"
+  },
+  {
+   "record_id": "68902",
+   "original_doi": "10.3892/mmr.2016.6097",
+   "nature": "Retraction",
+   "date": [
+    2025,
+    7,
+    16
+   ],
+   "notice_doi": "10.3892/mmr.2025.13622"
+  },
+  {
+   "record_id": "38194",
+   "original_doi": "10.1159/000494475",
+   "nature": "Expression of concern",
+   "date": [
+    2021,
+    4,
+    1
+   ],
+   "notice_doi": "10.33594/000000430"
+  },
+  {
+   "record_id": "44276",
+   "original_doi": "10.1371/journal.pone.0061107",
+   "nature": "Expression of concern",
+   "date": [
+    2023,
+    1,
+    11
+   ],
+   "notice_doi": "10.1371/journal.pone.0278805"
+  },
+  {
+   "record_id": "28373",
+   "original_doi": "10.1093/gigascience/giz151",
+   "nature": "Expression of concern",
+   "date": [
+    2020,
+    4,
+    29
+   ],
+   "notice_doi": "10.1093/gigascience/giaa040"
+  },
+  {
+   "record_id": "49653",
+   "original_doi": "10.1098/rsob.190286",
+   "nature": "Expression of concern",
+   "date": [
+    2023,
+    8,
+    31
+   ],
+   "notice_doi": "10.1098/rsob.230304"
+  },
+  {
+   "record_id": "42942",
+   "original_doi": "10.1042/bsr20180598",
+   "nature": "Expression of concern",
+   "date": [
+    2022,
+    5,
+    30
+   ],
+   "notice_doi": "10.1042/bsr-2018-0598_eoc"
+  }
+ ],
+ "rows": [
+  {
+   "id": "ret-001",
+   "doi": "10.1002/hsr2.768",
+   "expected": "retraction",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "ret-002",
+   "doi": "10.1016/j.infrared.2014.03.011",
+   "expected": "retraction",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "ret-003",
+   "doi": "10.1021/jp012238v",
+   "expected": "retraction",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "ret-004",
+   "doi": "10.1002/biof.1609",
+   "expected": "retraction",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "ret-005",
+   "doi": "10.1016/s0026-2692(02)00028-9",
+   "expected": "retraction",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "ret-006",
+   "doi": "10.1016/j.memsci.2019.117186",
+   "expected": "retraction",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "ret-007",
+   "doi": "10.1016/j.powtec.2013.12.053",
+   "expected": "retraction",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "ret-008",
+   "doi": "10.1016/j.ssc.2022.114741",
+   "expected": "retraction",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "ret-009",
+   "doi": "10.1002/jcb.26431",
+   "expected": "retraction",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "ret-010",
+   "doi": "10.1002/nme.6523",
+   "expected": "retraction",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "ret-011",
+   "doi": "10.3892/or.2013.2369",
+   "expected": "retraction",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "ret-012",
+   "doi": "10.1007/s00595-014-1096-9",
+   "expected": "retraction",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "ret-013",
+   "doi": "10.1007/s12652-020-02168-8",
+   "expected": "retraction",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "ret-014",
+   "doi": "10.18632/oncotarget.3126",
+   "expected": "retraction",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "ret-015",
+   "doi": "10.1177/1063293x211058450",
+   "expected": "retraction",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "ret-016",
+   "doi": "10.1016/j.psep.2024.07.004",
+   "expected": "retraction",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "ret-017",
+   "doi": "10.1007/s00170-020-05224-x",
+   "expected": "retraction",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "ret-018",
+   "doi": "10.1177/1548512920970288",
+   "expected": "retraction",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "ret-019",
+   "doi": "10.1597/16-006",
+   "expected": "retraction",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "ret-020",
+   "doi": "10.1007/s00500-023-08735-3",
+   "expected": "retraction",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "ret-021",
+   "doi": "10.1007/s00500-023-09449-2",
+   "expected": "retraction",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "ret-022",
+   "doi": "10.1177/17448069221106844",
+   "expected": "retraction",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "ret-023",
+   "doi": "10.3892/mmr.2016.6097",
+   "expected": "retraction",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "eoc-001",
+   "doi": "10.1159/000494475",
+   "expected": "expression_of_concern",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "eoc-002",
+   "doi": "10.1371/journal.pone.0061107",
+   "expected": "expression_of_concern",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "eoc-003",
+   "doi": "10.1093/gigascience/giz151",
+   "expected": "expression_of_concern",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "eoc-004",
+   "doi": "10.1098/rsob.190286",
+   "expected": "expression_of_concern",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "eoc-005",
+   "doi": "10.1042/bsr20180598",
+   "expected": "expression_of_concern",
+   "kind": "retracted",
+   "note": "Crossref update-to record sourced from Retraction Watch"
+  },
+  {
+   "id": "var-001",
+   "doi": "10.1002/HSR2.768",
+   "expected": "retraction",
+   "kind": "written_differently",
+   "note": "The same DOI as ret-001, written another way"
+  },
+  {
+   "id": "var-002",
+   "doi": "https://doi.org/10.1016/j.infrared.2014.03.011",
+   "expected": "retraction",
+   "kind": "written_differently",
+   "note": "The same DOI as ret-002, written another way"
+  },
+  {
+   "id": "var-003",
+   "doi": "doi:10.1021/jp012238v",
+   "expected": "retraction",
+   "kind": "written_differently",
+   "note": "The same DOI as ret-003, written another way"
+  },
+  {
+   "id": "var-004",
+   "doi": " 10.1002/biof.1609 ",
+   "expected": "retraction",
+   "kind": "written_differently",
+   "note": "The same DOI as ret-004, written another way"
+  },
+  {
+   "id": "var-005",
+   "doi": "http://dx.doi.org/10.1016/s0026-2692(02)00028-9",
+   "expected": "retraction",
+   "kind": "written_differently",
+   "note": "The same DOI as ret-005, written another way"
+  },
+  {
+   "id": "var-006",
+   "doi": "10.1016/j.memsci.2019.117186.",
+   "expected": "retraction",
+   "kind": "written_differently",
+   "note": "The same DOI as ret-006, written another way"
+  },
+  {
+   "id": "look-001",
+   "doi": "10.1016/j.powtec.2013.12.057",
+   "expected": "none",
+   "kind": "lookalike",
+   "note": "One character different from a retracted DOI"
+  },
+  {
+   "id": "look-002",
+   "doi": "10.1016/j.ssc.2022.114747",
+   "expected": "none",
+   "kind": "lookalike",
+   "note": "One character different from a retracted DOI"
+  },
+  {
+   "id": "look-003",
+   "doi": "10.1002/jcb.26437",
+   "expected": "none",
+   "kind": "lookalike",
+   "note": "One character different from a retracted DOI"
+  },
+  {
+   "id": "look-004",
+   "doi": "10.1002/nme.6527",
+   "expected": "none",
+   "kind": "lookalike",
+   "note": "One character different from a retracted DOI"
+  },
+  {
+   "id": "look-005",
+   "doi": "10.3892/or.2013.2367",
+   "expected": "none",
+   "kind": "lookalike",
+   "note": "One character different from a retracted DOI"
+  },
+  {
+   "id": "look-006",
+   "doi": "10.1007/s00595-014-1096-7",
+   "expected": "none",
+   "kind": "lookalike",
+   "note": "One character different from a retracted DOI"
+  },
+  {
+   "id": "look-007",
+   "doi": "10.1007/s12652-020-02168-7",
+   "expected": "none",
+   "kind": "lookalike",
+   "note": "One character different from a retracted DOI"
+  },
+  {
+   "id": "look-008",
+   "doi": "10.18632/oncotarget.3127",
+   "expected": "none",
+   "kind": "lookalike",
+   "note": "One character different from a retracted DOI"
+  },
+  {
+   "id": "look-009",
+   "doi": "10.1177/1063293x211058457",
+   "expected": "none",
+   "kind": "lookalike",
+   "note": "One character different from a retracted DOI"
+  },
+  {
+   "id": "look-010",
+   "doi": "10.1016/j.psep.2024.07.007",
+   "expected": "none",
+   "kind": "lookalike",
+   "note": "One character different from a retracted DOI"
+  },
+  {
+   "id": "notice-001",
+   "doi": "10.1007/s00170-023-12363-4",
+   "expected": "none",
+   "kind": "lookalike",
+   "note": "The DOI of the retraction notice itself, which is not a retracted paper"
+  },
+  {
+   "id": "notice-002",
+   "doi": "10.1177/15485129231186854",
+   "expected": "none",
+   "kind": "lookalike",
+   "note": "The DOI of the retraction notice itself, which is not a retracted paper"
+  },
+  {
+   "id": "notice-003",
+   "doi": "10.1597/1545-1569-54.1.e14",
+   "expected": "none",
+   "kind": "lookalike",
+   "note": "The DOI of the retraction notice itself, which is not a retracted paper"
+  },
+  {
+   "id": "notice-004",
+   "doi": "10.1007/s00500-026-11252-8",
+   "expected": "none",
+   "kind": "lookalike",
+   "note": "The DOI of the retraction notice itself, which is not a retracted paper"
+  },
+  {
+   "id": "notice-005",
+   "doi": "10.1007/s00500-026-11195-0",
+   "expected": "none",
+   "kind": "lookalike",
+   "note": "The DOI of the retraction notice itself, which is not a retracted paper"
+  },
+  {
+   "id": "ctl-001",
+   "doi": "10.1038/nature14539",
+   "expected": "none",
+   "kind": "control",
+   "note": "A real paper from citations.json that is not on the list"
+  },
+  {
+   "id": "ctl-002",
+   "doi": "10.1126/science.1225829",
+   "expected": "none",
+   "kind": "control",
+   "note": "A real paper from citations.json that is not on the list"
+  },
+  {
+   "id": "ctl-003",
+   "doi": "10.1056/NEJMoa2034577",
+   "expected": "none",
+   "kind": "control",
+   "note": "A real paper from citations.json that is not on the list"
+  },
+  {
+   "id": "ctl-004",
+   "doi": "10.1038/s41586-021-03819-2",
+   "expected": "none",
+   "kind": "control",
+   "note": "A real paper from citations.json that is not on the list"
+  },
+  {
+   "id": "ctl-005",
+   "doi": "10.1103/PhysRevLett.116.061102",
+   "expected": "none",
+   "kind": "control",
+   "note": "A real paper from citations.json that is not on the list"
+  },
+  {
+   "id": "ctl-006",
+   "doi": "10.1016/S0140-6736(20)30183-5",
+   "expected": "none",
+   "kind": "control",
+   "note": "A real paper from citations.json that is not on the list"
+  },
+  {
+   "id": "ctl-007",
+   "doi": "10.1371/journal.pmed.0020124",
+   "expected": "none",
+   "kind": "control",
+   "note": "A real paper from citations.json that is not on the list"
+  },
+  {
+   "id": "ctl-008",
+   "doi": "10.1126/science.aac4716",
+   "expected": "none",
+   "kind": "control",
+   "note": "A real paper from citations.json that is not on the list"
+  },
+  {
+   "id": "ctl-009",
+   "doi": "10.1145/3065386",
+   "expected": "none",
+   "kind": "control",
+   "note": "A real paper from citations.json that is not on the list"
+  },
+  {
+   "id": "ctl-010",
+   "doi": "10.1109/CVPR.2016.90",
+   "expected": "none",
+   "kind": "control",
+   "note": "A real paper from citations.json that is not on the list"
+  },
+  {
+   "id": "ctl-011",
+   "doi": "10.1038/nature12373",
+   "expected": "none",
+   "kind": "control",
+   "note": "A real paper from citations.json that is not on the list"
+  },
+  {
+   "id": "ctl-012",
+   "doi": "10.1038/171737a0",
+   "expected": "none",
+   "kind": "control",
+   "note": "A real paper from citations.json that is not on the list"
+  },
+  {
+   "id": "ctl-013",
+   "doi": "10.1162/neco.1997.9.8.1735",
+   "expected": "none",
+   "kind": "control",
+   "note": "A real paper from citations.json that is not on the list"
+  },
+  {
+   "id": "ctl-014",
+   "doi": "10.1007/BF00994018",
+   "expected": "none",
+   "kind": "control",
+   "note": "A real paper from citations.json that is not on the list"
+  },
+  {
+   "id": "ctl-015",
+   "doi": "10.1023/A:1010933404324",
+   "expected": "none",
+   "kind": "control",
+   "note": "A real paper from citations.json that is not on the list"
+  },
+  {
+   "id": "ctl-016",
+   "doi": "10.1038/nature16961",
+   "expected": "none",
+   "kind": "control",
+   "note": "A real paper from citations.json that is not on the list"
+  },
+  {
+   "id": "ctl-017",
+   "doi": "10.1126/science.1259855",
+   "expected": "none",
+   "kind": "control",
+   "note": "A real paper from citations.json that is not on the list"
+  },
+  {
+   "id": "ctl-018",
+   "doi": "10.1093/nar/gkv1189",
+   "expected": "none",
+   "kind": "control",
+   "note": "A real paper from citations.json that is not on the list"
+  },
+  {
+   "id": "ctl-019",
+   "doi": "10.1016/j.cell.2011.02.013",
+   "expected": "none",
+   "kind": "control",
+   "note": "A real paper from citations.json that is not on the list"
+  },
+  {
+   "id": "ctl-020",
+   "doi": "10.1186/s13059-014-0550-8",
+   "expected": "none",
+   "kind": "control",
+   "note": "A real paper from citations.json that is not on the list"
+  },
+  {
+   "id": "ctl-021",
+   "doi": "10.1038/nmeth.2089",
+   "expected": "none",
+   "kind": "control",
+   "note": "A real paper from citations.json that is not on the list"
+  },
+  {
+   "id": "ctl-022",
+   "doi": "10.1371/journal.pone.0010068",
+   "expected": "none",
+   "kind": "control",
+   "note": "A real paper from citations.json that is not on the list"
+  },
+  {
+   "id": "ctl-023",
+   "doi": "10.1038/nature10402",
+   "expected": "none",
+   "kind": "control",
+   "note": "A real paper from citations.json that is not on the list"
+  },
+  {
+   "id": "ctl-024",
+   "doi": "10.1126/science.aaa8415",
+   "expected": "none",
+   "kind": "control",
+   "note": "A real paper from citations.json that is not on the list"
+  },
+  {
+   "id": "ctl-025",
+   "doi": "10.1016/0022-2836(81)90087-5",
+   "expected": "none",
+   "kind": "control",
+   "note": "A real paper from citations.json that is not on the list"
+  }
+ ]
+}
