@@ -70,7 +70,7 @@ function footer() {
     <div>
       <p class="footer-title">Notebarn</p>
       <p>Free, offline and open source. No account.</p>
-      <p class="muted">Version ${esc(APP_VERSION)} (pre-release)</p>
+      <p class="muted">Version ${esc(APP_VERSION)}</p>
     </div>
     <nav aria-label="Product"><p class="footer-title">Product</p><ul>
       <li><a href="/download">Download and install</a></li>

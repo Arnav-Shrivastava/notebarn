@@ -2,7 +2,7 @@
 
 **Release builds are not code-signed.** The project has no paid certificate, so Windows and macOS cannot tell who published a download and will warn you the first time. The reasons are in [ADR 0011](docs/adr/0011-unsigned-releases.md). The safest route is to [build it from source](#build-from-source). If you download a release, [check its SHA-256](#check-your-download) before you open it.
 
-> No release has been published yet. Downloads will appear on the [release page](https://github.com/Arnav-Shrivastava/notebarn/releases); until then, build from source.
+> Downloads are on the [release page](https://github.com/Arnav-Shrivastava/notebarn/releases). The Mac download has not been tried by a person.
 
 ## Windows
 

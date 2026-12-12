@@ -21,7 +21,7 @@ export function homePage(pictures) {
     <a class="btn btn-primary" href="/download">Download for Windows or macOS</a>
     <a class="btn" href="${REPO_URL}" rel="noopener">View the source on GitHub</a>
   </div>
-  <p class="fine">Pre-release, version ${esc(APP_VERSION)}. Release builds are not code-signed, so <a href="/download#not-code-signed">read what to expect</a> before you install. Prefer to build it yourself? <a href="/download#build-from-source">Here is how</a>.</p>
+  <p class="fine">Version ${esc(APP_VERSION)}. Release builds are not code-signed, so <a href="/download#not-code-signed">read what to expect</a> before you install. Prefer to build it yourself? <a href="/download#build-from-source">Here is how</a>.</p>
   <div class="hero-shot">${figure(pictures, 'library-overview', { eager: true, caption: false })}</div>
   <ul class="facts">
     <li><strong>Free</strong><span>Nothing to pay, now or later. No ads, no trial.</span></li>

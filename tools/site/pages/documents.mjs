@@ -34,7 +34,7 @@ export function downloadPage(pictures) {
   <div class="os-card"><h2>Build from source</h2><p>The safest option. A program you build yourself opens without a warning.</p>
     <a class="btn" href="#build-from-source">Steps to build it</a></div>
 </div>
-<p class="muted">The buttons open the newest release on GitHub. Notebarn is a pre-release: until the first release is published, that page has no downloads, and the way to run Notebarn is to build it from source.</p>
+<p class="muted">The buttons open the newest release on GitHub. The Windows installer, the portable zip, the Mac disk image and their SHA256SUMS are there. You can also build Notebarn from source.</p>
 
 <div class="callout" role="note" id="not-code-signed">
 <h2 class="flush">Not code-signed</h2>
@@ -95,7 +95,7 @@ export function noticePage() {
 
 <h2 id="warranty">As is, with no warranty</h2>
 <p>Notebarn comes <strong>“as is”, with no warranty of any kind</strong>, to the extent the law allows. That means no promise that it works, that it is free of mistakes or that it suits your purpose. The authors are not liable for loss of data, lost work or any other damage that comes from using it. This is the GPL’s own wording (sections 15 and 16 of the license), in short.</p>
-<p>Notebarn is a pre-release. Keep copies of anything you care about; <a href="/guide/backups">the guide explains backups</a>.</p>
+<p>Notebarn is not actively developed. Keep copies of anything you care about; <a href="/guide/backups">the guide explains backups</a>.</p>
 <p>The reference checks, retraction notices and the pre-submission checklist flag things for you to look at. They are not a certificate that a reference is right or wrong, and AI answers can be wrong. You are responsible for what you publish.</p>
 
 <h2 id="third-party">Third-party software</h2>
