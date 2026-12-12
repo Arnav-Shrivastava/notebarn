@@ -62,6 +62,27 @@ test.describe('Help', () => {
     }
   });
 
+  test('a long article can be reached and scrolled with the keyboard', async ({ page }) => {
+    // Short enough that the first article does not fit.
+    await page.setViewportSize({ width: 1000, height: 500 });
+    await openFresh(page);
+    await page.getByTestId('help-button').click();
+    await page
+      .getByTestId('help-dialog')
+      .getByRole('button', { name: /Open the full guide/ })
+      .click();
+    const article = page.getByTestId('guide-article');
+    expect(await article.evaluate((el) => el.scrollHeight > el.clientHeight)).toBe(true);
+
+    for (let presses = 0; presses < 30; presses += 1) {
+      if (await article.evaluate((el) => el === document.activeElement)) break;
+      await page.keyboard.press('Tab');
+    }
+    await expect(article).toBeFocused();
+    await page.keyboard.press('PageDown');
+    await expect.poll(() => article.evaluate((el) => el.scrollTop)).toBeGreaterThan(0);
+  });
+
   test('Ctrl+/ opens the shortcuts sheet, from the real list, and Esc closes it', async ({
     page,
   }) => {
