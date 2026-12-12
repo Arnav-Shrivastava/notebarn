@@ -82,6 +82,8 @@ pnpm install --frozen-lockfile
 pnpm --filter desktop tauri build
 ```
 
+On Windows, clone into a folder with a short path, such as `C:\src\notebarn`: in a deep folder the C compiler can fail with `error C1056`.
+
 The first build takes a long time and downloads the search model and the OCR engine, each checked against a pinned SHA-256. The result is in `apps/desktop/src-tauri/target/release/bundle/`.
 
 ## Update

@@ -148,6 +148,7 @@ git checkout v&lt;version&gt;          # the release you want
 pnpm install --frozen-lockfile
 pnpm --filter desktop tauri build
 </code></pre>
+<p>On Windows, clone into a folder with a short path, such as <code>C:\src\notebarn</code>: in a deep folder the C compiler can fail with <code>error C1056</code>.</p>
 <p>The first build takes a long time and downloads the search model and the OCR engine, each checked against a pinned SHA-256. The result is in <code>apps/desktop/src-tauri/target/release/bundle/</code>.</p>
 
 <h2 id="update">Update</h2>
