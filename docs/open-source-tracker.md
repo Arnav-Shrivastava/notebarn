@@ -24,7 +24,7 @@ The live tracker for the open-source track (stages O0 to O9), created 2026-12-09
 | O7b | First-run guided tour and in-app help | `feat/first-run-tour` | In progress | 15 |
 | O8 | Privacy page, docs and landing page | `docs/privacy-and-site` | In progress | 17 |
 | O8b | Public repository cutover and hand-off mode | `chore/public-repo-cutover` | In progress | 9 requirements and 6 acceptance rows |
-| O9 | Release-candidate soak, go public, v1.0.0 | In progress | 2026-12-12. Open: the three Blockers in `docs/qa/rc-checklist.md`, which the founder accepted for releasing 1.0.0. | 16 |
+| O9 | Release-candidate soak, go public, v1.0.0 | `phase-9/release-candidate` | In progress | 16 |
 | W | Wrap-up (Step 3): close the open-source track | `docs/open-source-wrap-up` | Not started | 5 |
 
 Counts: 9 stages (O1 to O9) plus O0 and the wrap-up step; every requirement row starts as Not started except O0, which is In progress until the founder merges the O0 pull request and chooses the license.
@@ -298,7 +298,7 @@ Branch: `phase-9/release-candidate`. Status: **In progress**. Does not make the 
 
 | ID | Requirement | Status | Evidence or note |
 |---|---|---|---|
-| **O9** | **Stage** | **Not started** | Does not make the repository public and does not tag v1.0.0 in the agent step. |
+| **O9** | **Stage** | **In progress** | 2026-12-12. Open: the three Blockers in `docs/qa/rc-checklist.md`, which the founder accepted for releasing 1.0.0. |
 | O9-REQ-01 | Build `v1.0.0-rc.1` from main and install it on a clean macOS and a clean Windows profile. | In progress | 2026-12-12. rc.1 was built (locally on Windows 11 and by the Desktop Build workflow) from this branch, not from `main`, which did not have the version yet. **Not done:** no person installed it on a clean Windows or macOS account with INSTALL.md. Automated instead, on clean runners (Windows Server 2025, macOS Apple Silicon and Intel; `tools/rc-smoke.mjs`): install, start, update to rc.2, remove, all passed. |
 | O9-REQ-02 | Run the full end-to-end script in `docs/qa/rc-checklist.md` (install to uninstall, including BYOK AI with the network on and off and an update from rc to a test rc.2); who ran each row, which OS, the result. | In progress | 2026-12-12. `docs/qa/rc-checklist.md`, Claude Code session on Windows 11 and runners: 26 rows; 2 and 3 are Not run (they need a person), 1 and 23 are Partly. |
 | O9-REQ-03 | Final gates with outputs pasted: gitleaks (tree and the history to be published), `cargo audit`, `pnpm audit`, license check, clean-clone test, performance gates, accessibility audit. | In progress | 2026-12-12. Outputs in the pull request. gitleaks 8.30.1: no leaks in the history or the tree. `cargo audit`: no vulnerabilities, 10 allowed warnings. `pnpm audit`: none. License headers and `THIRD_PARTY_LICENSES` current. Clean clone (Windows 11): install, build, checks and unit tests pass (Rust lint needed a shorter build folder). CI: Rust 1,112 passed on Linux and 1,113 on Windows, 0 failed; 543 browser tests passed; accessibility audit 0 violations. **Speed: 11 of 12**; canvas 5,000 cards read 54.3 fps on a runner without a GPU and 55.1 fps on a busy Windows 11 machine (gate 58; 59.7 fps on 2026-12-11 idle). |
