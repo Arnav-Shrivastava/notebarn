@@ -5,6 +5,11 @@ name: Desktop Build
 # build before tagging. It builds them exactly as release.yml does and publishes nothing.
 on:
   workflow_dispatch:
+    inputs:
+      smoke:
+        description: Also install, start, update and remove the build on the runner
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -18,7 +23,7 @@ jobs:
     name: Build Desktop (${{ matrix.platform }})
     runs-on: ${{ matrix.os }}
     # A first Windows build compiles the OCR engine and took over 45 minutes.
-    timeout-minutes: 150
+    timeout-minutes: 180
     strategy:
       fail-fast: false
       matrix:
@@ -53,10 +58,16 @@ jobs:
         if: runner.os == 'macOS'
         run: rustup target add aarch64-apple-darwin x86_64-apple-darwin
 
+      # A compiler header cached from an older runner image does not match the newer SDK.
+      - name: Name the runner image
+        shell: bash
+        run: echo "RUNNER_IMAGE=$ImageOS-$ImageVersion" >> "$GITHUB_ENV"
+
       - name: Rust cache
         uses: swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
         with:
           workspaces: apps/desktop/src-tauri
+          key: ${{ env.RUNNER_IMAGE }}
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
@@ -71,3 +82,68 @@ jobs:
           path: release-out/
           retention-days: 14
           if-no-files-found: error
+
+      # The smoke test needs a release candidate version: it updates to the one after it.
+      - name: Move to the next release candidate
+        if: inputs.smoke
+        run: node tools/rc-smoke.mjs --bump
+
+      - name: Build it, to update to
+        if: inputs.smoke
+        run: node tools/release.mjs build --out release-out-next
+
+      - name: Upload the later build
+        if: inputs.smoke
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v4.6.1
+        with:
+          name: notebarn-next-${{ matrix.platform }}
+          path: release-out-next/
+          retention-days: 14
+          if-no-files-found: error
+
+      - name: Install, start, update and remove
+        if: inputs.smoke
+        run: node tools/rc-smoke.mjs --first release-out --next release-out-next --out smoke
+
+      - name: Upload the smoke report
+        if: always() && inputs.smoke
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v4.6.1
+        with:
+          name: smoke-${{ matrix.platform }}
+          path: smoke/
+          retention-days: 14
+
+  # The disk image is universal; this starts it on an Intel Mac too.
+  smoke-intel:
+    name: Smoke test (Intel Mac)
+    needs: build
+    if: inputs.smoke
+    runs-on: macos-15-intel
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: '.nvmrc'
+
+      - name: Download the builds
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          pattern: notebarn*-macos
+          path: builds
+
+      - name: Install, start, update and remove
+        run: >
+          node tools/rc-smoke.mjs --first builds/notebarn-macos --next builds/notebarn-next-macos
+          --out smoke
+
+      - name: Upload the smoke report
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v4.6.1
+        with:
+          name: smoke-macos-intel
+          path: smoke/
+          retention-days: 14

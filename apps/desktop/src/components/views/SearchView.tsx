@@ -350,7 +350,7 @@ export function SearchView({
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder={t('searchView.search_across_references_pdf_text_highli')}
-            className="w-full rounded-md border border-border bg-background py-2.5 pl-10 pr-24 text-sm text-text-primary placeholder:text-text-tertiary shadow-xs focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
+            className="w-full rounded-md border border-border bg-page py-2.5 pl-10 pr-24 text-sm text-text-primary placeholder:text-text-tertiary shadow-xs focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
           />
           <div className="absolute right-3 flex items-center gap-2">
             {query && (

@@ -133,8 +133,16 @@ export function manifest({ folder, tag, repository = REPOSITORY, date = new Date
   return { version, pub_date: date.toISOString(), platforms };
 }
 
-export function releaseNotes(tag, repository = REPOSITORY) {
+/**
+ * What a release page says: how to install and check a download, then what is in this version, from
+ * `docs/release-notes/v1.2.3.md`. A beta or release candidate shows the notes of the version it
+ * leads to.
+ */
+export function releaseNotes(tag, repository = REPOSITORY, root = ROOT) {
   const link = `https://github.com/${repository}/blob/${tag}/INSTALL.md`;
+  const core = versionOfTag(tag).split('-')[0];
+  const written = join(root, `docs/release-notes/v${core}.md`);
+  const about = existsSync(written) ? [readFileSync(written, 'utf8').replaceAll('\r\n', '\n')] : [];
   return [
     'Notebarn is free and open source. Release builds are not code-signed, so Windows and macOS',
     'will warn you the first time. Read the install steps before you open a download:',
@@ -150,6 +158,7 @@ export function releaseNotes(tag, repository = REPOSITORY) {
     '',
     `    gh attestation verify <file> --repo ${repository}`,
     '',
+    ...about,
   ].join('\n');
 }
 

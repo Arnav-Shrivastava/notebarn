@@ -335,7 +335,7 @@ export function HighlightsView({ onOpenPdf, onOpenItem }: HighlightsViewProps) {
           <select
             value={selectedReferenceId}
             onChange={(e) => setSelectedReferenceId(e.target.value)}
-            className="rounded-md border border-border bg-background px-2.5 py-1.5 text-xs text-text focus:outline-none max-w-[200px] truncate"
+            className="rounded-md border border-border bg-page px-2.5 py-1.5 text-xs text-text-primary focus:outline-none max-w-[200px] truncate"
             aria-label={t('highlightsView.filter_by_item')}
           >
             <option value="all">
@@ -353,7 +353,7 @@ export function HighlightsView({ onOpenPdf, onOpenItem }: HighlightsViewProps) {
             <select
               value={selectedTag}
               onChange={(e) => setSelectedTag(e.target.value)}
-              className="rounded-md border border-border bg-background px-2.5 py-1.5 text-xs text-text focus:outline-none max-w-[150px] truncate"
+              className="rounded-md border border-border bg-page px-2.5 py-1.5 text-xs text-text-primary focus:outline-none max-w-[150px] truncate"
               aria-label={t('highlightsView.filter_by_tag')}
             >
               <option value="all">{t('highlightsView.all_tags')}</option>

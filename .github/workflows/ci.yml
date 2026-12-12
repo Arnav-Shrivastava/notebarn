@@ -31,7 +31,8 @@ jobs:
   quality:
     name: Frontend Quality Checks
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    # The manual run also does the browser tests, which take most of this.
+    timeout-minutes: 60
     steps:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -106,7 +107,7 @@ jobs:
   rust:
     name: Rust Quality Checks
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -145,13 +146,14 @@ jobs:
 
       - name: Run Cargo tests (manual runs only)
         if: github.event_name == 'workflow_dispatch'
-        run: cargo test --locked --manifest-path apps/desktop/src-tauri/Cargo.toml
+        run: cargo test --locked --no-fail-fast --manifest-path apps/desktop/src-tauri/Cargo.toml
 
   rust-windows:
     name: Rust Windows Checks
     runs-on: windows-latest
     if: github.event_name == 'workflow_dispatch'
-    timeout-minutes: 20
+    # A first build compiles the OCR engine and takes longer than the tests do.
+    timeout-minutes: 120
     steps:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -166,4 +168,4 @@ jobs:
           cache-directories: apps/desktop/src-tauri/resources/models
 
       - name: Run Cargo tests
-        run: cargo test --locked --manifest-path apps/desktop/src-tauri/Cargo.toml
+        run: cargo test --locked --no-fail-fast --manifest-path apps/desktop/src-tauri/Cargo.toml

@@ -36,6 +36,7 @@ It needs the Microsoft Edge WebView2 runtime, which is part of Windows 11 and of
 ### When there is no "Run anyway"
 
 - **Smart App Control** (some Windows 11 computers) blocks unsigned programs and offers no way to allow one program. Do not turn it off for Notebarn: you cannot always turn it back on, and it protects the whole computer. Build from source instead, or use another computer.
+- **A Notebarn window with a coloured border** means your antivirus has opened it in a sandbox, to watch what a program it does not know does. Norton 360 on Windows 11 does this for about half a minute at a start, including the restart after you restore a backup or import a library. **Do not work in that window:** what you do in a sandbox may be thrown away. Wait for the ordinary window. If your download matches its SHA-256, your antivirus may let you add an exception for this one program.
 - **Work or school computers** may block unsigned programs by policy. Ask whoever manages the computer.
 - **Antivirus** may flag a program few people have downloaded. Check the SHA-256; if it matches, report the false positive to your antivirus maker rather than switching the antivirus off.
 
@@ -43,9 +44,14 @@ It needs the Microsoft Edge WebView2 runtime, which is part of Windows 11 and of
 
 macOS 10.15 or newer, Apple silicon and Intel (one `.dmg` for both).
 
-**The install steps for macOS are not written yet, because nobody has installed a downloaded build on a Mac.** This page only gives steps that were tried. Until then, [build from source](#build-from-source): a program you build on your own Mac opens without a warning.
+**Nobody has installed a downloaded build on a Mac.** An automated job only checks that the app starts on a GitHub Mac. The steps below are how macOS normally treats an app that is not signed or notarised: **treat them as untested**, and [say what you saw](docs/qa/macos-install-test.md).
 
-If you want to help, [the test sheet](docs/qa/macos-install-test.md) says what to try and record. Never turn Gatekeeper off for your whole Mac to run Notebarn, whatever a page elsewhere tells you.
+1. [Check the download](#check-your-download).
+2. Open the `.dmg` and drag Notebarn to **Applications**.
+3. Open Notebarn. macOS says it cannot check the app. Close that message; do not move the app to the Trash.
+4. **macOS 15 or newer:** open System Settings, **Privacy & Security**, scroll to Security, and click **Open Anyway** beside the line about Notebarn. **macOS 14 or older:** in Applications, hold Control and click Notebarn, choose **Open**, then **Open** again.
+
+You can also [build from source](#build-from-source): a program you build on your own Mac opens without a warning. Never turn Gatekeeper off for your whole Mac to run Notebarn, whatever a page elsewhere tells you.
 
 ## Check your download
 
@@ -80,6 +86,8 @@ git checkout v<version>          # the release you want
 pnpm install --frozen-lockfile
 pnpm --filter desktop tauri build
 ```
+
+On Windows, clone into a folder with a short path, such as `C:\src\notebarn`: in a deep folder the C compiler can fail with `error C1056`.
 
 The first build takes a long time and downloads the search model and the OCR engine, each checked against a pinned SHA-256. The result is in `apps/desktop/src-tauri/target/release/bundle/`.
 

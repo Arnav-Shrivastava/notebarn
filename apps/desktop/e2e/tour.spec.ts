@@ -28,8 +28,11 @@ async function checkLikeAPerson(page: Page) {
   await expect(dialog.getByTestId('verify-finished')).toBeVisible();
   const no = page.getByTestId('offer-no');
   if (await no.isVisible().catch(() => false)) await no.click();
-  await page.keyboard.press('Escape');
-  await expect(dialog).toHaveCount(0);
+  // Escape closes a notice first, if one is up, and the dialog the next time.
+  await expect(async () => {
+    await page.keyboard.press('Escape');
+    await expect(dialog).toHaveCount(0, { timeout: 1000 });
+  }).toPass();
   await page.getByTestId('library-verification-results').click();
 }
 
@@ -62,6 +65,27 @@ test.describe('The tour', () => {
       await page.getByTestId('tour-next').click();
     }
     await expect(page.getByTestId('tour-finished')).toBeVisible();
+  });
+});
+
+test.describe('A finished tour', () => {
+  test.use({ storageState: { cookies: [], origins: [] } });
+
+  test('says "You\'re set" once, not again each time the app opens', async ({ page }) => {
+    test.setTimeout(120000);
+    await firstLaunch(page);
+    await startTour(page);
+    for (let step = 0; step < 7; step += 1) await page.getByTestId('tour-skip-step').click();
+    await page.getByTestId('tour-next').click();
+    const finished = page.getByTestId('tour-finished');
+    await finished.getByRole('button', { name: 'Done' }).click();
+    await expect(finished).toHaveCount(0);
+
+    await page.goto('/');
+    await expect(page.getByTestId('help-button')).toBeVisible();
+    // The card would be back within a moment of the first paint.
+    await page.waitForTimeout(1500);
+    await expect(finished).toHaveCount(0);
   });
 });
 

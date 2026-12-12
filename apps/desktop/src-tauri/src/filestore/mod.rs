@@ -329,12 +329,16 @@ pub fn library_path(library_dir: &Path, relative: &str) -> Result<PathBuf, AppEr
     Ok(library_dir.join(path))
 }
 
+fn is_network_path(stored: &str) -> bool {
+    stored.starts_with("\\") || stored.starts_with("//")
+}
+
 /// A linked file keeps its own place on the computer. Only a document on a local drive is opened: a
 /// network path would send the person's Windows user name and password hash to whoever runs that server, and another
 /// kind of file is not a paper.
 pub(crate) fn linked_path(stored: &str) -> Result<PathBuf, AppError> {
     let path = PathBuf::from(stored);
-    let network = stored.starts_with("\\") || stored.starts_with("//");
+    let network = is_network_path(stored);
     let document = path.extension().and_then(|e| e.to_str()).is_some_and(|e| {
         ["pdf", "epub", "html", "htm"]
             .iter()
@@ -376,7 +380,8 @@ pub fn resolve_attachment_disk_path(
     }
 
     if let Some(ref p) = path_col {
-        return if Path::new(p).is_absolute() {
+        // A Windows network path is not "absolute" to macOS or Linux, and is refused there too.
+        return if is_network_path(p) || Path::new(p).is_absolute() {
             linked_path(p)
         } else {
             library_path(library_dir, p)

@@ -24,7 +24,7 @@ The live tracker for the open-source track (stages O0 to O9), created 2026-12-09
 | O7b | First-run guided tour and in-app help | `feat/first-run-tour` | In progress | 15 |
 | O8 | Privacy page, docs and landing page | `docs/privacy-and-site` | In progress | 17 |
 | O8b | Public repository cutover and hand-off mode | `chore/public-repo-cutover` | In progress | 9 requirements and 6 acceptance rows |
-| O9 | Release-candidate soak, go public, v1.0.0 | `phase-9/release-candidate` | Not started | 16 |
+| O9 | Release-candidate soak, go public, v1.0.0 | `phase-9/release-candidate` | In progress | 16 |
 | W | Wrap-up (Step 3): close the open-source track | `docs/open-source-wrap-up` | Not started | 5 |
 
 Counts: 9 stages (O1 to O9) plus O0 and the wrap-up step; every requirement row starts as Not started except O0, which is In progress until the founder merges the O0 pull request and chooses the license.
@@ -290,26 +290,28 @@ Branch: `chore/public-repo-cutover`. Status: **In progress**. The target is `Arn
 
 **Found while testing this stage, not fixed here (for O9).** The full browser suite on 2026-12-12 (Windows 11): 539 passed, 2 failed, both `e2e/tour-quality.spec.ts` "The tour is accessible" (light and dark): axe reports `scrollable-region-focusable` (serious) on the guide article in the Help window (`data-testid="guide-article"`), so a keyboard user cannot scroll a long article. It fails the same way with the guide text as it was before this stage, so it is on `main` already. It is an accessibility defect (AGENTS.md, non-negotiable 5) and belongs to the O9 accessibility gate.
 
+**Correction to O8b-REQ-02 (found in O9, 2026-12-12).** The history scan was recorded as clean, but gitleaks reports the key ID of the earlier public update key in one commit. It is a public key, not a secret; `.gitleaks.toml` allows that one value, and the history and tree are clean with it.
+
 ## Stage O9: Release-candidate soak, go public, v1.0.0
 
-Branch: `phase-9/release-candidate`. Status: **Not started**. Does not make the repository public and does not tag v1.0.0 in the agent step.
+Branch: `phase-9/release-candidate`. Status: **In progress**. Does not make the repository public and does not tag v1.0.0 in the agent step.
 
 | ID | Requirement | Status | Evidence or note |
 |---|---|---|---|
-| **O9** | **Stage** | **Not started** | Does not make the repository public and does not tag v1.0.0 in the agent step. |
-| O9-REQ-01 | Build `v1.0.0-rc.1` from main and install it on a clean macOS and a clean Windows profile. | Not started |  |
-| O9-REQ-02 | Run the full end-to-end script in `docs/qa/rc-checklist.md` (install to uninstall, including BYOK AI with the network on and off and an update from rc to a test rc.2); who ran each row, which OS, the result. | Not started |  |
-| O9-REQ-03 | Final gates with outputs pasted: gitleaks (tree and the history to be published), `cargo audit`, `pnpm audit`, license check, clean-clone test, performance gates, accessibility audit. | Not started |  |
-| O9-REQ-04 | `CHANGELOG.md` for v1.0.0 and release notes with known limitations and the list of help-wanted features. | Not started |  |
-| O9-REQ-05 | `docs/launch-day.md`: exact order of actions, a rollback plan, who monitors issues and security reports in the first 48 hours. | Not started |  |
-| O9-REQ-06 | Every unresolved item listed as Blocker, Should fix or Known limitation; any Blocker means stop and report. | Not started |  |
-| O9-ACC-01 | Zero Blockers, or the stage reports them and stops. | Not started |  |
-| O9-ACC-02 | All rc-checklist rows filled with real evidence. | Not started |  |
+| **O9** | **Stage** | **In progress** | 2026-12-12. Open: the three Blockers in `docs/qa/rc-checklist.md`, which the founder accepted for releasing 1.0.0. |
+| O9-REQ-01 | Build `v1.0.0-rc.1` from main and install it on a clean macOS and a clean Windows profile. | In progress | 2026-12-12. rc.1 was built (locally on Windows 11 and by the Desktop Build workflow) from this branch, not from `main`, which did not have the version yet. **Not done:** no person installed it on a clean Windows or macOS account with INSTALL.md. Automated instead, on clean runners (Windows Server 2025, macOS Apple Silicon and Intel; `tools/rc-smoke.mjs`): install, start, update to rc.2, remove, all passed. |
+| O9-REQ-02 | Run the full end-to-end script in `docs/qa/rc-checklist.md` (install to uninstall, including BYOK AI with the network on and off and an update from rc to a test rc.2); who ran each row, which OS, the result. | In progress | 2026-12-12. `docs/qa/rc-checklist.md`, Claude Code session on Windows 11 and runners: 26 rows; 2 and 3 are Not run (they need a person), 1 and 23 are Partly. |
+| O9-REQ-03 | Final gates with outputs pasted: gitleaks (tree and the history to be published), `cargo audit`, `pnpm audit`, license check, clean-clone test, performance gates, accessibility audit. | In progress | 2026-12-12. Outputs in the pull request. gitleaks 8.30.1: no leaks in the history or the tree. `cargo audit`: no vulnerabilities, 10 allowed warnings. `pnpm audit`: none. License headers and `THIRD_PARTY_LICENSES` current. Clean clone (Windows 11): install, build, checks and unit tests pass (Rust lint needed a shorter build folder). CI: Rust 1,112 passed on Linux and 1,113 on Windows, 0 failed; 543 browser tests passed; accessibility audit 0 violations. **Speed: 11 of 12**; canvas 5,000 cards read 54.3 fps on a runner without a GPU and 55.1 fps on a busy Windows 11 machine (gate 58; 59.7 fps on 2026-12-11 idle). |
+| O9-REQ-04 | `CHANGELOG.md` for v1.0.0 and release notes with known limitations and the list of help-wanted features. | Verified | 2026-12-12. `CHANGELOG.md` 1.0.0 and `docs/release-notes/v1.0.0.md` (known limitations, help wanted); `release.test.mjs` checks that the written notes reach the release page. |
+| O9-REQ-05 | `docs/launch-day.md`: exact order of actions, a rollback plan, who monitors issues and security reports in the first 48 hours. | Verified | 2026-12-12, dated record (Claude Code session, Windows 11): `docs/launch-day.md` has the order of actions, rollback and the first 48 hours. The repository is already public, which it says. |
+| O9-REQ-06 | Every unresolved item listed as Blocker, Should fix or Known limitation; any Blocker means stop and report. | Verified | 2026-12-12, dated record: `docs/qa/rc-checklist.md`, "Open items": 3 Blockers, the Should fix list and the known limitations. |
+| O9-ACC-01 | Zero Blockers, or the stage reports them and stops. | In progress | **Not met:** 3 Blockers (B1 clean Windows install, B2 clean Mac install, B3 the release workflow never run). Reported; the founder accepted them on 2026-12-12 and chose to release 1.0.0 for Windows and macOS. |
+| O9-ACC-02 | All rc-checklist rows filled with real evidence. | In progress | **Not met:** rows 2 and 3 are Not run. |
 | O9-ACC-03 | The final-gates outputs are in the PR description. | Not started |  |
 | O9-GO-01 | Founder: confirm every secret from `docs/secret-scan-report.md` is rotated. | Not started |  |
 | O9-GO-02 | Founder: make the repository public (or push the fresh-history repository); turn on Dependabot, secret scanning and push protection first. | Not started |  |
 | O9-GO-03 | Founder: create the starter issues from `.github/starter-issues/`. | Not started |  |
-| O9-GO-04 | Founder says `tag it`; the agent creates `v1.0.0` and the GitHub Release with the unsigned installers, checksums and build attestations. | Not started |  |
+| O9-GO-04 | Founder says `tag it`; the agent creates `v1.0.0` and the GitHub Release with the unsigned installers, checksums and build attestations. | In progress | 2026-12-12: the founder asked for 1.0.0 directly, with no test release, for Windows and macOS, once CI passes. |
 | O9-GO-05 | Founder: deploy the site with the download button. | Not started |  |
 | O9-GO-06 | Founder: announce (r/SideProject, then r/PKMS and r/Zotero a few days apart) and be online for the first hours. | Not started |  |
 | O9-GO-07 | Founder: complete `docs/infra-teardown.md` so nothing paid or unused keeps running. | Not started |  |

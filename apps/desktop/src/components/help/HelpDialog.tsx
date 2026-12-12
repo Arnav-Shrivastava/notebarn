@@ -117,10 +117,16 @@ export function HelpDialog({
               </ul>
             </nav>
             <article
+              // A long article scrolls, so the keyboard has to be able to reach it.
+              // biome-ignore lint/a11y/noNoninteractiveTabindex: a scrolling region needs focus
+              tabIndex={0}
+              aria-labelledby="guide-article-title"
               className="min-w-0 flex-1 space-y-4 overflow-y-auto pr-2"
               data-testid="guide-article"
             >
-              <h2 className="text-lg font-semibold text-text-primary">{say(article.titleKey)}</h2>
+              <h2 id="guide-article-title" className="text-lg font-semibold text-text-primary">
+                {say(article.titleKey)}
+              </h2>
               {article.sections.map((section) => (
                 <section
                   key={section.id}
