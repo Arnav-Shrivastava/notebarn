@@ -19,6 +19,10 @@ description = "The ID of the public update key, read out of the pubkey in tauri.
 regexes = ['''^17BC492CC10A5696$''']
 
 [[allowlists]]
+description = "The ID of the earlier public update key, still in the first commit's tauri.conf.json"
+regexes = ['''^E8916F0941ACB205$''']
+
+[[allowlists]]
 description = "Build output and installed packages; they are not committed"
 paths = [
   '''(^|/)node_modules/''',
