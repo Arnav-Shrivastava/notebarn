@@ -29,10 +29,10 @@ The website at [notebarn.in](https://notebarn.in) has [the user guide](https://n
 
 ## Status and honest limitations
 
-**Pre-release (version 0.7.0).** Expect bugs, and keep backups of anything you care about.
+**Release candidate (version 1.0.0-rc.1).** Expect bugs, and keep backups of anything you care about.
 
 - No download yet: for now you build it yourself. Releases will not be code-signed (see below).
-- Tested mainly on Windows 11. **macOS has not been tested with the current code**, and Windows 10 has not been tested ([docs/os-matrix.md](docs/os-matrix.md)).
+- Tested mainly on Windows 11. **On macOS only an automated start, update and removal has run; no person has tried it.** Windows 10 has not been tested ([docs/os-matrix.md](docs/os-matrix.md)).
 - English only. [Translations are welcome](docs/translating.md).
 - No sync between computers and no mobile app.
 - Accessibility is tested automatically and by keyboard; nobody has yet tested it with a screen reader ([docs/accessibility.md](docs/accessibility.md)).
