@@ -60,6 +60,7 @@ export const ALLOWED = [
   ['docs/open-source-tracker.md', 'the tracker names what was descoped, and why'],
   ['docs/license-audit.md', 'names the removed dependencies so the audit is complete'],
   ['docs/secret-scan-report.md', 'names the identifiers that were scanned for'],
+  ['docs/public-export-review.md', 'names the kinds of identifier that were searched for and the hosted-service documents kept as a record'],
   ['packages/guide-content/src/content.test.ts', 'the test that proves the guide never uses these words'],
   ['tools/check-no-paid.mjs', 'this file: it has to spell out every pattern it looks for'],
   ['tools/site/site.test.mjs', 'the test that proves the website check rejects a price, a form and these words'],

@@ -16,7 +16,7 @@ regexes = ['''^fowler2012surface$''']
 
 [[allowlists]]
 description = "The ID of the public update key, read out of the pubkey in tauri.conf.json"
-regexes = ['''^E8916F0941ACB205$''']
+regexes = ['''^17BC492CC10A5696$''']
 
 [[allowlists]]
 description = "Build output and installed packages; they are not committed"
