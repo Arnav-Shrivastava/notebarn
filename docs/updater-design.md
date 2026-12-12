@@ -4,6 +4,10 @@ Designed in stage O4 and built in stage O7 (`apps/desktop/src-tauri/src/update/`
 
 **Release builds are not code-signed** ([ADR 0011](adr/0011-unsigned-releases.md)). The signature below is made with the project's own update key. It says a download is the file the maintainers published for that version; it does not make Windows or macOS recognise anyone.
 
+## Version 1.0: notify only
+
+Because the project has no active maintainer, v1.0 does not install updates itself ([ADR 0012](adr/0012-handoff.md)). `IN_APP_INSTALL` in `update/mod.rs` is `false` and every copy is notify-only: the check, the signature and release-page checks below still run, and the person is told a newer version exists and where to download it. Everything below that talks about installing describes what turning it on again would do. The key is still made, stored and used to sign releases.
+
 ## Rules
 
 1. **Opt-in.** Nothing is checked until the person turns it on, on the first-run screen or in Settings, About. With it off, nothing is sent; "Check now" is disabled too.

@@ -34,7 +34,7 @@ GitHub records which workflow run, from which commit, produced each file of a re
 gh attestation verify <file> --repo Arnav-Shrivastava/notebarn
 ```
 
-This is stronger than the checksum: it cannot be made by editing the release page. It says where the file was built, not that the code in it is good. A release made without Actions has none, and says so in its notes.
+This is stronger than the checksum: it cannot be made by editing the release page. It says where the file was built, not that the code in it is good. A release made without Actions has none, and says so in its notes. **So does a release built while the repository is private:** GitHub refuses attestations for a private repository, so the release workflow skips that step, prints a warning that nothing was attested, and carries on; the same workflow attests once the repository is public. A release candidate from a private repository can be checked with `SHA256SUMS` only.
 
 ## What neither does
 

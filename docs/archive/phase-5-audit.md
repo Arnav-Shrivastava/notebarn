@@ -10,7 +10,7 @@
 - **Read first**: `AGENTS.md`, `docs/02-tech-stack.md`, `docs/03-design-system.md`, `docs/04-roadmap.md`, `docs/spikes/SUMMARY.md`, `docs/spikes/offline-merge.md`, `docs/decisions/0007-hybrid-offline-sync.md`, `docs/release-signing.md`, `docs/ci-and-launch.md`, `docs/db-schema.md`, `docs/phase-3-audit.md`, `docs/phase-3-tracker.md`, `docs/phase-3-retro.md`, `docs/phase-4-audit.md`, `docs/phase-4-tracker.md`, `docs/phase-4-retro.md`. There are no Phase 1 or 2 audit or tracker files.
 - **Output**: `prompts/06-phase-5-accounts-billing.md` (the prompts; renamed from `06-phase-5-sync-accounts-billing.md` on 2026-11-23) and `docs/phase-5-tracker.md` (the tracker).
 
-How to read this file: a statement with a path, a line or a command was checked in the repo on `main` at `archive@03426c5` (archive PR 60 merged). The full schema was rebuilt by applying migrations 1 to 16 to an in-memory SQLite database and reading `pragma table_info` for every table. Version and advisory data were read on 2026-11-22 with `npm view`, `cargo search` and the GitHub advisory database (`gh api /advisories`). A statement marked **not verified** was not run.
+How to read this file: a statement with a path, a line or a command was checked in the repo on `main`. The full schema was rebuilt by applying migrations 1 to 16 to an in-memory SQLite database and reading `pragma table_info` for every table. Version and advisory data were read on 2026-11-22 with `npm view`, `cargo search` and the GitHub advisory database (`gh api /advisories`). A statement marked **not verified** was not run.
 
 ---
 
@@ -429,7 +429,7 @@ Nothing in the outline was weakened: every outline item and all five acceptance 
 
 ## 14. Scope change of 2026-11-23
 
-This audit was written on 2026-11-22 for "Sync, accounts, billing". It is kept as written, as a record of the code at `archive@03426c5` and of what was found. **Do not use its sync sections to plan work.**
+This audit was written on 2026-11-22 for "Sync, accounts, billing". It is kept as written, as a record of the code as it was then and of what was found. **Do not use its sync sections to plan work.**
 
 - **Decisions:** ADR 0009 (no online sync) and ADR 0010 (free offline app; AI is the only paid feature). Plans and numbers: `docs/pricing.md`. Outline: `prompts/07-phases-5-to-9-outline.md`.
 - **No longer applies:** sections 2 and 3 (sync readiness, clock, field clocks, tombstones, uniqueness rules for merging), the sync parts of sections 4 to 6, items 4 to 9 of section 10 (sync protocol, Durable Object, blob sync, desktop sync client, history, E2EE) and the Stage B and C rows of section 11. The facts in them (the RFC 3339 clock, `sync_op` never written, purge hard-deletes) stay true and stay documented in `docs/db-schema.md`; nothing in Phase 5 acts on them.

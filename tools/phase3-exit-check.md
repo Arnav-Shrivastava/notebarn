@@ -24,9 +24,9 @@ Procedure: `editor.spec.ts`, "Performance Benchmark". Budget under 16 ms.
 |---|---|
 | Final run | **5.19 ms** |
 | Earlier runs, this branch | 5.38, 5.40 ms |
-| `main` (`archive@bd4a79f`), three runs | 6.04, 5.13, 5.33 ms |
+| `main`, three runs | 6.04, 5.13, 5.33 ms |
 
-**Met.** **Page open is not met on this machine today.** The same test measures opening the 10,000-word page; budget under 300 ms. This branch: 412 to 449 ms. `main`: 392 to 492 ms. Stage A recorded 257 ms. The test does not enforce the budget, so it passes. `main` is just as slow, so this branch did not cause it; the cause is not known (the dependency bumps merged in archive PR 44 and this machine are the candidates). Open question for the founder.
+**Met.** **Page open is not met on this machine today.** The same test measures opening the 10,000-word page; budget under 300 ms. This branch: 412 to 449 ms. `main`: 392 to 492 ms. Stage A recorded 257 ms. The test does not enforce the budget, so it passes. `main` is just as slow, so this branch did not cause it; the cause is not known (the dependency bumps merged in a pull request and this machine are the candidates). Open question for the founder.
 
 ## 2. 10,000-row database scroll
 

@@ -1,5 +1,7 @@
 # Notebarn
 
+> **Notebarn is not actively developed.** It is released under GPL-3.0-or-later; forks and community maintenance are welcome. Nobody is promised to answer issues, review pull requests or publish releases. Read [GOVERNANCE.md](GOVERNANCE.md) before you rely on it, and [docs/handoff.md](docs/handoff.md) if you want to take it over.
+
 Notebarn is one workspace for what a student or researcher reads, thinks, writes and cites: a reference manager, a PDF reader, a block editor with databases, and a visual canvas. It is a desktop app for Windows and macOS that works offline.
 
 It is **free, open source and has no account**. Nothing is paid and Notebarn runs no server for the app. AI features are optional and use your own OpenAI key. Without a key, AI is off and everything else works.
@@ -35,7 +37,7 @@ The website at [notebarn.in](https://notebarn.in) has [the user guide](https://n
 - No sync between computers and no mobile app.
 - Accessibility is tested automatically and by keyboard; nobody has yet tested it with a screen reader ([docs/accessibility.md](docs/accessibility.md)).
 - AI answers can be wrong. The app shows where each statement came from so you can check it.
-- One maintainer. Replies may take a couple of weeks.
+- No active maintainer. Replies, reviews and new releases are not promised ([GOVERNANCE.md](GOVERNANCE.md)). Version 1.0 does not update itself: look at the release page now and then.
 
 ## Unsigned releases: what to expect
 

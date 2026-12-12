@@ -39,7 +39,7 @@
       "endpoints": [
         "https://github.com/Arnav-Shrivastava/notebarn/releases/latest/download/latest.json"
       ],
-      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEU4OTE2RjA5NDFBQ0IyMDUKUldRRnNxeEJDVytSNkZ2YW5VRTlBVTB2OVJYVTRtSUEvRmhHNW5xeTVjSk9BcjBadXRYTk5UQkgK",
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDE3QkM0OTJDQzEwQTU2OTYKUldTV1ZnckJMRW04RjhWL0FoZ1lFM216STNUVE51bDhBU0FNbkEvbXo2azl3WEhEd1RnVFFsZzAK",
       "requireSignedVersion": true,
       "windows": {
         "installMode": "passive"

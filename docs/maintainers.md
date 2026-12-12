@@ -6,6 +6,8 @@ Settings and routines for whoever looks after the repository. How decisions are 
 
 Turn these on as soon as the repository is public. Several are free only for public repositories.
 
+**By script.** `pnpm repo:settings` reads every setting below from GitHub (it needs the [GitHub CLI](https://cli.github.com), logged in as an administrator of the repository) and prints which are as this page asks. `node tools/repo-settings.mjs --apply` sets the ones that can safely be set by a script: conversation resolution, the rule that protects release tags, Dependabot alerts and security updates, private vulnerability reporting, the read-only workflow token and approval for first-time contributors. It never changes who may merge and never touches a secret. What it cannot decide is listed as "ASK" or "Decide" below. Run it again after any change to the repository's settings, or after the repository changes hands. The last run for this repository is recorded in [the tracker](open-source-tracker.md) (O8b-REQ-05).
+
 ### Branch protection for `main`
 
 Settings, Rules, Rulesets (or Branches), for `main`:
@@ -14,9 +16,13 @@ Settings, Rules, Rulesets (or Branches), for `main`:
 - Require status checks to pass, and require the branch to be up to date. Add the jobs of `.github/workflows/ci.yml` by name after they have run once.
 - Require conversation resolution.
 - **Block force pushes** and block deletion.
-- Do not allow bypassing these rules.
+- Do not allow bypassing these rules. **Decide:** with `enforce_admins` off, the repository owner can merge without review. With it on and "review from Code Owners" required, a sole maintainer cannot merge their own pull request, because nobody else can approve it. While there is one maintainer, the owner may bypass; turn `enforce_admins` on when there is a second code owner.
 
-Protect release tags (`v*`) from deletion and changes too.
+Release tags (`v*`) are protected by a ruleset ("Release tags": no moves, no deletion, administrators may still create them), which the script sets.
+
+### Discussions
+
+Discussions are **off**. Turn them on (Settings, General, Features) only when someone will read them: an unanswered Discussions tab is worse than none. Questions go to issues (blank issues are allowed).
 
 ### Security
 
@@ -30,7 +36,7 @@ Settings, Actions, General:
 
 - Require approval for workflows from first-time contributors.
 - Give the workflow token read access only.
-- Keep secrets in environments that need a maintainer's approval; a pull request from a fork must never get one.
+- Keep secrets in environments that need a maintainer's approval; a pull request from a fork must never get one. The only secrets are the update key and its password, in the `release` environment ([releasing.md](releasing.md)); `gh secret list` must show none at repository level.
 
 Require two-factor authentication for every maintainer.
 
@@ -58,7 +64,7 @@ trufflehog git file://. --no-update --fail
 The public repository starts from a fresh history ([ADR 0010](adr/0010-open-source.md), decision 8). The earlier repository stays private as the archive and is not rewritten.
 
 1. Merge everything meant for the public into `main`, and check that it is clean.
-2. Rename the private repository (for example to `notebarn-archive`), then create a new **empty** repository named `notebarn`. Do not add a README or license on GitHub.
+2. Rename the private repository (for example by adding `-private` to its name), then create a new **empty** repository named `notebarn`. Do not add a README or license on GitHub.
 3. Make the one-commit export. Use your GitHub noreply address (GitHub, Settings, Emails):
 
    ```bash

@@ -21,7 +21,7 @@ Follow [Build it](README.md#build-it) in the README, then run the tests listed t
 ## Pick something to work on
 
 - Issues labelled **good first issue** are small and described. **help wanted** marks larger pieces.
-- **Claim an issue** by commenting that you are taking it. A maintainer assigns it to you. If there is no news for 14 days, it is free again; say so earlier if you stop.
+- **Claim an issue** by commenting that you are taking it. If there is no news for 14 days, it is free for someone else; say so earlier if you stop.
 - For anything larger than a fix, open an issue before you write code, so you do not build something that cannot be merged.
 
 ## Branches and commits
@@ -56,9 +56,9 @@ Do not paste another person's data, a secret or a private security report into a
 
 ## Review
 
-- There is one maintainer at the moment. Expect a first reply within 14 days. A friendly reminder after that is welcome.
+- **There is no active maintainer** ([GOVERNANCE.md](GOVERNANCE.md)). A pull request may wait a long time, or never be reviewed. If you need the change soon, a fork is the faster route. Work on a pull request is not wasted: the next maintainer, or another fork, can build on it.
 - Small pull requests are reviewed sooner. Review may ask for changes, or decline a change that does not fit; you will be told why.
-- A maintainer merges. Please do not force-push once review has started; add commits instead.
+- When there is a maintainer, they merge. Please do not force-push once review has started; add commits instead.
 
 ## Reporting problems
 

@@ -3,6 +3,7 @@
 // The release steps, and the rules the release workflow must keep.
 
 import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -183,4 +184,34 @@ test('macOS builds use the ad-hoc setting, and no certificate setting exists', (
   assert.equal(config.bundle.macOS.signingIdentity, '-');
   assert.equal(config.bundle.windows?.certificateThumbprint, undefined);
   assert.equal(config.bundle.windows?.signCommand, undefined);
+});
+
+test('the update public key is the one the secret scanner is told about, and no private key is tracked', () => {
+  const config = JSON.parse(read('apps/desktop/src-tauri/tauri.conf.json'));
+  const pubkey = Buffer.from(config.plugins.updater.pubkey, 'base64').toString('utf8');
+  assert.match(pubkey, /^untrusted comment: minisign public key: [0-9A-F]{16}\n/);
+  const id = /public key: ([0-9A-F]{16})/.exec(pubkey)[1];
+  assert.match(read('.gitleaks.toml'), new RegExp(`\\^${id}\\$`));
+
+  // A Tauri private key file starts with this text, base64-encoded. No tracked file may.
+  const marker = Buffer.from('untrusted comment: rsign encrypted secret key').toString('base64').slice(0, 40);
+  let tracked = '';
+  try {
+    tracked = execFileSync('git', ['grep', '-l', '-F', marker], { cwd: ROOT, encoding: 'utf8' });
+  } catch (error) {
+    if (error.status !== 1) throw error;
+  }
+  assert.equal(tracked, '');
+});
+
+test('both installer workflows give the pinned toolchain the targets of a universal Mac build', () => {
+  // The toolchain action adds targets to "stable"; cargo builds with the version pinned here.
+  assert.match(read('rust-toolchain.toml'), /channel = "\d+\.\d+\.\d+"/);
+  for (const file of ['.github/workflows/release.yml', '.github/workflows/desktop-build.yml']) {
+    assert.match(
+      read(file),
+      /if: runner\.os == 'macOS'\n\s+run: rustup target add aarch64-apple-darwin x86_64-apple-darwin\n/,
+      file,
+    );
+  }
 });

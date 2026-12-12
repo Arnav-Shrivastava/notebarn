@@ -10,7 +10,7 @@ Windows 10 (1809 or newer) or Windows 11, 64-bit. Pick one of:
 
 | File | What it is |
 |---|---|
-| `Notebarn_<version>_x64-setup.exe` | The installer. Installs for your user only, with a Start menu entry, and can update itself if you turn that on. |
+| `Notebarn_<version>_x64-setup.exe` | The installer. Installs for your user only, with a Start menu entry. It does not update itself: [see Update](#update). |
 | `Notebarn_<version>_x64-portable.zip` | No installer. Extract it and run `notebarn.exe`. It does not update itself, and `notebarn://` links are not registered. |
 
 Both keep your library in `%APPDATA%\Notebarn`, not in the program's folder.
@@ -87,11 +87,9 @@ The first build takes a long time and downloads the search model and the OCR eng
 
 Notebarn does not look for updates unless you turn that on, on the first-run screen or in **Settings, About**. What a check sends is written in [the updater design](docs/updater-design.md#what-a-check-sends).
 
-- **Windows, installed with the installer:** when there is a newer version, Notebarn says so. Click **Install update**. It backs up your library, installs and restarts. If the new version does not start, the old one is put back.
-- **If your antivirus stops the update:** the new installer is a program it has never seen, so it may block or remove it. Notebarn then says it could not start the installer, and nothing changes. Download the new version from the release page, check it, and install it by hand. You do not need to turn your antivirus off.
-- **Windows portable zip, macOS and builds from source:** Notebarn says there is a newer version and links to the release page. Download it, check it, and replace the old copy (macOS: drag the new app over the old one in Applications). Your library stays where it is.
+**Version 1.0 never installs an update itself** ([ADR 0012](docs/adr/0012-handoff.md)). The project is not actively developed, so it does not ask you to trust an update key that nobody may be holding. With checks on, Notebarn only says that a newer version exists and links to the [release page](https://github.com/Arnav-Shrivastava/notebarn/releases); with checks off, you look there yourself. **Look now and then: an old version may have a security problem that nothing in the app will tell you about.**
 
-Updating with checks off works the same way: download from the release page.
+To update, on any system: download the new version from the release page, [check it](#check-your-download), and install it the same way as the first time. On macOS, drag the new app over the old one in Applications; on Windows, run the new installer or replace the portable folder. Your library stays where it is, and Notebarn backs it up before a newer version changes its format.
 
 **Do not go back to an older version** on a library a newer one has opened. The older version will say the library is newer and refuse to open it, to protect your data. Restore a backup from before the update if you must.
 

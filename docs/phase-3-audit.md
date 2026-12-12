@@ -9,7 +9,7 @@
 
 ## 1. Executive Summary
 
-Phase 2 (Library and Reader) has concluded with the merging of archive PR 34 (`phase-2/duplicates-wrap`), delivering a full-fidelity reference manager, metadata resolvers, virtualized table UI, multi-format import/export, content-addressed PDF pipeline with PDFium extraction and Tesseract OCR, pdf.js reader with W3C TextQuote anchored highlights, unified FTS5 search, browser extension connector, and duplicate detection/merge.
+Phase 2 (Library and Reader) has concluded with the merging of `phase-2/duplicates-wrap`, delivering a full-fidelity reference manager, metadata resolvers, virtualized table UI, multi-format import/export, content-addressed PDF pipeline with PDFium extraction and Tesseract OCR, pdf.js reader with W3C TextQuote anchored highlights, unified FTS5 search, browser extension connector, and duplicate detection/merge.
 
 Before Phase 3 execution begins, this audit establishes the baseline facts of the repository, records every discrepancy in the original Phase 3 prompt suite (`prompts/03-phase-3-editor-databases.md`), outlines the exact migration plan for transforming the Phase 2 library into a built-in database (Prompt 3.7), and presents the reconciled prompts grouped into five logical stages (A through E).
 

@@ -82,6 +82,12 @@ jobs:
         with:
           targets: ${{ matrix.rust-targets }}
 
+      # The targets above go to "stable", but rust-toolchain.toml pins another version, which cargo
+      # uses here. A universal Mac build needs both targets on that one.
+      - name: Add the Mac targets to the pinned toolchain
+        if: runner.os == 'macOS'
+        run: rustup target add aarch64-apple-darwin x86_64-apple-darwin
+
       # No cache: a release is built from the tagged source and the pinned downloads only.
       - name: Install dependencies
         run: pnpm install --frozen-lockfile

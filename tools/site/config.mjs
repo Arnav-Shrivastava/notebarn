@@ -6,14 +6,15 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { REPO_URL } from '../repository.mjs';
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 /** The folder Cloudflare Pages publishes. Generated pages and the hand-kept files live together. */
 export const SITE_DIR = path.join(ROOT, 'apps', 'landing');
 
 export const SITE_URL = 'https://notebarn.in';
-/** Where the code lives. The same address is used in README.md and INSTALL.md. */
-export const REPO_URL = 'https://github.com/Arnav-Shrivastava/notebarn';
+
+export { REPO_URL };
 export const RELEASES_LATEST_URL = `${REPO_URL}/releases/latest`;
 /** The security address is handled by Cloudflare Email Routing (inbound only). */
 export const SECURITY_EMAIL = 'security@notebarn.in';

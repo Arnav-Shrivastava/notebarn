@@ -5,6 +5,7 @@ description = "Notebarn desktop app"
 authors = ["The Notebarn contributors"]
 license = "GPL-3.0-or-later"
 repository = "https://github.com/Arnav-Shrivastava/notebarn"
+homepage = "https://notebarn.in"
 edition = "2021"
 rust-version = "1.90"
 

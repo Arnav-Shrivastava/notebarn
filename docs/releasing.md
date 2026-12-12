@@ -18,7 +18,7 @@ The model, OCR sources and every action are pinned by SHA-256 or commit.
 
 ## Set up once
 
-Do this in the **public** repository, never in a fork.
+Do this in the **public** repository, never in a fork. **Done for `Arnav-Shrivastava/notebarn` on 2026-12-12** (steps 1 and 2); step 3 and the backup below are the maintainer's.
 
 1. **The update key.** Make it on your own computer, outside any repository, with a long random password:
 
@@ -26,19 +26,31 @@ Do this in the **public** repository, never in a fork.
    pnpm --filter desktop exec tauri signer generate -w <private folder>/update.key
    ```
 
-   The public half (`update.key.pub`) goes in `plugins.updater.pubkey` in `tauri.conf.json`. Keep the private half and its password in a private backup that is not on this computer. If they are lost or leaked, see [the updater design](updater-design.md#if-the-update-key-is-lost-or-stolen).
+   The public half (`update.key.pub`) goes in `plugins.updater.pubkey` in `tauri.conf.json`, and its 16-character key ID goes in `.gitleaks.toml` (a test checks that the two agree, and that no tracked file holds a private key). The current key's ID is `17BC492CC10A5696`. Nothing was ever released with an earlier key. Never print the private half or paste it anywhere. If it is lost or leaked, see [the updater design](updater-design.md#if-the-update-key-is-lost-or-stolen).
 
-2. **The `release` environment** (Settings, Environments): add yourself as a required reviewer and limit it to `v*` tags. Then add the two secrets to the environment, not to the repository:
+2. **The `release` environment** (Settings, Environments), already made with a required reviewer and a deployment rule that allows only `v*` **tags**. Because GitHub cannot limit a tag to one branch, the workflow's first job also fails a tag whose commit is not on `main`. The key and its password are secrets of that environment, not of the repository:
 
    ```sh
    gh secret set TAURI_SIGNING_PRIVATE_KEY --env release < <private folder>/update.key
    gh secret set TAURI_SIGNING_PRIVATE_KEY_PASSWORD --env release < <private folder>/update.key.password
    ```
 
+   `gh secret list` (no `--env`) must list nothing: no secret belongs at repository level. With one maintainer, the reviewer is also the person who tagged. That means "required reviewer" is a pause before the key is used, not a second pair of eyes; add a second maintainer to the list when there is one.
+
 3. **Protect the tags** (Settings, Rules): only maintainers can create `v*` tags.
 4. Leave **immutable releases off**: the beta channel replaces one file in the `update-beta` release.
 
 A pull request, from a fork or from a branch, runs neither `release.yml` nor anything that can read these secrets. `pnpm check:release` fails if the workflow's triggers or the secrets' reach change.
+
+### Back up the update key (once, today)
+
+The key exists in two places now: the release environment (where nobody can read it back) and the folder where it was made. If the folder is lost before it is backed up, the only way to ship an update that installed apps accept is lost with it. Do this, in order:
+
+1. Copy `update.key` and `update.key.password` into one encrypted archive, for example a 7-Zip `.7z` with AES-256 or a VeraCrypt container. The archive passphrase is a third, different secret: put it in your password manager and write it on paper.
+2. Put the archive on two offline media (for example two USB drives) kept in two different places. Do not put it in cloud storage that syncs from your computer, and do not email it.
+3. Test the restore: open the archive on another day, sign a small test file with `tauri signer sign`, and check that the key ID in the signature starts the same way as the public key's (`17BC492CC10A5696`). Then delete the test file.
+4. Only after step 3 works, delete the plain folder from this computer (and empty the recycle bin).
+5. Write down who knows the passphrase and where the media are, in a place your successor will find ([handoff.md](handoff.md)).
 
 ## Cut a release
 
@@ -81,7 +93,7 @@ node tools/release.mjs publish --tag v1.2.3 --dry-run   # shows the gh commands
 node tools/release.mjs publish --tag v1.2.3
 ```
 
-`publish` needs the [GitHub CLI](https://cli.github.com), authenticated with `gh auth login`. A release made this way has **no build attestation**: say so in its notes.
+`publish` needs the [GitHub CLI](https://cli.github.com), authenticated with `gh auth login`. A release made this way has **no build attestation**: say so in its notes. The same is true of a release built by Actions while the repository is private: the workflow skips the attestation step with a warning (it checks `github.event.repository.visibility`) and still publishes, and attests every release after the repository is public.
 
 ## Rebuild and compare
 

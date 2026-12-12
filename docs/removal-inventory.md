@@ -1,6 +1,6 @@
 # Removal inventory (stage O1)
 
-Written 2026-12-09 on branch `feat/oss-remove-paid`, **before** anything was deleted, from `main` at `archive@a6a546c` (tags `backup/before-remove-paid` and `archive/hosted-api` both point there). Decision: `docs/adr/0010-open-source.md`. Nothing is paid, Notebarn runs no server for the app, AI is bring-your-own-key (BYOK) only.
+Written 2026-12-09 on branch `feat/oss-remove-paid`, **before** anything was deleted, from `main` (tags `backup/before-remove-paid` and `archive/hosted-api` both point there). Decision: `docs/adr/0010-open-source.md`. Nothing is paid, Notebarn runs no server for the app, AI is bring-your-own-key (BYOK) only.
 
 Every row is **Remove**, **Keep** (with the reason) or **Change** (with what changes). The status column is filled in as the work lands; the final state is checked by `tools/check-no-paid.mjs` (stage O1, requirement 7) and recorded in `docs/open-source-tracker.md`.
 
