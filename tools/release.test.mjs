@@ -203,3 +203,15 @@ test('the update public key is the one the secret scanner is told about, and no 
   }
   assert.equal(tracked, '');
 });
+
+test('both installer workflows give the pinned toolchain the targets of a universal Mac build', () => {
+  // The toolchain action adds targets to "stable"; cargo builds with the version pinned here.
+  assert.match(read('rust-toolchain.toml'), /channel = "\d+\.\d+\.\d+"/);
+  for (const file of ['.github/workflows/release.yml', '.github/workflows/desktop-build.yml']) {
+    assert.match(
+      read(file),
+      /if: runner\.os == 'macOS'\n\s+run: rustup target add aarch64-apple-darwin x86_64-apple-darwin\n/,
+      file,
+    );
+  }
+});
