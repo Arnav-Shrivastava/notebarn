@@ -123,6 +123,18 @@ async function windows(proxyUrl) {
     HTTP_PROXY: proxyUrl,
     WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS: '--remote-debugging-port=9333',
   };
+  // The runner is an administrator, and there WebView2 may only take this from the machine.
+  run('reg', [
+    'add',
+    'HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\WebView2\\AdditionalBrowserArguments',
+    '/v',
+    'notebarn.exe',
+    '/t',
+    'REG_SZ',
+    '/d',
+    '--remote-debugging-port=9333',
+    '/f',
+  ]);
   const installed = join(process.env.LOCALAPPDATA, 'Notebarn');
   const exe = join(installed, 'notebarn.exe');
   const library = join(process.env.APPDATA, 'Notebarn');
@@ -134,7 +146,16 @@ async function windows(proxyUrl) {
       await sleep(1000);
       browser = await chromium.connectOverCDP('http://127.0.0.1:9333').catch(() => null);
     }
-    if (!browser) throw new Error(`The app did not answer: ${app.output}`);
+    if (!browser) {
+      const views = run('powershell', [
+        '-NoProfile',
+        '-Command',
+        "@(Get-CimInstance Win32_Process -Filter \"Name='msedgewebview2.exe'\").CommandLine",
+      ]).stdout;
+      say(`web view processes: ${views.slice(0, 1500) || 'none'}`);
+      say(`library made: ${existsSync(join(library, 'notebarn.db'))}`);
+      throw new Error(`The app did not answer (exit code ${app.exitCode}) ${app.output}`);
+    }
     let page;
     for (let i = 0; i < 40 && !page; i += 1) {
       // The hidden quick-capture window is a page too.
