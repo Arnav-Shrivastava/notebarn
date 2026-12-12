@@ -286,6 +286,8 @@ Branch: `chore/public-repo-cutover`. Status: **In progress**. The target is `Arn
 | O8b-ACC-05 | README, GOVERNANCE.md, SECURITY.md and docs/handoff.md match the maintenance mode chosen in ADR 0012. | Verified | `pnpm check:handoff` (6 tests): the README banner is the required sentence with the license read from `LICENSE`; ADR 0012 records B and the Rust constant is `false`; GOVERNANCE says there is no active maintainer, how to become one and what happens to unmaintained pull requests; SECURITY promises no time; CONTRIBUTING promises no review time; `docs/handoff.md` names all 8 assets, a transfer procedure and the survival setup, and holds no key-like string. |
 | O8b-ACC-06 | The website deploys from the new repository and the old connection is disconnected. | In progress | See O8b-REQ-07: shown by the deployment list and the live site; the Git settings page still has to be confirmed by the maintainer. |
 
+**Found while testing this stage, not fixed here (for O9).** The full browser suite on 2026-12-12 (Windows 11): 539 passed, 2 failed, both `e2e/tour-quality.spec.ts` "The tour is accessible" (light and dark): axe reports `scrollable-region-focusable` (serious) on the guide article in the Help window (`data-testid="guide-article"`), so a keyboard user cannot scroll a long article. It fails the same way with the guide text as it was before this stage, so it is on `main` already. It is an accessibility defect (AGENTS.md, non-negotiable 5) and belongs to the O9 accessibility gate.
+
 ## Stage O9: Release-candidate soak, go public, v1.0.0
 
 Branch: `phase-9/release-candidate`. Status: **Not started**. Does not make the repository public and does not tag v1.0.0 in the agent step.
