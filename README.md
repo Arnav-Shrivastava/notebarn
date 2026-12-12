@@ -1,6 +1,6 @@
 # Notebarn
 
-> **Notebarn is not actively developed.** It is released under GPL-3.0-or-later; forks and community maintenance are welcome. Nobody is promised to answer issues, review pull requests or publish releases. Read [GOVERNANCE.md](GOVERNANCE.md) before you rely on it, and [docs/handoff.md](docs/handoff.md) if you want to take it over.
+> **Notebarn is not actively developed.** It is released under GPL-3.0-or-later; forks and community maintenance are welcome. The repository is archived: nobody reads reports, reviews changes or publishes releases. Read [GOVERNANCE.md](GOVERNANCE.md) before you rely on it, and [docs/handoff.md](docs/handoff.md) if you want to take it over.
 
 Notebarn is one workspace for what a student or researcher reads, thinks, writes and cites: a reference manager, a PDF reader, a block editor with databases, and a visual canvas. It is a desktop app for Windows and macOS that works offline.
 
@@ -127,7 +127,7 @@ Start with [docs/01-product-context.md](docs/01-product-context.md) and [docs/02
 
 ## Contributing
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md). Be kind: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). Report security problems privately: [SECURITY.md](SECURITY.md) (security@notebarn.in). Who decides what: [GOVERNANCE.md](GOVERNANCE.md).
+Read [CONTRIBUTING.md](CONTRIBUTING.md). Be kind: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). There is no security contact: [SECURITY.md](SECURITY.md). Who decides what: [GOVERNANCE.md](GOVERNANCE.md).
 
 ## License
 

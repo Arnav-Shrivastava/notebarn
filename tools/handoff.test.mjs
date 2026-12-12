@@ -23,23 +23,24 @@ test('ADR 0012 records option B and the code agrees with it', () => {
   assert.match(read('INSTALL.md'), /Version 1\.0 never installs an update itself/);
 });
 
-test('GOVERNANCE.md says there is no active maintainer, how to become one and what happens to pull requests', () => {
+test('GOVERNANCE.md says there is no active maintainer and that the way on is a fork', () => {
   const governance = read('GOVERNANCE.md');
   assert.match(governance, /no active maintainer/i);
-  assert.match(governance, /## Becoming a maintainer/);
-  assert.match(governance, /Maintainer request/);
-  assert.match(governance, /## Unmaintained pull requests/);
+  assert.match(governance, /repository is archived/i);
+  assert.match(governance, /## Carrying it on/);
   assert.doesNotMatch(governance, /within \d+ days/i);
 });
 
-test('SECURITY.md promises no response time and names both routes', () => {
+test('SECURITY.md says nobody reads reports and gives no address', () => {
   const security = read('SECURITY.md');
-  assert.match(security, /best effort/i);
-  assert.match(security, /no promised time/i);
-  assert.match(security, /Report a vulnerability/);
-  assert.match(security, /security@notebarn\.in/);
-  assert.doesNotMatch(security, /\|\s*Within\s*\|/);
-  assert.doesNotMatch(security, /we aim for/i);
+  assert.match(security, /Nobody reads security reports/);
+  assert.doesNotMatch(security, /@notebarn\.in|Report a vulnerability/);
+});
+
+test('no page that people read gives a security or contact address', () => {
+  for (const file of ['README.md', 'SECURITY.md', 'CODE_OF_CONDUCT.md', 'TRADEMARK.md', 'docs/handoff.md']) {
+    assert.doesNotMatch(read(file), /(security|hello)@notebarn/, file);
+  }
 });
 
 test('CONTRIBUTING.md does not promise a review time', () => {

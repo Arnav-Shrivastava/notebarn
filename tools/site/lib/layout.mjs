@@ -9,9 +9,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {
   APP_VERSION,
-  CONTACT_EMAIL,
   REPO_URL,
-  SECURITY_EMAIL,
   SITE_DIR,
   SITE_URL,
   SUPPORT_URL,
@@ -84,11 +82,10 @@ function footer() {
       <li><a href="${REPO_URL}/blob/main/GOVERNANCE.md" rel="noopener">Governance</a></li>
       ${support}
     </ul></nav>
-    <nav aria-label="Legal and contact"><p class="footer-title">Legal and contact</p><ul>
+    <nav aria-label="Legal"><p class="footer-title">Legal</p><ul>
       <li><a href="/privacy">Privacy</a></li>
       <li><a href="/notice">Software notice</a></li>
-      <li><a href="/security">Report a security problem</a></li>
-      <li><a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a></li>
+      <li><a href="/security">Security</a></li>
     </ul></nav>
   </div>
   <div class="page-container footer-base"><p>&copy; 2026 The Notebarn contributors. Notebarn is free software under the GNU GPL, version 3 or later, with no warranty.</p></div>
@@ -152,5 +149,3 @@ ${footer()}
 </html>
 `;
 }
-
-export { SECURITY_EMAIL };

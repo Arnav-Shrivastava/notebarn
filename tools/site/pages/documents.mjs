@@ -6,7 +6,7 @@
 // the third-party notices). Each reads the file when the site is built, so the page and the file
 // say the same thing.
 
-import { CONTACT_EMAIL, RELEASES_LATEST_URL, REPO_URL, SECURITY_EMAIL } from '../config.mjs';
+import { RELEASES_LATEST_URL, REPO_URL } from '../config.mjs';
 import { versionLine } from '../lib/chrome.mjs';
 import { figure } from '../lib/figure.mjs';
 import { page } from '../lib/layout.mjs';
@@ -67,8 +67,7 @@ ${versionLine()}
 export function securityPage() {
   const text = readWithoutTitle('SECURITY.md');
   const body = `<main id="main" class="page-container"><article class="doc"><div class="prose-measure">
-<h1>Report a security problem</h1>
-<p class="lead">Write to <a href="mailto:${SECURITY_EMAIL}">${SECURITY_EMAIL}</a>. It forwards to the maintainer, and nobody can send mail from it.</p>
+<h1>Security</h1>
 ${md(text, 0)}
 ${versionLine()}
 </div></article></main>`;
@@ -76,8 +75,8 @@ ${versionLine()}
     path: '/security',
     html: page({
       path: '/security',
-      title: 'Report a security problem',
-      description: 'How to report a security problem in Notebarn privately, what happens next and what is in scope.',
+      title: 'Security',
+      description: 'Notebarn is not maintained: there is no security contact. Where to read how the app protects your data.',
       body,
     }),
   };
@@ -105,8 +104,6 @@ export function noticePage() {
 <h2 id="trademark">Name and logo (trademark policy)</h2>
 ${trademark}
 
-<h2 id="contact">Contact</h2>
-<p>Questions about this notice: <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>. Security problems: <a href="/security">report them privately</a>.</p>
 ${versionLine()}
 </div></article></main>`;
   return {

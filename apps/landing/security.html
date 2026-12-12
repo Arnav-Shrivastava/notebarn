@@ -6,15 +6,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Report a security problem · Notebarn</title>
-<meta name="description" content="How to report a security problem in Notebarn privately, what happens next and what is in scope.">
+<title>Security · Notebarn</title>
+<meta name="description" content="Notebarn is not maintained: there is no security contact. Where to read how the app protects your data.">
 <link rel="canonical" href="https://notebarn.in/security">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#191918">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Notebarn">
-<meta property="og:title" content="Report a security problem · Notebarn">
-<meta property="og:description" content="How to report a security problem in Notebarn privately, what happens next and what is in scope.">
+<meta property="og:title" content="Security · Notebarn">
+<meta property="og:description" content="Notebarn is not maintained: there is no security contact. Where to read how the app protects your data.">
 <meta property="og:url" content="https://notebarn.in/security">
 <meta property="og:image" content="https://notebarn.in/assets/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -47,28 +47,15 @@
   </div>
 </header>
 <main id="main" class="page-container"><article class="doc"><div class="prose-measure">
-<h1>Report a security problem</h1>
-<p class="lead">Write to <a href="mailto:security@notebarn.in">security@notebarn.in</a>. It forwards to the maintainer, and nobody can send mail from it.</p>
-<p><strong>Notebarn is not actively developed and nobody is on call.</strong> Read this before you report, so that your expectations match what can really be done (<a href="https://github.com/Arnav-Shrivastava/notebarn/blob/main/GOVERNANCE.md" rel="noopener">GOVERNANCE.md</a>, <a href="https://github.com/Arnav-Shrivastava/notebarn/blob/main/docs/adr/0012-handoff.md" rel="noopener">ADR 0012</a>).</p>
-<h2 id="reporting-a-vulnerability">Reporting a vulnerability</h2>
-<p><strong>Please do not open a public issue for a security problem.</strong> Report it privately, in either way:</p>
+<h1>Security</h1>
+<p><strong>Nobody reads security reports.</strong> Notebarn is not maintained and its repository is archived. There is no address to write to, nobody is on call and nothing will be fixed (<a href="https://github.com/Arnav-Shrivastava/notebarn/blob/main/GOVERNANCE.md" rel="noopener">GOVERNANCE.md</a>, <a href="https://github.com/Arnav-Shrivastava/notebarn/blob/main/docs/adr/0012-handoff.md" rel="noopener">ADR 0012</a>).</p>
+<h2 id="if-you-find-a-problem">If you find a problem</h2>
 <ul>
-<li>On GitHub, open the repository&#39;s <strong>Security</strong> tab and choose <strong>Report a vulnerability</strong>. This is private to the maintainers and is the better route: it stays with the repository if it changes hands.</li>
-<li>Email <strong><a href="mailto:security@notebarn.in">security@notebarn.in</a></strong>. It is a forwarding address (Cloudflare Email Routing, inbound only) that reaches the owner of the repository; nobody can send mail from it. It works only while the website&#39;s domain is paid for (<a href="https://github.com/Arnav-Shrivastava/notebarn/blob/main/docs/handoff.md" rel="noopener">docs/handoff.md</a>).</li>
-</ul>
-<p>Please include what an attacker could do, the steps or a file that shows it, the Notebarn version and your operating system. Do not send your own library, your API key or other people&#39;s data. A small made-up example is best.</p>
-<h2 id="what-to-expect">What to expect</h2>
-<ul>
-<li><strong>This is best effort.</strong> A report may be read within days, or not for weeks or months. There is <strong>no promised time</strong> to reply, to fix, or to release, because nobody can keep such a promise.</li>
-<li><strong>A fix may never come.</strong> If no maintainer is active, the answer to a real problem may be only a published warning.</li>
-<li><strong>If you hear nothing for 30 days,</strong> you may publish what you found, so that people can protect themselves. Please give notice in the report that you will, say what users should do, and do not publish other people&#39;s data. We would rather have a late report than a public one with no warning, and a published problem than a hidden one.</li>
-<li>We will credit you unless you prefer not. There is no paid bug bounty.</li>
+<li>Fix it in a fork, if you keep one.</li>
+<li>Warn people who may be affected, and say what they should do. A small made-up example is best: do not publish your own library, your API key or other people&#39;s data.</li>
 </ul>
 <h2 id="supported-versions">Supported versions</h2>
-<p>There is no supported version. If a maintainer is active, a fix goes into the next release only. Version 1.0 does not update itself, so people have to look at the <a href="https://github.com/Arnav-Shrivastava/notebarn/releases" rel="noopener">release page</a> for newer versions (<a href="https://github.com/Arnav-Shrivastava/notebarn/blob/main/INSTALL.md#update" rel="noopener">INSTALL.md</a>).</p>
-<h2 id="scope">Scope</h2>
-<p>In scope: the desktop app, the browser extension and its local connection to the app, the files the app reads (PDFs, imports, export files, citation styles) and the way releases are built and published.</p>
-<p>Out of scope: problems that need an attacker who already runs programs as you on your computer; the third-party services you choose to use (report those to them); and the static website, unless it can be used to give someone a tampered download.</p>
+<p>There is no supported version. Version 1.0 never updates itself, and 1.0.0 is the last release of this repository.</p>
 <h2 id="how-notebarn-is-designed">How Notebarn is designed</h2>
 <p><a href="https://github.com/Arnav-Shrivastava/notebarn/blob/main/docs/security.md" rel="noopener">docs/security.md</a> says what is stored where and what leaves your computer. <a href="https://github.com/Arnav-Shrivastava/notebarn/blob/main/docs/threat-model.md" rel="noopener">docs/threat-model.md</a> lists the threats and how each is handled.</p>
 
@@ -93,11 +80,10 @@
       <li><a href="https://github.com/Arnav-Shrivastava/notebarn/blob/main/GOVERNANCE.md" rel="noopener">Governance</a></li>
       
     </ul></nav>
-    <nav aria-label="Legal and contact"><p class="footer-title">Legal and contact</p><ul>
+    <nav aria-label="Legal"><p class="footer-title">Legal</p><ul>
       <li><a href="/privacy">Privacy</a></li>
       <li><a href="/notice">Software notice</a></li>
-      <li><a href="/security">Report a security problem</a></li>
-      <li><a href="mailto:hello@notebarn.in">hello@notebarn.in</a></li>
+      <li><a href="/security">Security</a></li>
     </ul></nav>
   </div>
   <div class="page-container footer-base"><p>&copy; 2026 The Notebarn contributors. Notebarn is free software under the GNU GPL, version 3 or later, with no warranty.</p></div>

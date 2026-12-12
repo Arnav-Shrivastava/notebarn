@@ -294,6 +294,8 @@ Branch: `chore/public-repo-cutover`. Status: **In progress**. The target is `Arn
 
 **Change after 1.0.0 (2026-12-12, founder's request).** The website's "Edit this page on GitHub" and "Report a problem with this page" links are removed, because nobody maintains the project. The "last updated for" line stays.
 
+**Change after 1.0.0 (2026-12-12, founder's decision).** The founder is archiving the repository and will not read mail to the project, so the `security@` and `hello@` addresses are removed from the documents, the website and the guide. This undoes what O8-REQ-05 asked for; `SECURITY.md` and `/security` now say that nobody reads reports.
+
 ## Stage O9: Release-candidate soak, go public, v1.0.0
 
 Branch: `phase-9/release-candidate`. Status: **In progress**. Does not make the repository public and does not tag v1.0.0 in the agent step.

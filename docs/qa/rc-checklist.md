@@ -76,7 +76,7 @@ The founder asked for the release and approved the `release` environment. The re
 | AI with a real key was not run on this candidate | Row 23 |
 | The update key backup is not made or tested | [releasing.md](../releasing.md#back-up-the-update-key-once-today). A loss is recoverable but awkward (ADR 0012) |
 | The secrets rotation list of the private repository is not confirmed done | Tracker O9-GO-01 |
-| `security@notebarn.in` has no dated test message | SECURITY.md names it |
+| ~~`security@notebarn.in` has no dated test message~~ | **Closed 2026-12-12:** the address is removed; there is no security contact |
 | The guide's screenshots say 0.7.0 (`pnpm check:guide-images` fails) | Retake them once the version is 1.0.0 |
 | One open Dependabot alert (`glib`, Linux only, not shipped) | Dismiss it with that reason |
 | INSTALL.md says the SmartScreen steps were not checked on a clean profile | Remove the note after B1 |

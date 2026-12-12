@@ -17,7 +17,7 @@ For the person who has to deploy or roll back, the [maintainer checklist](#maint
 | Environment variables | none, in production or in preview |
 | Analytics | none (web analytics is off) |
 | Preview deployments | on, for every branch of the connected repository; a comment is added to pull requests |
-| Email | Cloudflare Email Routing on `notebarn.in`, inbound only. The rule `hello@` exists. `security@` is [still to be created](#security-address) |
+| Email | Cloudflare Email Routing on `notebarn.in`, inbound only. Only `unpaywall@` is still needed |
 | Workers, routes, queues, databases | none for Notebarn. The account has one Worker that is not part of this project and is not touched here |
 
 Nothing in the repository holds a Cloudflare token, an account identifier or a project identifier, and nothing here should.
@@ -108,9 +108,9 @@ The app has no server now ([ADR 0010](adr/0010-open-source.md), [infra-teardown.
 
 The `account.` Workers, queues, databases and storage in the other checklist belong to the old service, not to the website; follow [infra-teardown.md](infra-teardown.md) for them.
 
-### Security address
+### Contact addresses
 
-The security page and `SECURITY.md` say to write to `security@notebarn.in`. The maintainer created the `security@` rule on 2026-12-12 (Email, Email Routing, Routing rules, Create address, action "Send to an email", a verified address), next to the existing `hello@` rule. Email Routing is inbound only, so nobody can send mail as either address. Test it after any change to the destination: send a message from another account and check that it arrives.
+The project publishes no security or contact address since 2026-12-12. The old forwarding rules can be deleted. Keep `unpaywall@`, which the app sends to Unpaywall.
 
 ## Maintainer checklist
 

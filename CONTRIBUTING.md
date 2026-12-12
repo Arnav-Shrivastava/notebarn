@@ -18,6 +18,8 @@ Thank you for helping. This page says how to set up, how to propose a change and
 
 Follow [Build it](README.md#build-it) in the README, then run the tests listed there. `pnpm install` also installs the git hooks: commit messages are checked, staged files are formatted, and a push runs `pnpm check` and the core tests.
 
+> **The repository is archived.** There is nowhere to send a change or a bug here. This page is for people who keep a fork ([GOVERNANCE.md](GOVERNANCE.md)).
+
 ## Pick something to work on
 
 - Issues labelled **good first issue** are small and described. **help wanted** marks larger pieces.
@@ -54,15 +56,9 @@ You may use AI tools. These rules apply to what you send:
 
 Do not paste another person's data, a secret or a private security report into an AI tool.
 
-## Review
+## Review and reporting
 
-- **There is no active maintainer** ([GOVERNANCE.md](GOVERNANCE.md)). A pull request may wait a long time, or never be reviewed. If you need the change soon, a fork is the faster route. Work on a pull request is not wasted: the next maintainer, or another fork, can build on it.
-- If someone takes the project over: small pull requests are easier to review, and a review may ask for changes or decline one that does not fit, saying why.
-- When there is a maintainer, they merge. Please do not force-push once review has started; add commits instead.
-
-## Reporting problems
-
-Use the issue templates for bugs and ideas. **Security problems are reported privately**, as [SECURITY.md](SECURITY.md) says.
+Nobody reviews pull requests or reads bug and security reports here ([SECURITY.md](SECURITY.md)). A fork sets its own rules for both.
 
 ## Conduct
 

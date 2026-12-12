@@ -16,9 +16,6 @@ export const SITE_URL = 'https://notebarn.in';
 
 export { REPO_URL };
 export const RELEASES_LATEST_URL = `${REPO_URL}/releases/latest`;
-/** The security address is handled by Cloudflare Email Routing (inbound only). */
-export const SECURITY_EMAIL = 'security@notebarn.in';
-export const CONTACT_EMAIL = 'hello@notebarn.in';
 
 export const APP_VERSION = JSON.parse(
   fs.readFileSync(path.join(ROOT, 'apps', 'desktop', 'package.json'), 'utf8'),

@@ -4,7 +4,7 @@
 // The privacy page. The host table is read from the app's source (lib/hosts.mjs) and the claims
 // come from privacy-claims.mjs, where each one names the code that makes it true.
 
-import { CONTACT_EMAIL, REPO_URL, SECURITY_EMAIL } from '../config.mjs';
+import { REPO_URL } from '../config.mjs';
 import { versionLine } from '../lib/chrome.mjs';
 import { esc } from '../lib/html.mjs';
 import { readHosts } from '../lib/hosts.mjs';
@@ -80,7 +80,6 @@ ${claim('P-14')}
 <h2 id="website">This website</h2>
 ${claim('P-16')}
 ${claim('P-17')}
-<p>Mail to <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a> and <a href="mailto:${SECURITY_EMAIL}">${SECURITY_EMAIL}</a> is forwarded to the maintainer’s own mailbox. Write only what you are happy for the maintainer to read, and never include a key or a password.</p>
 
 <h2 id="rights">Your rights over your data</h2>
 <p>The project holds no data about you, so there is nothing for it to export, correct or delete. Your data is in your own files, which you can export or delete at any time.</p>

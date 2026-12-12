@@ -2,8 +2,8 @@
 
 Notebarn has no account and no server. Your library lives on your computer. This page says what is
 stored where, what an AI key can do, and what ever leaves the machine. How the app defends against
-attacks is in [the threat model](threat-model.md); how to report a problem is in
-[SECURITY.md](../SECURITY.md).
+attacks is in [the threat model](threat-model.md); there is no security contact
+([SECURITY.md](../SECURITY.md)).
 
 ## What is stored where
 

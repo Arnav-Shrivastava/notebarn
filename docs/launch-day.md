@@ -2,6 +2,8 @@
 
 For the founder, on the day Notebarn 1.0.0 is published. Steps are in order. How a release is cut is in [releasing.md](releasing.md); how the website is published is in [deploy-site.md](deploy-site.md).
 
+**After 1.0.0 (2026-12-12):** the founder is archiving the repository and nobody monitors it. This page stays as the record of the plan; the parts about watching for reports no longer apply.
+
 **The repository is already public** (since 2026-12-12, founder decision in stage O8b). So there is no "make it public" step: the step is to check that it is in the state a public repository should be in, **before** anything is announced.
 
 ## Before the day
@@ -12,7 +14,6 @@ Do not start until all of these are true.
 - [ ] A person has installed the release candidate on a clean Windows account and, if macOS is being released, on a clean Mac, using only [INSTALL.md](../INSTALL.md).
 - [ ] The update key is backed up and the backup has been tested ([releasing.md](releasing.md#back-up-the-update-key-once-today)).
 - [ ] Every secret on the rotation list of the private repository's secret scan report has been rotated.
-- [ ] A test message to `security@notebarn.in` from another account arrives.
 - [ ] You can be at a computer for the first 48 hours, or you have moved the day.
 
 ## On the day
@@ -54,7 +55,6 @@ A library that 1.0.0 has opened cannot be opened by an older build. Anyone going
 Look at least morning and evening, and more often for the first few hours after each post:
 
 - the repository's **Security** tab (private vulnerability reports),
-- the inbox `security@notebarn.in` forwards to, including its spam folder,
 - new issues and, if on, Discussions,
 - replies to the announcements.
 
