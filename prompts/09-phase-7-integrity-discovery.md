@@ -4,7 +4,7 @@
 
 **Goal:** the differentiator (trustworthy citations) plus a discovery loop. The checks that need no AI are free and work with no account; the one check that uses a model, the passage-support check, needs an AI plan. Every check is a **flag with a reason, never a verdict**, and ships labelled Beta until it has been measured (7.9).
 
-**Source:** `prompts/07-phases-5-to-9-outline.md`, section "Phase 7: Integrity and discovery", reconciled on 2026-12-04 with the code on `main` at `archive@f5c0bff` in `docs/phase-7-audit.md` (contradiction IDs `C-n.m`, risks `R-n`). Founder prerequisites are `F-n` (F-30 onward are new) and proposals `P-n` (end of this file). Every requirement and acceptance criterion is tracked in `docs/phase-7-tracker.md` (IDs `7.N-REQ-nn`, `7.N-ACC-nn`). Requirements below are numbered **R1, R2, ...** and acceptance criteria **A1, A2, ...** in the same order as the tracker rows.
+**Source:** `prompts/07-phases-5-to-9-outline.md`, section "Phase 7: Integrity and discovery", reconciled on 2026-12-04 with the code on `main` in `docs/phase-7-audit.md` (contradiction IDs `C-n.m`, risks `R-n`). Founder prerequisites are `F-n` (F-30 onward are new) and proposals `P-n` (end of this file). Every requirement and acceptance criterion is tracked in `docs/phase-7-tracker.md` (IDs `7.N-REQ-nn`, `7.N-ACC-nn`). Requirements below are numbered **R1, R2, ...** and acceptance criteria **A1, A2, ...** in the same order as the tracker rows.
 
 **Stages**
 
@@ -198,7 +198,7 @@ Items 3 and 4 of the outline. Stage B ends with neutral, sourced hints about whe
 
 ## Carry-over from Stage A
 
-Found when Stage A was run in the real app (merged: archive PRs 109, 110, 111). Do these on the Stage B branch **after 7.3 and 7.4**, each in its own commit with a test, and list them separately in the pull request.
+Found when Stage A was run in the real app. Do these on the Stage B branch **after 7.3 and 7.4**, each in its own commit with a test, and list them separately in the pull request.
 
 1. A retracted paper must not show "Details differ" only because Crossref prefixes its title with "RETRACTED:". Every other difference must still be found; update the rule in `docs/integrity.md`.
 2. The same retraction reported by Retraction Watch and by OpenAlex ("Check this paper now", which gives no notice DOI) shows as two boxes. Show it once, and keep what the person already dismissed dismissed.

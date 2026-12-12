@@ -58,7 +58,7 @@ trufflehog git file://. --no-update --fail
 The public repository starts from a fresh history ([ADR 0010](adr/0010-open-source.md), decision 8). The earlier repository stays private as the archive and is not rewritten.
 
 1. Merge everything meant for the public into `main`, and check that it is clean.
-2. Rename the private repository (for example to `notebarn-archive`), then create a new **empty** repository named `notebarn`. Do not add a README or license on GitHub.
+2. Rename the private repository (for example by adding `-private` to its name), then create a new **empty** repository named `notebarn`. Do not add a README or license on GitHub.
 3. Make the one-commit export. Use your GitHub noreply address (GitHub, Settings, Emails):
 
    ```bash

@@ -17,7 +17,7 @@ This document tracks every requirement and acceptance criterion for **Phase 3 (E
 How this was checked, so the word "Verified" can be trusted for what it covers:
 
 - Every test named in the evidence column was looked up in the code (Rust test functions and Playwright spec files): all exist.
-- `pnpm verify` was run on `main` (archive@561b777) at the wrap-up: formatting, lint, typecheck, Rust fmt and clippy, 200 core unit tests, 243 Rust tests in 36 suites (0 failed), then the Playwright suite: 164 of 164 passed with `--workers=1`; with the default 8 workers that `pnpm verify` uses, only 12 passed and the rest timed out (see `docs/phase-3-retro.md`).
+- `pnpm verify` was run on `main` at the wrap-up: formatting, lint, typecheck, Rust fmt and clippy, 200 core unit tests, 243 Rust tests in 36 suites (0 failed), then the Playwright suite: 164 of 164 passed with `--workers=1`; with the default 8 workers that `pnpm verify` uses, only 12 passed and the rest timed out (see `docs/phase-3-retro.md`).
 - Three rows that said Verified were moved to Deferred because the evidence did not support the claim: 3.1-ACC-01 (no test kills the app mid-edit; the claim rests on how the log is written), 3.2-ACC-01 (no unfamiliar tester is on record; the "manual usability protocol" has no results) and 3.2-ACC-02 (page open was measured at 257 ms in Stage A but 392 to 492 ms on `main` and 412 to 449 ms on the Stage E branch, against a 300 ms budget).
 
 ### Deferral register
@@ -28,7 +28,7 @@ How this was checked, so the word "Verified" can be trusted for what it covers:
 |---|---|---|---|---|
 | 3.1-ACC-01 | Kill the app mid-edit and lose at most 1 s | No crash test exists; the guarantee comes from appending each change before it is acknowledged | Founder | A test that kills the app process while typing, then reopens the page |
 | 3.2-ACC-01 | An unfamiliar tester makes a formatted page in under 3 minutes | Needs a real person; none on record | Founder | One timed session with someone who has not used the app, recorded in `docs/user-tests/phase3.md` |
-| 3.2-ACC-02 | Page open under 300 ms for 10,000 words | **Budget missed**: 412 to 449 ms on the Stage E branch, 392 to 492 ms on `main`. Typing latency (5.19 ms against 16 ms) is met. Cause unknown; the dependency bumps in archive PR 44 are the first suspect | Founder decides; agent investigates | Find the cause, then re-measure. Do this before the canvas builds on pages |
+| 3.2-ACC-02 | Page open under 300 ms for 10,000 words | **Budget missed**: 412 to 449 ms on the Stage E branch, 392 to 492 ms on `main`. Typing latency (5.19 ms against 16 ms) is met. Cause unknown; the dependency bumps in a pull request are the first suspect | Founder decides; agent investigates | Find the cause, then re-measure. Do this before the canvas builds on pages |
 | 3.8-REQ-01 | Global shortcut and notification plugins on a real desktop | The shortcut is registered with no warning logged, but the key press could not be sent (synthetic keyboard input was denied in the build session) | Founder | Press Ctrl+Shift+Space on a real Windows desktop and on a Mac |
 | 3.8-REQ-03 | Reminder shows as an operating-system notification | The send was recorded 11 s after its time with no error; the toast was not seen. The send decision has 12 fixed-clock tests | Founder | Watch a reminder appear on Windows and on macOS |
 | 3.8-REQ-04 | Quick Capture window opens from the shortcut | Window creation and saving are tested; the shortcut-to-window path was not run | Founder | Same real-desktop run as 3.8-REQ-01 |

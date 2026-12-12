@@ -8,7 +8,7 @@
 - **Read first**: `AGENTS.md`, `docs/02-tech-stack.md`, `docs/03-design-system.md`, `docs/04-roadmap.md`, `docs/pricing.md`, `docs/spikes/SUMMARY.md`, `docs/phase-3-audit.md` to `docs/phase-6-audit.md`, `docs/phase-3-tracker.md` to `docs/phase-6-tracker.md`, `docs/phase-6-retro.md`, `prompts/commands/phase-07-integrity-commands.md`, `prompts/06-phase-5-accounts-billing.md`, `prompts/08-phase-6-ai.md`. There are no Phase 1 or 2 audit or tracker files.
 - **Output**: `prompts/09-phase-7-integrity-discovery.md` (the prompts, with "Proposed changes for founder decision" at the end) and `docs/phase-7-tracker.md` (the tracker).
 
-How to read this file: a statement with a path, a line or a command was checked in the repo on `main` at `archive@f5c0bff` (archive PR 107 merged; tag `v0.7.0-ai` exists; every manifest says 0.7.0). Statements about public services were read on 2026-12-04 from the pages named in section 9; **a statement marked "not verified" was not read or not run**. Nothing was run against Crossref, OpenAlex, PubMed, arXiv, DOAJ, GitLab or doi.org: no request was sent to any of them from the app.
+How to read this file: a statement with a path, a line or a command was checked in the repo on `main` (tag `v0.7.0-ai` exists; every manifest says 0.7.0). Statements about public services were read on 2026-12-04 from the pages named in section 9; **a statement marked "not verified" was not read or not run**. Nothing was run against Crossref, OpenAlex, PubMed, arXiv, DOAJ, GitLab or doi.org: no request was sent to any of them from the app.
 
 IDs used below and in the prompts and tracker: contradictions `C-n.m` (n is the outline item, 0 for the whole phase), risks `R-n`, founder prerequisites `F-n` (numbering continues from Phase 6: F-30 onward are new), proposals `P-n` (new numbering for Phase 7, defined at the end of `prompts/09-phase-7-integrity-discovery.md`).
 
@@ -35,7 +35,7 @@ IDs used below and in the prompts and tracker: contradictions `C-n.m` (n is the 
 
 | Piece | Where | State | What Phase 7 does with it |
 |---|---|---|---|
-| Identifier resolvers: Crossref, OpenAlex, arXiv, PubMed, Open Library, Google Books, Unpaywall | `src/resolvers/providers/*.rs`; `resolve_identifier_with_transport` in `resolvers/mod.rs` | Built (Phase 2). By identifier only. Semantic Scholar removed (archive PR 95) | Verification by DOI, arXiv id and PMID reuses them and their cache. They are extended, not duplicated |
+| Identifier resolvers: Crossref, OpenAlex, arXiv, PubMed, Open Library, Google Books, Unpaywall | `src/resolvers/providers/*.rs`; `resolve_identifier_with_transport` in `resolvers/mod.rs` | Built (Phase 2). By identifier only. Semantic Scholar removed | Verification by DOI, arXiv id and PMID reuses them and their cache. They are extended, not duplicated |
 | Transport and rate limiter | `resolvers/transport.rs` (`Transport` trait, `ReqwestTransport`, `MockTransport`), `resolvers/rate_limiter.rs` | GET only; one delay per host; retries 429 and 5xx with back-off; user agent `Notebarn/<version> (mailto:<email>)` | Needs per-kind limits, concurrency, response headers, an optional header for keys (C-0.11) |
 | Resolver cache | `resolvers/cache.rs`, table `metadata_cache` (7-day TTL, successes only) | Built | Reused for discovery responses; a 404 is never cached, so "Not found" is re-asked each time |
 | Metadata queue | `queue/mod.rs`, table `metadata_queue`; IPC `process_metadata_queue` | Built, **never called from the UI** (grep `processMetadataQueue` finds nothing) | Not used. Verification has its own job type |
@@ -155,7 +155,7 @@ Phases 1 to 6 as in `docs/phase-6-audit.md` section 7, plus the Phase 6 addition
 | `csv` (Rust) | 1.4.0 (`cargo search`, 2026-12-04) | Unlicense OR MIT (from memory; **re-check at install**) | The Retraction Watch file has quoted, multi-line fields and semicolon-separated lists inside fields; a hand-rolled split would corrupt rows. Small, maintained by BurntSushi. Needed in 7.2 and for the 7.8 log export |
 | An in-house title and author similarity (token set, Jaro-Winkler style) | n/a | n/a | `db/duplicates.rs` already has Levenshtein and `normalize_title`. Prefer extending it over adding `strsim` or `unicode-normalization`; add a crate only if accent folding cannot be done with what exists (state why and licence) |
 
-**Do not add:** a PRISMA or graph library (the diagram is drawn as SVG by our own code, and the graph canvas exists), any SDK for Crossref, OpenAlex or PubMed, an HTTP client besides `reqwest`, `git2` (the Retraction Watch list is fetched as a file, not cloned), analytics or tracing of any kind, Semantic Scholar clients (licence; archive PR 95).
+**Do not add:** a PRISMA or graph library (the diagram is drawn as SVG by our own code, and the graph canvas exists), any SDK for Crossref, OpenAlex or PubMed, an HTTP client besides `reqwest`, `git2` (the Retraction Watch list is fetched as a file, not cloned), analytics or tracing of any kind, Semantic Scholar clients (licence).
 
 ---
 
@@ -220,14 +220,14 @@ Everything below was read on **2026-12-04** from the pages named. "Not verified"
 
 ### Services that exist in the app and stay: Unpaywall (`api.unpaywall.org`, an email is **required** in the query; the shared address stays for this one call), Open Library (`openlibrary.org`), Google Books (`www.googleapis.com/books`), OpenAI (AI tab), Notebarn's API (signed in only). The Online lookups tab lists **all** of them (C-0.8).
 
-**Semantic Scholar is not used** (licence, archive PR 95). Beall's list, Predatory Journals and the Hijacked Journal Checker are **not used** (no licence; section 1 item 8).
+**Semantic Scholar is not used** (licence). Beall's list, Predatory Journals and the Hijacked Journal Checker are **not used** (no licence; section 1 item 8).
 
 ---
 
 ## 10. CI workflows
 
 - `ci.yml`: on pull requests and pushes to `main` (docs, `**/*.md` and `prompts/**` ignored): format, lint, typecheck, core unit tests; API tests, `db:check`, schema agreement, bundle check; Rust fmt and clippy. **Playwright, `cargo test` and the Windows Rust job run only on `workflow_dispatch`** (`docs/ci-and-launch.md`). Run `pnpm verify` locally before every merge.
-- `ai-eval.yml`: runs the AI evaluation on prompt or model changes (ran green on archive PR 105). 7.9 adds an `integrity-eval` job in the same style (recorded mode only; a live run is by hand).
+- `ai-eval.yml`: runs the AI evaluation on prompt or model changes (ran green on Phase 6’s last pull request). 7.9 adds an `integrity-eval` job in the same style (recorded mode only; a live run is by hand).
 - `desktop-build.yml`, `release.yml`: unchanged.
 - This branch adds only docs and prompts, so CI does not run for it.
 - **Live tests against Crossref, OpenAlex, PubMed, arXiv, DOAJ and GitLab must never run in CI by default** (their limits, and AGENTS rule 3). Tests use recorded responses (`MockTransport`); a live run is a flag the person sets.
@@ -258,7 +258,7 @@ Source: `prompts/07-phases-5-to-9-outline.md`, "Phase 7: Integrity and discovery
 ### Whole phase
 
 - **C-0.1 Duration.** Outline 6 to 8 weeks; roadmap 2 to 4 weeks (re-estimated 2026-12-03). Roadmap wins.
-- **C-0.2 Phase 6 is closed with deferrals.** `v0.7.0-ai` is tagged; manifests say 0.7.0. Phase 7 starts from `main` at `archive@f5c0bff`. The 12 open Phase 6 rows do not block it. This phase's wrap-up bumps to 0.8.0.
+- **C-0.2 Phase 6 is closed with deferrals.** `v0.7.0-ai` is tagged; manifests say 0.7.0. Phase 7 starts from `main` after Phase 6. The 12 open Phase 6 rows do not block it. This phase's wrap-up bumps to 0.8.0.
 - **C-0.3 A command file exists** (`prompts/commands/phase-07-integrity-commands.md`): stage names, branches `phase-7/stage-a` to `-f`, the stage rules text and the wrap-up. Branch names in the prompts follow it: one branch and one pull request per stage. Its Stage D rules mention secrets (right: 7.7 needs staging, F-34); its stage rules say "Free users get no AI at all" (right) but never mention the new network rule (C-0.8).
 - **C-0.4 The webview has no network** (CSP `connect-src 'self' ipc: http://ipc.localhost`). Every scholarly request goes from Rust through `Transport`. The CSP is not loosened.
 - **C-0.5 Sync-ready columns** (UUIDv7 id, `workspace_id`, `created_at`, `updated_at`, `deleted_at`, `hlc`) on every new desktop table (outline common rule). Derived per-device files and caches may omit them if `docs/db-schema.md` says why.

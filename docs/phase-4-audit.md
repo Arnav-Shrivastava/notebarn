@@ -6,7 +6,7 @@
 - **Read first**: `AGENTS.md`, `docs/02-tech-stack.md`, `docs/03-design-system.md`, `docs/04-roadmap.md`, `docs/spikes/SUMMARY.md`, `docs/spikes/canvas-5000.md`, `docs/decisions/0003-canvas-custom-virtualized.md`, `docs/phase-3-audit.md`, `docs/phase-3-tracker.md`, `docs/phase-3-retro.md`, `docs/gate-phase3.md`, `tools/phase3-exit-check.md`. There are no Phase 1 or 2 audit or tracker files (only Phase 3 has them).
 - **Output**: `prompts/05-phase-4-canvas.md` (the prompts) and `docs/phase-4-tracker.md` (the tracker).
 
-How to read this file: a statement with a path or a test name was checked in the repo on `main` (`archive@de072ee`, archive PR 51 merged). A statement marked **not verified** was not run.
+How to read this file: a statement with a path or a test name was checked in the repo on `main`. A statement marked **not verified** was not run.
 
 ---
 

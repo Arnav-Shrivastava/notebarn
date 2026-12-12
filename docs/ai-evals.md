@@ -69,7 +69,7 @@ The first lines read the key without showing it on screen. Close the terminal af
 
 ### Run of 2026-12-03: real (own key), gpt-5-mini-2025-08-07
 
-- Mode: **real (own key)**. Model: **gpt-5-mini-2025-08-07**. Prompt versions: chat v1, reading v1. Commit archive@805b5cf, Windows 11, run locally by the founder (Actions is blocked until about 2026-12-11).
+- Mode: **real (own key)**. Model: **gpt-5-mini-2025-08-07**. Prompt versions: chat v1, reading v1. Windows 11, run locally by the founder (Actions is blocked until about 2026-12-11).
 - Libraries: 6 papers. Reading and indexing 67 s; the whole run 388 s.
 - Questions reviewed by the founder: yes (2026-12-03).
 - Requests: 102 (chat 79, reading 7, matrix 6, adversarial 10). Tokens reported by OpenAI: 542,264 in, 14,656 out. **Spent: $0.1649** of the $1 budget; the budget did not stop the run.

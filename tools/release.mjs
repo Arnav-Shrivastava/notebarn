@@ -29,8 +29,9 @@ import {
 import { tmpdir } from 'node:os';
 import { basename, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { REPO_SLUG } from './repository.mjs';
 
-export const REPOSITORY = 'Arnav-Shrivastava/notebarn';
+export const REPOSITORY = REPO_SLUG;
 /** The release whose only asset says what the newest build of the beta channel is. */
 export const BETA_CHANNEL_TAG = 'update-beta';
 const ROOT = resolve(fileURLToPath(new URL('..', import.meta.url)));

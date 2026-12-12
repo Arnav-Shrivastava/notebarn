@@ -3,6 +3,14 @@
   "version": "0.7.0",
   "private": true,
   "license": "GPL-3.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Arnav-Shrivastava/notebarn.git"
+  },
+  "homepage": "https://notebarn.in",
+  "bugs": {
+    "url": "https://github.com/Arnav-Shrivastava/notebarn/issues"
+  },
   "packageManager": "pnpm@12.18.0",
   "scripts": {
     "build": "pnpm -r build",
@@ -12,6 +20,7 @@
     "format": "biome format --write .",
     "typecheck": "pnpm -r typecheck",
     "check:no-paid": "node tools/check-no-paid.mjs",
+    "check:addresses": "node --test tools/check-addresses.test.mjs && node tools/check-addresses.mjs",
     "check:public": "node --test tools/check-public.test.mjs tools/export-public.test.mjs && node tools/check-public.mjs",
     "check:license": "node --test tools/license-headers.test.mjs && node tools/license-headers.mjs",
     "check:release": "node --test tools/release.test.mjs tools/check-release-claims.test.mjs && node tools/check-release-claims.mjs",
@@ -19,7 +28,7 @@
     "notices": "node tools/third-party-licenses.mjs",
     "check:strings": "node tools/check-strings.mjs && node tools/backend-messages.mjs --check",
     "eval": "cargo test --manifest-path apps/desktop/src-tauri/Cargo.toml --test eval_integrity -- --nocapture --test-threads=1",
-    "check": "pnpm check:no-paid && pnpm check:public && pnpm check:license && pnpm check:release && pnpm check:notices && pnpm check:strings && pnpm format:check && pnpm lint && pnpm typecheck && cargo fmt --manifest-path apps/desktop/src-tauri/Cargo.toml --check && cargo clippy --manifest-path apps/desktop/src-tauri/Cargo.toml -- -D warnings",
+    "check": "pnpm check:no-paid && pnpm check:public && pnpm check:addresses && pnpm check:license && pnpm check:release && pnpm check:notices && pnpm check:strings && pnpm format:check && pnpm lint && pnpm typecheck && cargo fmt --manifest-path apps/desktop/src-tauri/Cargo.toml --check && cargo clippy --manifest-path apps/desktop/src-tauri/Cargo.toml -- -D warnings",
     "verify": "pnpm check && pnpm --filter @notebarn/core test && cargo test --manifest-path apps/desktop/src-tauri/Cargo.toml && pnpm --filter desktop test",
     "test": "pnpm -r test",
     "dev:landing": "node tools/serve-landing.mjs",

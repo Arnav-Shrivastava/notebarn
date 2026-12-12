@@ -8,14 +8,14 @@ Notebarn has **no online sync**. The app stays local-first and fully functional 
 
 ## What was reset
 
-`main` is returned to the content of commit `archive@51fc12c` (the merge of archive PR 62, `phase-5/stage-a`: accounts and email, no sync work), **without rewriting history**: the branch `chore/back-to-stage-a` merges `main` with the `ours` strategy, so the tree equals `archive@51fc12c` and every earlier commit stays reachable.
+`main` is returned to the content of the merge of `phase-5/stage-a` (accounts and email, no sync work), **without rewriting history**: the branch `chore/back-to-stage-a` merges `main` with the `ours` strategy, so the tree equals that merge and every earlier commit stays reachable.
 
 Dropped from the tree (17 commits, 151 files): the sync protocol and schema documents, migration 17 (stored clocks converted to the new format, field clocks, tombstones, op log), the hybrid logical clock module, change-capture triggers, the remote-op applier, the TypeScript merge code and shared test vectors, the performance work that offset the capture triggers, and a fix that stopped the app inventing a workspace id (`4350714`, a real local bug unrelated to sync; deliberately not carried over, so it is a known open issue).
 
 ## Where the work lives
 
-- **Backup tag `backup/before-reset`**: `main` as it was before the reset (`archive@31720c4`).
-- **Tag `archive/phase-5-stage-c`** (tip `archive@5189b7a`; the last commit with the working hub and client is `archive@d490416`): the sync hub (5.6) and desktop sync client (5.7), including staging load-test measurements. The branch `phase-5/stage-c` and its archive pull request 65 were closed and deleted on 2026-11-23; the work was never merged. To look at it: `git switch -c look archive/phase-5-stage-c`.
+- **Backup tag `backup/before-reset`**: `main` as it was before the reset.
+- **Tag `archive/phase-5-stage-c`** (the last commit with the working hub and client is the one before its last fix): the sync hub (5.6) and desktop sync client (5.7), including staging load-test measurements. The branch `phase-5/stage-c` and its archive pull request 65 were closed and deleted on 2026-11-23; the work was never merged. To look at it: `git switch -c look archive/phase-5-stage-c`.
 
 ## Consequences
 

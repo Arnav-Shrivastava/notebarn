@@ -10,7 +10,7 @@ No dependency forces a license on us. Nothing shipped in the macOS or Windows ap
 
 | Item | Value |
 |---|---|
-| Date | 2026-12-09, on branch `docs/open-source-scope` (from `origin/main` at `archive@32fe2f0`) |
+| Date | 2026-12-09, on branch `docs/open-source-scope` (from `main` after stage O0) |
 | Rust | `cargo-license 0.7.0` (installed for this audit; `cargo-deny` was not used) on `apps/desktop/src-tauri/Cargo.lock`, the only Cargo workspace in the repository. Run with `--avoid-dev-deps --avoid-build-deps` for what is compiled into the app, `--filter-platform x86_64-pc-windows-msvc` and `aarch64-apple-darwin` for the two shipped platforms, and without filters for everything in the lock file. 749 crates including the app itself |
 | npm | `pnpm 12.18.0`, `pnpm --filter <workspace> licenses list --json --long`, once with `--prod` and once without, for `desktop`, `@notebarn/api`, `@notebarn/extension`, `@notebarn/core`, `@notebarn/ui`, `@notebarn/citations`, `@notebarn/sync` and the five spikes. 981 distinct package versions |
 | Limits | License strings are what each package declares in its metadata, not a reading of every license text. Spot-read where it mattered: `aws-lc-sys 0.47.0` (its `LICENSE` says OpenSSL-derived code is Apache-2.0, so no GPL conflict), `ring 0.17.14` (`Apache-2.0 AND ISC`), the `tldraw` package (its `LICENSE.md` only points to a web page, which was not read). C and C++ code that a `-sys` crate compiles (SQLite, Tesseract, Leptonica, `sqlite-vec`) is covered by the notes in `THIRD_PARTY_NOTICES.md` and below, not by the crate's declared license alone. `cargo-license` lists crates for every platform in the lock file; the appendix separates the ones compiled on macOS or Windows |

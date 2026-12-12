@@ -4,7 +4,7 @@
 
 > **Descoped on 2026-12-09 (`docs/adr/0010-open-source.md`):** nothing is paid, so this hosted part of Notebarn (accounts, billing, hosted AI, the admin panel or the API) is removed in stage O1 (see `docs/open-source-tracker.md`). Kept only as a historical record; do not build from it.
 
-**Date:** 2026-11-30. **Status:** complete with deferrals. **Sources:** `docs/phase-5-tracker.md`, `tools/phase5-exit-check.md`, the bodies of archive PRs 63 to 83, `git log`, the founder's staging and desktop runs of 2026-11-28 to 2026-11-30 (read back by the agent from D1, `wrangler tail` and the Cloudflare queue and subscription listings), and a full re-run of the test suites on the wrap-up branch.
+**Date:** 2026-11-30. **Status:** complete with deferrals. **Sources:** `docs/phase-5-tracker.md`, `tools/phase5-exit-check.md`, the bodies of the pull requests, `git log`, the founder's staging and desktop runs of 2026-11-28 to 2026-11-30 (read back by the agent from D1, `wrangler tail` and the Cloudflare queue and subscription listings), and a full re-run of the test suites on the wrap-up branch.
 
 ## Summary
 
@@ -12,7 +12,7 @@ Phase 5 started on 2026-11-22 with Stage A (API foundation, accounts, email) and
 
 | Measure | Result |
 |---|---|
-| Size since Stage A (`archive@51fc12c`) | 116 commits, archive PRs 63 to 83, 218 files, about 33,000 lines added and 1,750 removed (lockfiles and images excluded); 52 of those files are the Worker's source (+6,200 lines) |
+| Size since Stage A | 116 commits, 218 files, about 33,000 lines added and 1,750 removed (lockfiles and images excluded); 52 of those files are the Worker's source (+6,200 lines) |
 | Server tables | five additive migrations (`0003` to `0007`); nothing dropped |
 | Tracker rows | 235: 111 verified, 9 in progress, 5 not started (founder setup rows deferred to Phase 9 or the macOS release, each with an owner), 86 descoped, 12 moved to Phase 9, 12 done (founder setup rows) |
 | Core unit tests | 280 passed in 20 files |
@@ -28,7 +28,7 @@ Phase 5 started on 2026-11-22 with Stage A (API foundation, accounts, email) and
 
 | Criterion | State | Evidence |
 |---|---|---|
-| Webhook replays and out-of-order delivery leave one subscription, one entitlement and one receipt | **Verified** | `billing-webhook.test.ts` (every event three times, shuffled and reversed); live on staging, including the same-second case that broke once (archive PR 79). A resend of one live delivery was not possible: Razorpay's test dashboard has no Resend button |
+| Webhook replays and out-of-order delivery leave one subscription, one entitlement and one receipt | **Verified** | `billing-webhook.test.ts` (every event three times, shuffled and reversed); live on staging, including the same-second case that broke once. A resend of one live delivery was not possible: Razorpay's test dashboard has no Resend button |
 | A lapsed plan leaves every local feature working | **Verified** | `ai-plan.spec.ts`; founder's real desktop run on 2026-11-29 (the exact wording was reported correct, not copied) |
 | A captured entitlement token cannot be used on another device or after expiry | **Verified** by tests | `billing-token.test.ts` and the Rust token tests on shared fixtures. Not run by hand on a second machine (accepted) |
 | Account deletion removes every row for that user and none for anyone else | **Verified** | `account-registry.test.ts`, `account-deletion.test.ts`; a real deletion from the desktop on staging (the user, sessions, sign-in methods and entitlement had 0 rows afterwards) |
@@ -58,10 +58,10 @@ Limits: all of this was exercised on **staging with test data**. Production was 
 ## What broke
 
 1. **The sync stages were built and then thrown away.** Stages B and C (sync protocol, hub, client) were built, load-tested and merged, then removed on 2026-11-23 when the product decision changed. Not a mistake in the work, but the largest single cost of the phase.
-2. **The restore script failed four ways on a real D1 export** (archive PR 78): rows before the tables they need (`no such table`), rows before the rows they point to (`FOREIGN KEY constraint failed`), the Windows shell reading `<>` in a query as a redirect, and D1 rejecting `LIKE ... ESCAPE` and more than five terms in a compound `SELECT`. A local test first hid the second one by using a transaction, which defers foreign keys; D1 does not.
-3. **The webhook ordering bug** (archive PR 79): `subscription.authenticated`, stamped in the same second as `activated`, arrived last and put an active subscription back to `created`; the plans page then read an older cancelled subscription and said "It will not renew" for a plan that renews. Razorpay stamps events in whole seconds, and an equal second was not treated as older.
-4. **Student-page messages were invisible** (archive PR 80): messages sat at the top of the page, so a wrong code typed lower down looked like nothing happened (the founder pressed Verify four times), and a right code erased its own confirmation on reload.
-5. **The desktop called a paid plan Free** (archive PR 81): with no token it could verify, the account screen said "AI is off on the Free plan" next to "Plan: AI Plus". The cause was a build without the staging public key, and the app swallows the failure by design.
+2. **The restore script failed four ways on a real D1 export**: rows before the tables they need (`no such table`), rows before the rows they point to (`FOREIGN KEY constraint failed`), the Windows shell reading `<>` in a query as a redirect, and D1 rejecting `LIKE ... ESCAPE` and more than five terms in a compound `SELECT`. A local test first hid the second one by using a transaction, which defers foreign keys; D1 does not.
+3. **The webhook ordering bug**: `subscription.authenticated`, stamped in the same second as `activated`, arrived last and put an active subscription back to `created`; the plans page then read an older cancelled subscription and said "It will not renew" for a plan that renews. Razorpay stamps events in whole seconds, and an equal second was not treated as older.
+4. **Student-page messages were invisible**: messages sat at the top of the page, so a wrong code typed lower down looked like nothing happened (the founder pressed Verify four times), and a right code erased its own confirmation on reload.
+5. **The desktop called a paid plan Free**: with no token it could verify, the account screen said "AI is off on the Free plan" next to "Plan: AI Plus". The cause was a build without the staging public key, and the app swallows the failure by design.
 6. **Razorpay would not do what the prompt assumed:** a cancellation cannot be undone (the "Keep my plan" button was removed), plan changes are refused for Indian cards, UPI and e-mandate, and the test dashboard has no Resend button. These stay as recorded gaps.
 7. **GitHub Actions never ran.** An account billing problem blocked every job from the Phase 4 release onward. Every stage was checked locally instead (format, lint, typecheck, the unit suites and the browser suites); CI runs again about 2026-12-11.
 8. **Process slips by the agent, found and corrected:** the founder was given two alternative commands in one block and ran both, which most likely overwrote the staging signing key with an empty value (recovered at once from the founder's key file, and the desktop then verified a token again); a "10 minute" estimate for the throwaway-machine checks was wrong and had to be withdrawn; a predicted count of student-code attempts (one, then two) was off because the page gave no feedback for the presses. The lesson is one path per instruction. The wrap-up also reported the six new Rust crates as free of advisories from a manual query; `cargo audit` later found one (`curve25519-dalek`, published the day before) and eight more in the Tauri and `reqwest` stack, all fixed by a lockfile update. The lesson is to run the real audit tool, not a substitute.
