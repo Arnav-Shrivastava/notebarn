@@ -126,6 +126,16 @@ test('the release notes say the builds are not code-signed and how to check them
   assert.match(notes, /shasum -a 256 <file>/);
 });
 
+test('a release and its candidates publish the notes written for that version', () => {
+  const root = mkdtempSync(join(tmpdir(), 'release-test-'));
+  mkdirSync(join(root, 'docs/release-notes'), { recursive: true });
+  writeFileSync(join(root, 'docs/release-notes/v1.2.3.md'), '## Known limitations\r\n');
+  for (const tag of ['v1.2.3', 'v1.2.3-rc.1', 'v1.2.3-beta.2']) {
+    assert.match(releaseNotes(tag, 'o/r', root), /not code-signed[\s\S]+## Known limitations\n/);
+  }
+  assert.doesNotMatch(releaseNotes('v1.2.4', 'o/r', root), /Known limitations/);
+});
+
 test('the portable copy gets every file the installer bundles', () => {
   const config = JSON.parse(read('apps/desktop/src-tauri/tauri.conf.json'));
   const from = join(ROOT, 'apps/desktop/src-tauri');
