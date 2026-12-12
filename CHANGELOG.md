@@ -8,6 +8,33 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+---
+
+## [1.0.0] - Unreleased
+
+The first public release of Notebarn: free, open source (GPL-3.0-or-later), offline, with no account. The downloads are not code-signed. The known limitations and the help-wanted list are in the [release notes](docs/release-notes/v1.0.0.md). The entries below cover everything since 0.7.0.
+
+### Added (stages O2 to O8b)
+
+- **Discovery and follows.** Find papers from the ones you have, and follow an author, a topic, a paper or a search. Checks run only while the app is open and only if you turn them on.
+- **Writing.** Citations from your library in the bundled CSL styles, manuscript mode, export to Word, PDF and Markdown with a bibliography, and a reference-list checker.
+- **Data safety.** Daily backups and backups before risky changes, restore from Settings, a recovery screen for a library that will not open, and export and import of the whole library.
+- **First run.** A welcome screen, a sample library you can delete, a guided tour, and Help with a guide that works offline.
+- **Accessibility.** Keyboard use of the library, editor, canvas toolbar and settings, and automated WCAG 2.2 AA checks in light and dark.
+- **Open source.** A threat model, a security policy, contributor documents, starter issues and a statement that the project is not actively developed.
+
+### Fixed (stage O9: release candidate)
+
+- A long article in Help can be scrolled with the keyboard.
+- The end of the tour is shown once, not at every start.
+- Pages made by an import showed the words "sticky-note" or "clipboard-check" in the sidebar. They have an emoji now, including pages already imported (database migration 0027; the library is backed up first).
+- Some dropdowns and fields in the dark theme had too little contrast.
+- A Windows network path in a library is refused on macOS and Linux too.
+
+### Changed
+
+- Version 1.0 never installs an update itself ([ADR 0012](docs/adr/0012-handoff.md)).
+
 ### Added (stage O7: releases that are not code-signed)
 
 - [INSTALL.md](INSTALL.md): how to install on Windows, check a download, build from source, update and uninstall. macOS steps follow once they have been tried on a Mac.

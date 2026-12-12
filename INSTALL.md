@@ -36,6 +36,7 @@ It needs the Microsoft Edge WebView2 runtime, which is part of Windows 11 and of
 ### When there is no "Run anyway"
 
 - **Smart App Control** (some Windows 11 computers) blocks unsigned programs and offers no way to allow one program. Do not turn it off for Notebarn: you cannot always turn it back on, and it protects the whole computer. Build from source instead, or use another computer.
+- **A Notebarn window with a coloured border** means your antivirus has opened it in a sandbox, to watch what a program it does not know does. Norton 360 on Windows 11 does this for about half a minute at a start, including the restart after you restore a backup or import a library. **Do not work in that window:** what you do in a sandbox may be thrown away. Wait for the ordinary window. If your download matches its SHA-256, your antivirus may let you add an exception for this one program.
 - **Work or school computers** may block unsigned programs by policy. Ask whoever manages the computer.
 - **Antivirus** may flag a program few people have downloaded. Check the SHA-256; if it matches, report the false positive to your antivirus maker rather than switching the antivirus off.
 
