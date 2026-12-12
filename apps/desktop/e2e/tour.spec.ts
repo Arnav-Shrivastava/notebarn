@@ -28,8 +28,11 @@ async function checkLikeAPerson(page: Page) {
   await expect(dialog.getByTestId('verify-finished')).toBeVisible();
   const no = page.getByTestId('offer-no');
   if (await no.isVisible().catch(() => false)) await no.click();
-  await page.keyboard.press('Escape');
-  await expect(dialog).toHaveCount(0);
+  // Escape closes a notice first, if one is up, and the dialog the next time.
+  await expect(async () => {
+    await page.keyboard.press('Escape');
+    await expect(dialog).toHaveCount(0, { timeout: 1000 });
+  }).toPass();
   await page.getByTestId('library-verification-results').click();
 }
 
