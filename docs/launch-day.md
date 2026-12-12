@@ -24,9 +24,9 @@ Do not start until all of these are true.
    ```sh
    git switch main && git pull --ff-only
    git tag -a v1.0.0 -m "Notebarn 1.0.0"
-   git push origin v1.0.0
+   git push <remote> v1.0.0
    ```
-   `origin` here means the public repository; check with `git remote -v` first. Approve the `release` environment. A published version number is never reused.
+   `<remote>` is the one that points at `Arnav-Shrivastava/notebarn`: check with `git remote -v` first, because a checkout can have another remote for an older repository. Approve the `release` environment. A published version number is never reused.
 5. **Check the release before telling anyone.** It has the installer, the portable zip, the disk image if macOS is included, `SHA256SUMS` and `latest.json`; its notes are [release-notes/v1.0.0.md](release-notes/v1.0.0.md); `gh attestation verify <file> --repo Arnav-Shrivastava/notebarn` passes. Download it in a browser on a computer that did not build it, and install it from INSTALL.md.
 6. **Turn on GitHub Discussions** (Settings, General, Features), if you want questions there and not in issues. Skip it if nobody will read them.
 7. **Check Dependabot, secret scanning and push protection are still on** (`pnpm repo:settings`).

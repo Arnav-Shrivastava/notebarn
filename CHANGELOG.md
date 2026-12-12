@@ -10,7 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
-## [1.0.0] - Unreleased
+## [1.0.0] - 2026-12-12
 
 The first public release of Notebarn: free, open source (GPL-3.0-or-later), offline, with no account. The downloads are not code-signed. The known limitations and the help-wanted list are in the [release notes](docs/release-notes/v1.0.0.md). The entries below cover everything since 0.7.0.
 

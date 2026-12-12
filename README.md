@@ -29,7 +29,7 @@ The website at [notebarn.in](https://notebarn.in) has [the user guide](https://n
 
 ## Status and honest limitations
 
-**Release candidate (version 1.0.0-rc.1).** Expect bugs, and keep backups of anything you care about.
+**Version 1.0.0.** Expect bugs, and keep backups of anything you care about.
 
 - No download yet: for now you build it yourself. Releases will not be code-signed (see below).
 - Tested mainly on Windows 11. **On macOS only an automated start, update and removal has run; no person has tried it.** Windows 10 has not been tested ([docs/os-matrix.md](docs/os-matrix.md)).
