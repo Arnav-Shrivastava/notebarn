@@ -197,7 +197,6 @@ test('pictures need alt text, width and height, and guide pages need a picture a
   assert.match(problems, /no width and height/);
   assert.match(problems, /guide page has no picture/);
   assert.match(problems, /last updated/);
-  assert.match(problems, /edit on GitHub/);
 });
 
 test('the download page must carry the not-code-signed notice', () => {

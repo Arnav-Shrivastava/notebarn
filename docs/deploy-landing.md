@@ -101,6 +101,8 @@ The Notebarn landing page loads cleanly with correct typography (Inter), working
 
 ---
 
+> Since 2026-12-12 the project publishes no contact address, so step 5 is not needed.
+
 ### Step 5: Email Routing (`hello@notebarn.in`)
 
 1. In the Cloudflare dashboard, navigate to the `notebarn.in` zone → **Email** → **Email Routing**.

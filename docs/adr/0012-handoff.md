@@ -32,3 +32,7 @@ One thing in the design needs a person to keep working: the **update key**. An i
 ## What would make us revisit
 
 A named person or organization offers to hold the update key under the written procedure that option A needs. Then change `IN_APP_INSTALL`, update this record, and release.
+
+## Update, 2026-12-12
+
+The founder will not work on Notebarn again after 1.0.0: they are archiving the repository and will not read mail to the project. The security and contact addresses are removed from the documents, the website and the guide, and no private reporting route is offered. This replaces point 4's mention of a response time and of GOVERNANCE.md's way to become a maintainer: the way on is a fork.

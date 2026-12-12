@@ -5,7 +5,7 @@ For whoever takes the project over, and for the founder to keep honest. The proj
 ## The short version
 
 - **The app runs without any of this.** Notebarn is offline, has no account and runs no server. Nothing below can stop an installed copy from working or reach anyone's library.
-- **What can lapse is the project's front door:** the website, the security mailbox, the download address and the ability to publish a release.
+- **What can lapse is the project's front door:** the website, the download address and the ability to publish a release.
 - **The one thing that can never be recovered is the update key**, and v1.0 does not depend on it ([ADR 0012](adr/0012-handoff.md)).
 
 ## Assets
@@ -16,9 +16,9 @@ For whoever takes the project over, and for the founder to keep honest. The proj
 | **The update key** (private half in the repository's `release` environment and in the owner's encrypted offline backup; public half in `tauri.conf.json`) | Signing releases; checking an update, if installing is ever turned back on | With the backup lost, nobody can sign a release that installed apps would accept. v1.0 copies never install an update, so nothing breaks today | [releasing.md](releasing.md#back-up-the-update-key-once-today) is the backup procedure. A successor who has no backup makes a new key ([updater design](updater-design.md#if-the-update-key-is-lost-or-stolen)) and releases it by hand. Never publish a key; if one may have leaked, treat it as lost |
 | **The `release` environment** and the rule that only `v*` tags can use it | Releasing | A release cannot be signed or published | A new owner sets it up again with the steps in [releasing.md](releasing.md#set-up-once) and runs `pnpm repo:settings` ([maintainers.md](maintainers.md)) |
 | **The domain `notebarn.in`** | The website, the security mailbox, two addresses the app sends to third parties (a contact address for Unpaywall) | After it expires, the site and the mailboxes stop, and somebody else can register the name. Installed apps keep working; the privacy page, the guide and the security address are gone from the web. The repository's own README and `docs/` still read on GitHub | Find the registrar and the renewal date with `whois notebarn.in`; the owner records them privately. A successor renews it, or transfers the domain to their own registrar account, or lets it go and follows [the survival setup](#the-simplest-survival-setup) |
-| **Cloudflare account**: DNS for `notebarn.in`, the Pages project `notebarn` (the website), Email Routing | Website hosting and the forwarding mailboxes (`hello@`, `security@`, `unpaywall@`, inbound only) | The site goes dark and mail to those addresses bounces. The DNS zone still points at Cloudflare's name servers until the domain is moved | The site is static files in `apps/landing`: any host can serve them. To move it: add the domain to the new account, create a Pages project from the repository (see [deploy-site.md](deploy-site.md)), move the three mail rules to the new owner's inbox, then change the name servers at the registrar |
-| **The security mailbox route** (`security@notebarn.in`, forwarding to the owner's personal inbox) | Reports sent by email ([SECURITY.md](../SECURITY.md)) | If the owner stops reading that inbox, or the route breaks, reports are lost without a bounce | GitHub's private vulnerability reporting does not depend on any of this. A successor edits the route in Cloudflare Email Routing to their own address, then sends a test message from another account and checks it arrived |
-| **GitHub private vulnerability reporting** | The other reporting route | Goes with the repository | Settings, Code security. `pnpm repo:settings` checks it is on |
+| **Cloudflare account**: DNS for `notebarn.in`, the Pages project `notebarn` (the website), Email Routing | Website hosting and the forwarding mailboxes (`unpaywall@`, inbound only) | The site goes dark and mail to those addresses bounces. The DNS zone still points at Cloudflare's name servers until the domain is moved | The site is static files in `apps/landing`: any host can serve them. To move it: add the domain to the new account, create a Pages project from the repository (see [deploy-site.md](deploy-site.md)), move the `unpaywall@` mail rule to the new owner's inbox, then change the name servers at the registrar |
+| **The security mailbox route** (none since 2026-12-12) | Nothing: the project publishes no security or contact address | Nothing | The old forwarding rules for the two contact addresses can be deleted in Cloudflare Email Routing. Keep the `unpaywall@` rule: the app sends that address to Unpaywall |
+| **GitHub private vulnerability reporting** | Nothing: an archived repository is read-only, and nobody reads reports | Nothing | A new owner of a fork turns it on for their repository |
 | **GitHub Releases** | Every download, `SHA256SUMS`, the update manifest | Goes with the repository. Users who still have a copy of the installer can check it against a copy of the checksum | After each release, keep its files and `SHA256SUMS` somewhere else |
 | **Fonts, the search model, citation styles and other third-party files** | Shipped inside the app and the repository | Nothing: they are copies, with their licenses in `THIRD_PARTY_LICENSES` | Nothing to do |
 
@@ -30,7 +30,7 @@ No server, database, user accounts, payment service, analytics or error reportin
 
 For the owner and the person taking over. A transfer keeps the issues, pull requests, stars, releases and settings, and **GitHub redirects the old address to the new one** (GitHub documents this for web and git addresses; open one release download link after the transfer to be sure it still works). That matters: the address of the releases page is written into every installed copy of the app.
 
-1. **Agree it in an issue** or privately, and say what the new owner is taking on (this page).
+1. **Agree it privately**, and say what the new owner is taking on (this page). An archived repository may have to be unarchived first.
 2. The new owner creates an organization if they want one (free), and turns on two-factor authentication.
 3. The owner opens Settings, General, Danger zone, **Transfer ownership**, and names the new owner.
 4. **Never create a new repository named `notebarn` under the old owner afterwards.** That would end the redirect and break update checks and download links already printed in the wild.
@@ -67,11 +67,11 @@ If the domain or the Cloudflare account ever goes away and nobody takes it over,
    ```
 
    Pin each action to a commit, like the other workflows. The privacy page names `notebarn.in` addresses in a few places: after a move, change `SITE_URL` in `tools/site/config.mjs`, run `pnpm build:site` and `pnpm check:site`, and commit.
-4. **Security reports** go through GitHub's private reporting only. Edit [SECURITY.md](../SECURITY.md) to remove the email address once the mailbox is gone.
+4. **There is no security contact**, so there is nothing to move ([SECURITY.md](../SECURITY.md)).
 5. **Say it in the README**: one line, with the date, that the website has moved or ended.
 
 ## For the founder
 
-- **Today:** write down privately, and tell whoever you trust: where the encrypted key backup is, who knows its passphrase, which registrar holds the domain and when it renews, and which inbox the three mail rules forward to. None of that belongs in this repository.
-- **Once a year:** check the renewal date, that the security route still arrives, and that `pnpm repo:settings` shows nothing missing.
+- **Today:** write down privately, and tell whoever you trust: where the encrypted key backup is, who knows its passphrase, which registrar holds the domain and when it renews, and which inbox the `unpaywall@` rule forwards to. None of that belongs in this repository.
+- **Once a year:** check the renewal date of the domain.
 - **When you stop looking:** archive the repository on GitHub (Settings, General, Danger zone), keep the domain until it expires, and say so in the README. An archived repository stays readable and its releases stay downloadable.

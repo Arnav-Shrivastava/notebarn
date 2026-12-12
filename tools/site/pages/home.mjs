@@ -4,7 +4,7 @@
 // The home page, and the "not found" page.
 
 import { APP_VERSION, RELEASES_LATEST_URL, REPO_URL, SUPPORT_URL } from '../config.mjs';
-import { editLine } from '../lib/chrome.mjs';
+import { versionLine } from '../lib/chrome.mjs';
 import { figure } from '../lib/figure.mjs';
 import { esc } from '../lib/html.mjs';
 import { page } from '../lib/layout.mjs';
@@ -21,7 +21,7 @@ export function homePage(pictures) {
     <a class="btn btn-primary" href="/download">Download for Windows or macOS</a>
     <a class="btn" href="${REPO_URL}" rel="noopener">View the source on GitHub</a>
   </div>
-  <p class="fine">Pre-release, version ${esc(APP_VERSION)}. Release builds are not code-signed, so <a href="/download#not-code-signed">read what to expect</a> before you install. Prefer to build it yourself? <a href="/download#build-from-source">Here is how</a>.</p>
+  <p class="fine">Version ${esc(APP_VERSION)}. Release builds are not code-signed, so <a href="/download#not-code-signed">read what to expect</a> before you install. Prefer to build it yourself? <a href="/download#build-from-source">Here is how</a>.</p>
   <div class="hero-shot">${figure(pictures, 'library-overview', { eager: true, caption: false })}</div>
   <ul class="facts">
     <li><strong>Free</strong><span>Nothing to pay, now or later. No ads, no trial.</span></li>
@@ -92,7 +92,7 @@ export function homePage(pictures) {
     <a class="btn" href="${RELEASES_LATEST_URL}" rel="noopener">Latest release on GitHub</a>
   </div>
   ${support}
-  ${editLine('tools/site/pages/home.mjs')}
+  ${versionLine()}
 </div></section>
 </main>`;
   return {

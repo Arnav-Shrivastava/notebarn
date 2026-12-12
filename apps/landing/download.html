@@ -57,7 +57,7 @@
   <div class="os-card"><h2>Build from source</h2><p>The safest option. A program you build yourself opens without a warning.</p>
     <a class="btn" href="#build-from-source">Steps to build it</a></div>
 </div>
-<p class="muted">The buttons open the newest release on GitHub. Notebarn is a pre-release: until the first release is published, that page has no downloads, and the way to run Notebarn is to build it from source.</p>
+<p class="muted">The buttons open the newest release on GitHub. The Windows installer, the portable zip, the Mac disk image and their SHA256SUMS are there. You can also build Notebarn from source.</p>
 
 <div class="callout" role="note" id="not-code-signed">
 <h2 class="flush">Not code-signed</h2>
@@ -74,7 +74,7 @@
 
 <p><strong>Release builds are not code-signed.</strong> The project has no paid certificate, so Windows and macOS cannot tell who published a download and will warn you the first time. The reasons are in <a href="https://github.com/Arnav-Shrivastava/notebarn/blob/main/docs/adr/0011-unsigned-releases.md" rel="noopener">ADR 0011</a>. The safest route is to <a href="#build-from-source">build it from source</a>. If you download a release, <a href="#check-your-download">check its SHA-256</a> before you open it.</p>
 <blockquote>
-<p>No release has been published yet. Downloads will appear on the <a href="https://github.com/Arnav-Shrivastava/notebarn/releases" rel="noopener">release page</a>; until then, build from source.</p>
+<p>Downloads are on the <a href="https://github.com/Arnav-Shrivastava/notebarn/releases" rel="noopener">release page</a>. The Mac download has not been tried by a person.</p>
 </blockquote>
 
 <figure class="shot-figure" data-shot="settings-about"><a class="shot-zoom" href="/assets/guide/settings-about.png?v=7f9d0ff3" data-zoom="settings-about" title="Click to enlarge"><picture class="shot shot-light"><source type="image/avif" srcset="/assets/guide/settings-about.640.avif?v=7f9d0ff3 640w, /assets/guide/settings-about.1200.avif?v=7f9d0ff3 1200w" sizes="(min-width: 1100px) 860px, 100vw"><source type="image/webp" srcset="/assets/guide/settings-about.640.webp?v=7f9d0ff3 640w, /assets/guide/settings-about.1200.webp?v=7f9d0ff3 1200w" sizes="(min-width: 1100px) 860px, 100vw"><img src="/assets/guide/settings-about.png?v=7f9d0ff3" width="1200" height="750" alt="Settings open on About, showing the app version, the database version, the operating system, and the note that release builds are not code-signed, with the update check switch below it." loading="eager" decoding="async"></picture><picture class="shot shot-dark"><source type="image/avif" srcset="/assets/guide/settings-about-dark.640.avif?v=76d56ce7 640w, /assets/guide/settings-about-dark.1200.avif?v=76d56ce7 1200w" sizes="(min-width: 1100px) 860px, 100vw"><source type="image/webp" srcset="/assets/guide/settings-about-dark.640.webp?v=76d56ce7 640w, /assets/guide/settings-about-dark.1200.webp?v=76d56ce7 1200w" sizes="(min-width: 1100px) 860px, 100vw"><img src="/assets/guide/settings-about-dark.png?v=76d56ce7" width="1200" height="750" alt="Settings open on About, showing the app version, the database version, the operating system, and the note that release builds are not code-signed, with the update check switch below it." loading="lazy" decoding="async"></picture></a><figcaption>Settings, About shows the version to give when you report a problem, says that release builds are not code-signed, and holds the switch for update checks.</figcaption></figure>
@@ -192,14 +192,14 @@ pnpm --filter desktop tauri build
 <p>Keys you saved (for AI or lookups) are in Windows Credential Manager or the macOS Keychain, under names that start with <code>in.notebarn</code>. Remove them in Settings before you uninstall, or delete them there.</p>
 
 <p>The same steps are in <a href="https://github.com/Arnav-Shrivastava/notebarn/blob/main/INSTALL.md" rel="noopener">INSTALL.md</a> in the repository. This page is built from that file, so the two cannot disagree.</p>
-<p class="edit-meta"><span>Last updated for Notebarn 1.0.0</span><a href="https://github.com/Arnav-Shrivastava/notebarn/edit/main/INSTALL.md" rel="noopener">Edit this page on GitHub</a><a href="https://github.com/Arnav-Shrivastava/notebarn/issues/new" rel="noopener">Report a problem with this page</a></p>
+<p class="edit-meta"><span>Last updated for Notebarn 1.0.0</span></p>
 </div></article></main>
 <footer class="site-footer">
   <div class="page-container footer-grid">
     <div>
       <p class="footer-title">Notebarn</p>
       <p>Free, offline and open source. No account.</p>
-      <p class="muted">Version 1.0.0 (pre-release)</p>
+      <p class="muted">Version 1.0.0</p>
     </div>
     <nav aria-label="Product"><p class="footer-title">Product</p><ul>
       <li><a href="/download">Download and install</a></li>
@@ -213,11 +213,10 @@ pnpm --filter desktop tauri build
       <li><a href="https://github.com/Arnav-Shrivastava/notebarn/blob/main/GOVERNANCE.md" rel="noopener">Governance</a></li>
       
     </ul></nav>
-    <nav aria-label="Legal and contact"><p class="footer-title">Legal and contact</p><ul>
+    <nav aria-label="Legal"><p class="footer-title">Legal</p><ul>
       <li><a href="/privacy">Privacy</a></li>
       <li><a href="/notice">Software notice</a></li>
-      <li><a href="/security">Report a security problem</a></li>
-      <li><a href="mailto:hello@notebarn.in">hello@notebarn.in</a></li>
+      <li><a href="/security">Security</a></li>
     </ul></nav>
   </div>
   <div class="page-container footer-base"><p>&copy; 2026 The Notebarn contributors. Notebarn is free software under the GNU GPL, version 3 or later, with no warranty.</p></div>

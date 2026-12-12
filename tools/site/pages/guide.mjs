@@ -6,7 +6,7 @@
 // window of the app reads, so the website and the app cannot say different things.
 
 import { REPO_URL } from '../config.mjs';
-import { editLine } from '../lib/chrome.mjs';
+import { versionLine } from '../lib/chrome.mjs';
 import { figure } from '../lib/figure.mjs';
 import { esc, textOf } from '../lib/html.mjs';
 import { page } from '../lib/layout.mjs';
@@ -157,7 +157,7 @@ export function guidePages({ articles, text, images, pictures }) {
       : sections.map((s) => s.html).join('');
     const body = `<main id="main" class="page-container"><div class="guide">${toc(articles, text, article.id)}
 <article class="article"><p class="doc-meta"><a href="/guide/">Guide</a></p><h1>${esc(title)}</h1>
-${sampleBlock(article.id)}${bodyHtml}${nav}${editLine(SOURCE)}</article></div></main>`;
+${sampleBlock(article.id)}${bodyHtml}${nav}${versionLine()}</article></div></main>`;
     out.push({
       path: guideUrl(article.id),
       html: page({
@@ -195,7 +195,7 @@ ${sampleBlock(article.id)}${bodyHtml}${nav}${editLine(SOURCE)}</article></div></
 <p class="summary">A step-by-step guide to the whole app. It works with the network off, like Notebarn itself, and every picture is a real screenshot.</p>
 ${cards}
 <h2>Help build it</h2><p>The guide is part of the source code. <a href="${REPO_URL}/blob/main/CONTRIBUTING.md" rel="noopener">The contributor guide</a> explains how to fix a page, add a picture or translate it.</p>
-${editLine('packages/guide-content/src/articles.ts')}</article></div></main>`;
+${versionLine()}</article></div></main>`;
   out.push({
     path: '/guide/',
     file: 'guide/index.html',

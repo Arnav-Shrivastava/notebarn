@@ -292,13 +292,17 @@ Branch: `chore/public-repo-cutover`. Status: **In progress**. The target is `Arn
 
 **Correction to O8b-REQ-02 (found in O9, 2026-12-12).** The history scan was recorded as clean, but gitleaks reports the key ID of the earlier public update key in one commit. It is a public key, not a secret; `.gitleaks.toml` allows that one value, and the history and tree are clean with it.
 
+**Change after 1.0.0 (2026-12-12, founder's request).** The website's "Edit this page on GitHub" and "Report a problem with this page" links are removed, because nobody maintains the project. The "last updated for" line stays.
+
+**Change after 1.0.0 (2026-12-12, founder's decision).** The founder is archiving the repository and will not read mail to the project, so the `security@` and `hello@` addresses are removed from the documents, the website and the guide. This undoes what O8-REQ-05 asked for; `SECURITY.md` and `/security` now say that nobody reads reports.
+
 ## Stage O9: Release-candidate soak, go public, v1.0.0
 
 Branch: `phase-9/release-candidate`. Status: **In progress**. Does not make the repository public and does not tag v1.0.0 in the agent step.
 
 | ID | Requirement | Status | Evidence or note |
 |---|---|---|---|
-| **O9** | **Stage** | **In progress** | 2026-12-12. Open: the three Blockers in `docs/qa/rc-checklist.md`, which the founder accepted for releasing 1.0.0. |
+| **O9** | **Stage** | **In progress** | 2026-12-12. 1.0.0 is published. Open: Blockers B1 and B2 in `docs/qa/rc-checklist.md` (installs by a person), which the founder accepted. |
 | O9-REQ-01 | Build `v1.0.0-rc.1` from main and install it on a clean macOS and a clean Windows profile. | In progress | 2026-12-12. rc.1 was built (locally on Windows 11 and by the Desktop Build workflow) from this branch, not from `main`, which did not have the version yet. **Not done:** no person installed it on a clean Windows or macOS account with INSTALL.md. Automated instead, on clean runners (Windows Server 2025, macOS Apple Silicon and Intel; `tools/rc-smoke.mjs`): install, start, update to rc.2, remove, all passed. |
 | O9-REQ-02 | Run the full end-to-end script in `docs/qa/rc-checklist.md` (install to uninstall, including BYOK AI with the network on and off and an update from rc to a test rc.2); who ran each row, which OS, the result. | In progress | 2026-12-12. `docs/qa/rc-checklist.md`, Claude Code session on Windows 11 and runners: 26 rows; 2 and 3 are Not run (they need a person), 1 and 23 are Partly. |
 | O9-REQ-03 | Final gates with outputs pasted: gitleaks (tree and the history to be published), `cargo audit`, `pnpm audit`, license check, clean-clone test, performance gates, accessibility audit. | In progress | 2026-12-12. Outputs in the pull request. gitleaks 8.30.1: no leaks in the history or the tree. `cargo audit`: no vulnerabilities, 10 allowed warnings. `pnpm audit`: none. License headers and `THIRD_PARTY_LICENSES` current. Clean clone (Windows 11): install, build, checks and unit tests pass (Rust lint needed a shorter build folder). CI: Rust 1,112 passed on Linux and 1,113 on Windows, 0 failed; 543 browser tests passed; accessibility audit 0 violations. **Speed: 11 of 12**; canvas 5,000 cards read 54.3 fps on a runner without a GPU and 55.1 fps on a busy Windows 11 machine (gate 58; 59.7 fps on 2026-12-11 idle). |
@@ -311,7 +315,7 @@ Branch: `phase-9/release-candidate`. Status: **In progress**. Does not make the 
 | O9-GO-01 | Founder: confirm every secret from `docs/secret-scan-report.md` is rotated. | Not started |  |
 | O9-GO-02 | Founder: make the repository public (or push the fresh-history repository); turn on Dependabot, secret scanning and push protection first. | Not started |  |
 | O9-GO-03 | Founder: create the starter issues from `.github/starter-issues/`. | Not started |  |
-| O9-GO-04 | Founder says `tag it`; the agent creates `v1.0.0` and the GitHub Release with the unsigned installers, checksums and build attestations. | In progress | 2026-12-12: the founder asked for 1.0.0 directly, with no test release, for Windows and macOS, once CI passes. |
+| O9-GO-04 | Founder says `tag it`; the agent creates `v1.0.0` and the GitHub Release with the unsigned installers, checksums and build attestations. | Verified | 2026-12-12, dated record: the founder asked for 1.0.0 and approved the `release` environment; the agent pushed tag `v1.0.0` and the Release workflow published it. Checksums and attestations of all three downloads verified on Windows 11. |
 | O9-GO-05 | Founder: deploy the site with the download button. | Not started |  |
 | O9-GO-06 | Founder: announce (r/SideProject, then r/PKMS and r/Zotero a few days apart) and be online for the first hours. | Not started |  |
 | O9-GO-07 | Founder: complete `docs/infra-teardown.md` so nothing paid or unused keeps running. | Not started |  |

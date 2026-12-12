@@ -242,7 +242,7 @@ export const articleMessages = {
     'AI is off until you add your own key in Settings, AI, turn it on for the workspace, and the document is not marked No AI. Without a key, everything else works as usual.',
   'guide.article.troubleshooting.report.heading': 'Still stuck',
   'guide.article.troubleshooting.report.p1':
-    'Open an issue on the project’s GitHub page, and say your version (Settings, About) and your operating system. Do not attach your library or your key. A security problem should be reported privately, as the security policy says.',
+    'Notebarn is no longer maintained, so nobody answers bug or security reports. The questions and answers page and these guide pages are the help there is.',
 
   // ---- Installing and updating -----------------------------------------------------------------
   'guide.article.install.title': 'Installing and updating',

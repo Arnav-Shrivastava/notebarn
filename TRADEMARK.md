@@ -20,6 +20,6 @@ The code of Notebarn is open source under [GPL-3.0-or-later](LICENSE). You may u
 
 If you fork Notebarn, change the product name, the icons and the app identifier before you publish.
 
-Not sure whether something is fine? Ask at hello@notebarn.in.
+Nobody answers questions about this. If you are not sure, use a different name.
 
 _This page does not limit what trademark law already allows. It does not claim that the name or logo is a registered trademark._
