@@ -64,7 +64,7 @@ Where the words come from: the guide from `packages/guide-content` (the same fil
    JSON
    ```
 
-   `.github/CODEOWNERS` names the maintainer for every file, so a pull request needs the maintainer's review. The repository's Actions minutes are limited, so the checks are not required status checks; the maintainer runs `pnpm check` locally (see [CONTRIBUTING.md](../CONTRIBUTING.md)). On 2026-12-12 `main` had **no branch protection and no rulesets**; GitHub does not offer protection on a private repository of this kind, so this step waits for the repository to be public.
+   `.github/CODEOWNERS` names the maintainer for every file, so a pull request needs the maintainer's review. The repository's Actions minutes are limited, so the checks are not required status checks; the maintainer runs `pnpm check` locally (see [CONTRIBUTING.md](../CONTRIBUTING.md)). On 2026-12-12 the old private repository had no branch protection and no rulesets; GitHub does not offer protection on a private repository of this kind. The command above was run on the public repository the same day, and a read-back showed `main` protected (pull request with code-owner review, no force pushes, no deletion). The maintainer can still merge as an administrator.
 3. Do not give anyone else write access. Contributors work from forks.
 
 ### Previews, and fork pull requests
@@ -89,6 +89,10 @@ Where the words come from: the guide from `packages/guide-content` (the same fil
   4. Open the project's default `pages.dev` address, check the home page, the guide and the privacy page.
   5. Only then archive or delete the old repository. Until step 3 has worked, rollback is available (see the checklist).
   6. Update `REPO_URL` in `tools/site/config.mjs` if the owner or name changed, then run `pnpm build:site`. The address appears on every page, and in the README and `INSTALL.md`.
+
+  **Done on 2026-12-12** (the private repository was renamed `notebarn-archive`, a new public `notebarn` got a one-commit history, and the Pages project was reconnected to it). The owner and name of the public repository are the ones the site already used, so `REPO_URL` did not change. Read-only check afterwards (the list of Pages deployments): a Production deployment from `main` of the new repository, and `notebarn.in` serving it. The three earlier deployments after the rename, made while the project was still connected to the old repository, show "Failure"; they are history and are not served.
+
+  **Email address obfuscation:** on the live domain Cloudflare rewrites every email address in the HTML into a small script that decodes it in the browser (the setting is under the zone's Scrape Shield). The preview addresses (`pages.dev`) are not rewritten. The page still works, but a visitor with scripts off sees "[email protected]" instead of the address. Switch the setting off if the addresses should always be readable; the content security policy already allows the script because it is served from the same address.
 
 ## Leftovers of the app's old server side
 
