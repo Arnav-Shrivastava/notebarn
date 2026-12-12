@@ -93,7 +93,7 @@ node tools/release.mjs publish --tag v1.2.3 --dry-run   # shows the gh commands
 node tools/release.mjs publish --tag v1.2.3
 ```
 
-`publish` needs the [GitHub CLI](https://cli.github.com), authenticated with `gh auth login`. A release made this way has **no build attestation**: say so in its notes.
+`publish` needs the [GitHub CLI](https://cli.github.com), authenticated with `gh auth login`. A release made this way has **no build attestation**: say so in its notes. The same is true of a release built by Actions while the repository is private: the workflow skips the attestation step with a warning (it checks `github.event.repository.visibility`) and still publishes, and attests every release after the repository is public.
 
 ## Rebuild and compare
 
