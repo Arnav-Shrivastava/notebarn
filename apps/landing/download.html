@@ -125,8 +125,14 @@
 
 <h2 id="macos">macOS</h2>
 <p>macOS 10.15 or newer, Apple silicon and Intel (one <code>.dmg</code> for both).</p>
-<p><strong>The install steps for macOS are not written yet, because nobody has installed a downloaded build on a Mac.</strong> This page only gives steps that were tried. Until then, <a href="#build-from-source">build from source</a>: a program you build on your own Mac opens without a warning.</p>
-<p>If you want to help, <a href="https://github.com/Arnav-Shrivastava/notebarn/blob/main/docs/qa/macos-install-test.md" rel="noopener">the test sheet</a> says what to try and record. Never turn Gatekeeper off for your whole Mac to run Notebarn, whatever a page elsewhere tells you.</p>
+<p><strong>Nobody has installed a downloaded build on a Mac.</strong> An automated job only checks that the app starts on a GitHub Mac. The steps below are how macOS normally treats an app that is not signed or notarised: <strong>treat them as untested</strong>, and <a href="https://github.com/Arnav-Shrivastava/notebarn/blob/main/docs/qa/macos-install-test.md" rel="noopener">say what you saw</a>.</p>
+<ol>
+<li><a href="#check-your-download">Check the download</a>.</li>
+<li>Open the <code>.dmg</code> and drag Notebarn to <strong>Applications</strong>.</li>
+<li>Open Notebarn. macOS says it cannot check the app. Close that message; do not move the app to the Trash.</li>
+<li><strong>macOS 15 or newer:</strong> open System Settings, <strong>Privacy &amp; Security</strong>, scroll to Security, and click <strong>Open Anyway</strong> beside the line about Notebarn. <strong>macOS 14 or older:</strong> in Applications, hold Control and click Notebarn, choose <strong>Open</strong>, then <strong>Open</strong> again.</li>
+</ol>
+<p>You can also <a href="#build-from-source">build from source</a>: a program you build on your own Mac opens without a warning. Never turn Gatekeeper off for your whole Mac to run Notebarn, whatever a page elsewhere tells you.</p>
 
 <h2 id="check-your-download">Check your download</h2>
 <p>Every release has a file called <code>SHA256SUMS</code> with one line for each download. Work out the SHA-256 of your file and compare it with its line. All 64 characters must match; if they do not, delete the file and download it again from the release page.</p>

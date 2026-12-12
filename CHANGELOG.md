@@ -33,6 +33,7 @@ The first public release of Notebarn: free, open source (GPL-3.0-or-later), offl
 
 ### Changed
 
+- The install guide has macOS steps, marked as untested.
 - Version 1.0 never installs an update itself ([ADR 0012](docs/adr/0012-handoff.md)).
 
 ### Added (stage O7: releases that are not code-signed)

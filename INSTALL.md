@@ -44,9 +44,14 @@ It needs the Microsoft Edge WebView2 runtime, which is part of Windows 11 and of
 
 macOS 10.15 or newer, Apple silicon and Intel (one `.dmg` for both).
 
-**The install steps for macOS are not written yet, because nobody has installed a downloaded build on a Mac.** This page only gives steps that were tried. Until then, [build from source](#build-from-source): a program you build on your own Mac opens without a warning.
+**Nobody has installed a downloaded build on a Mac.** An automated job only checks that the app starts on a GitHub Mac. The steps below are how macOS normally treats an app that is not signed or notarised: **treat them as untested**, and [say what you saw](docs/qa/macos-install-test.md).
 
-If you want to help, [the test sheet](docs/qa/macos-install-test.md) says what to try and record. Never turn Gatekeeper off for your whole Mac to run Notebarn, whatever a page elsewhere tells you.
+1. [Check the download](#check-your-download).
+2. Open the `.dmg` and drag Notebarn to **Applications**.
+3. Open Notebarn. macOS says it cannot check the app. Close that message; do not move the app to the Trash.
+4. **macOS 15 or newer:** open System Settings, **Privacy & Security**, scroll to Security, and click **Open Anyway** beside the line about Notebarn. **macOS 14 or older:** in Applications, hold Control and click Notebarn, choose **Open**, then **Open** again.
+
+You can also [build from source](#build-from-source): a program you build on your own Mac opens without a warning. Never turn Gatekeeper off for your whole Mac to run Notebarn, whatever a page elsewhere tells you.
 
 ## Check your download
 
