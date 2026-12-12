@@ -244,6 +244,62 @@ fn test_endnote_xml_and_doi_list_import() {
     assert_eq!(count, 3);
 }
 
+/// A page's icon is drawn as it is stored, so an icon name would show up as words in the sidebar.
+#[test]
+fn the_pages_an_import_makes_have_an_emoji_for_an_icon() {
+    let (db, tmp, ws_id) = setup_test_db();
+    for (format, fixture) in [
+        ("bibtex", "tests/fixtures/sample.bib"),
+        ("ris", "tests/fixtures/sample.ris"),
+        ("csl-json", "tests/fixtures/csl_50_items.json"),
+        ("endnote-xml", "tests/fixtures/sample_endnote.xml"),
+        ("doi-list", "tests/fixtures/sample_dois.txt"),
+    ] {
+        let content = fs::read_to_string(fixture).expect("Read fixture");
+        db.with_writer(|conn| {
+            execute_import(conn, &db.paths().library_dir, &ws_id, format, &content)
+        })
+        .expect("Import");
+    }
+
+    // A Zotero note with no parent becomes a page of its own, next to the report.
+    let zotero = tmp.path().join("zotero");
+    fs::create_dir_all(&zotero).unwrap();
+    let source = rusqlite::Connection::open(zotero.join("zotero.sqlite")).unwrap();
+    source
+        .execute_batch(
+            "CREATE TABLE itemTypes (itemTypeID INTEGER PRIMARY KEY, typeName TEXT);
+             CREATE TABLE items (itemID INTEGER PRIMARY KEY, itemTypeID INT, key TEXT, dateAdded TEXT, dateModified TEXT);
+             CREATE TABLE itemNotes (itemID INTEGER PRIMARY KEY, parentItemID INT, note TEXT, title TEXT);
+             INSERT INTO itemTypes VALUES (1, 'note');
+             INSERT INTO items VALUES (1, 1, 'NOTE0001', NULL, NULL);
+             INSERT INTO itemNotes VALUES (1, NULL, '<p>A loose note</p>', 'A loose note');",
+        )
+        .unwrap();
+    drop(source);
+    db.with_writer(|conn| ZoteroImporter::import(conn, &db.paths().library_dir, &ws_id, &zotero))
+        .expect("Import Zotero");
+
+    let icons: Vec<(String, String)> = db
+        .with_reader(|conn| {
+            let mut statement =
+                conn.prepare("SELECT title, icon FROM page WHERE workspace_id = ?1")?;
+            let rows = statement.query_map(params![ws_id], |r| Ok((r.get(0)?, r.get(1)?)))?;
+            rows.collect::<Result<_, _>>().map_err(AppError::from)
+        })
+        .expect("Read pages");
+    assert!(
+        icons
+            .iter()
+            .any(|(title, _)| title.contains("A loose note")),
+        "{icons:?}"
+    );
+    assert!(icons.len() >= 2, "{icons:?}");
+    for (title, icon) in &icons {
+        assert!(!icon.is_ascii(), "{title} has the icon {icon:?}");
+    }
+}
+
 #[test]
 fn test_idempotent_reimport() {
     let (db, _tmp, ws_id) = setup_test_db();

@@ -1175,13 +1175,13 @@ impl ZoteroImporter {
                     )?;
                 } else {
                     tx.execute(
-                        "INSERT INTO page (id, workspace_id, parent_page_id, title, icon, is_favorite, position, created_at, updated_at, deleted_at, hlc) VALUES (?1, ?2, NULL, ?3, 'sticky-note', 0, 0.0, ?4, ?5, NULL, ?6)",
+                        "INSERT INTO page (id, workspace_id, parent_page_id, title, icon, is_favorite, position, created_at, updated_at, deleted_at, hlc) VALUES (?1, ?2, NULL, ?3, '📝', 0, 0.0, ?4, ?5, NULL, ?6)",
                         params![note_uuid, workspace_id, note_title, created_at, updated_at, hlc],
                     )?;
                 }
             } else {
                 tx.execute(
-                    "INSERT INTO page (id, workspace_id, parent_page_id, title, icon, is_favorite, position, created_at, updated_at, deleted_at, hlc) VALUES (?1, ?2, NULL, ?3, 'sticky-note', 0, 0.0, ?4, ?5, NULL, ?6)",
+                    "INSERT INTO page (id, workspace_id, parent_page_id, title, icon, is_favorite, position, created_at, updated_at, deleted_at, hlc) VALUES (?1, ?2, NULL, ?3, '📝', 0, 0.0, ?4, ?5, NULL, ?6)",
                     params![note_uuid, workspace_id, note_title, created_at, updated_at, hlc],
                 )?;
             }
@@ -1201,7 +1201,7 @@ impl ZoteroImporter {
         let hlc = generate_hlc("node0");
 
         tx.execute(
-            "INSERT INTO page (id, workspace_id, parent_page_id, title, icon, is_favorite, position, created_at, updated_at, deleted_at, hlc) VALUES (?1, ?2, NULL, ?3, 'clipboard-check', 0, 0.0, ?4, ?5, NULL, ?6)",
+            "INSERT INTO page (id, workspace_id, parent_page_id, title, icon, is_favorite, position, created_at, updated_at, deleted_at, hlc) VALUES (?1, ?2, NULL, ?3, '📋', 0, 0.0, ?4, ?5, NULL, ?6)",
             params![
                 report_note_id,
                 workspace_id,

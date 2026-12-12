@@ -131,7 +131,7 @@ impl DoiListImporter {
         let duration = start_time.elapsed();
 
         tx.execute(
-            "INSERT INTO page (id, workspace_id, parent_page_id, title, icon, is_favorite, position, created_at, updated_at, deleted_at, hlc) VALUES (?1, ?2, NULL, ?3, 'clipboard-check', 0, 0.0, ?4, ?5, NULL, ?6)",
+            "INSERT INTO page (id, workspace_id, parent_page_id, title, icon, is_favorite, position, created_at, updated_at, deleted_at, hlc) VALUES (?1, ?2, NULL, ?3, '📋', 0, 0.0, ?4, ?5, NULL, ?6)",
             params![
                 report_note_id,
                 workspace_id,
