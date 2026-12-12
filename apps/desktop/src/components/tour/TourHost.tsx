@@ -342,9 +342,13 @@ export function TourHost({
     );
   }, [running, progress]);
 
-  // The last step ends in the "You're set" card.
+  // The last step ends in the "You're set" card. It belongs to the moment of finishing: a tour that
+  // was already finished when the app opened says nothing.
+  const lastRun = React.useRef(progress.run);
   React.useEffect(() => {
-    if (progress.run === 'finished') {
+    const before = lastRun.current;
+    lastRun.current = progress.run;
+    if (progress.run === 'finished' && before !== 'finished') {
       patchTourUi({ finished: true });
       restoreCitationStyle();
     }
